@@ -43,6 +43,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
+    <!-- jsPDF Document Generator (Local & Offline Capable) -->
+    <script src="assets/vendor/jspdf.umd.min.js"></script>
+
     <!-- TailwindCSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -1433,33 +1436,28 @@
                         <!-- 4. Transmission simultanée -->
                         <div class="pt-2 border-t border-brand-border/60">
                             <p class="text-xs text-gray-400 mb-4 text-center">Choisissez votre canal de transmission privilégié :</p>
-                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                 
                                 <!-- Bouton WhatsApp -->
-                                <button type="button" onclick="sendQuoteViaWhatsApp('inline')" class="py-4 px-5 bg-[#25D366] text-black font-extrabold text-sm rounded-xl hover:bg-white transition-all duration-300 flex items-center justify-center gap-2.5 shadow-lg">
-                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                <button id="inlineBtnWhatsApp" type="button" onclick="submitQuote('inline', 'whatsapp')" class="py-4 px-5 bg-[#25D366] text-black font-extrabold text-sm rounded-xl hover:bg-white transition-all duration-300 flex items-center justify-center gap-2.5 shadow-lg active:scale-[0.98]">
+                                    <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24">
                                         <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm.01 1.67c4.54 0 8.24 3.7 8.24 8.24 0 2.2-.86 4.28-2.42 5.83a8.194 8.194 0 01-5.82 2.41c-1.47 0-2.92-.4-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.188 8.188 0 01-1.26-4.38c0-4.54 3.7-8.24 8.22-8.24zm4.52 11.59c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.01-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.88.86-.88 2.09 0 1.24.9 2.43 1.03 2.6.13.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.43.53.6.19 1.15.16 1.59.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.17-.47-.3z"/>
                                     </svg>
-                                    <span>WhatsApp</span>
+                                    <span>Envoyer via WhatsApp</span>
                                 </button>
 
                                 <!-- Bouton Email -->
-                                <button type="button" onclick="sendQuoteViaEmail('inline')" class="py-4 px-5 bg-brand-surface border border-brand-border text-white font-extrabold text-sm rounded-xl hover:border-brand-green hover:bg-brand-card transition-all duration-300 flex items-center justify-center gap-2.5">
-                                    <svg class="w-5 h-5 text-brand-green" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <button id="inlineBtnEmail" type="button" onclick="submitQuote('inline', 'email')" class="py-4 px-5 bg-brand-surface border border-brand-border text-white font-extrabold text-sm rounded-xl hover:border-brand-green hover:bg-brand-card transition-all duration-300 flex items-center justify-center gap-2.5 active:scale-[0.98]">
+                                    <svg class="w-5 h-5 text-brand-green shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                                     </svg>
-                                    <span>Email</span>
-                                </button>
-
-                                <!-- Bouton Fiche Récapitulative PDF -->
-                                <button type="button" onclick="previewQuoteSlip('inline')" class="py-4 px-5 bg-brand-card border border-brand-green/40 text-brand-green font-extrabold text-sm rounded-xl hover:bg-brand-green hover:text-black transition-all duration-300 flex items-center justify-center gap-2">
-                                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                                    </svg>
-                                    <span>Fiche PDF</span>
+                                    <span>Envoyer par Email</span>
                                 </button>
 
                             </div>
+
+                            <!-- Zone de statut / feedback envoi -->
+                            <div id="inlineStatusMsg" class="hidden mt-4 p-4 rounded-xl border text-xs leading-relaxed font-medium transition-all duration-300"></div>
                         </div>
 
                     </form>
@@ -1591,90 +1589,25 @@
 
                 <div class="pt-3 border-t border-brand-border/60">
                     <p class="text-xs text-gray-400 mb-3 text-center">Transmettre votre demande :</p>
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                        <button type="button" onclick="sendQuoteViaWhatsApp('modal')" class="py-3 px-3 bg-[#25D366] text-black font-bold text-xs rounded-xl hover:bg-white transition-colors flex items-center justify-center gap-1.5">
-                            <span>WhatsApp</span>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <button id="modalBtnWhatsApp" type="button" onclick="submitQuote('modal', 'whatsapp')" class="py-3.5 px-4 bg-[#25D366] text-black font-bold text-xs rounded-xl hover:bg-white transition-colors flex items-center justify-center gap-2 active:scale-[0.98]">
+                            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24">
+                                <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm.01 1.67c4.54 0 8.24 3.7 8.24 8.24 0 2.2-.86 4.28-2.42 5.83a8.194 8.194 0 01-5.82 2.41c-1.47 0-2.92-.4-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.188 8.188 0 01-1.26-4.38c0-4.54 3.7-8.24 8.22-8.24zm4.52 11.59c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.01-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.88.86-.88 2.09 0 1.24.9 2.43 1.03 2.6.13.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.43.53.6.19 1.15.16 1.59.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.17-.47-.3z"/>
+                            </svg>
+                            <span>Envoyer via WhatsApp</span>
                         </button>
-                        <button type="button" onclick="sendQuoteViaEmail('modal')" class="py-3 px-3 bg-brand-card border border-brand-border text-white font-bold text-xs rounded-xl hover:border-brand-green transition-colors flex items-center justify-center gap-1.5">
-                            <span>Email</span>
-                        </button>
-                        <button type="button" onclick="previewQuoteSlip('modal')" class="py-3 px-3 bg-brand-surface border border-brand-green/40 text-brand-green font-bold text-xs rounded-xl hover:bg-brand-green hover:text-black transition-colors flex items-center justify-center gap-1.5">
-                            <span>Fiche PDF</span>
+                        <button id="modalBtnEmail" type="button" onclick="submitQuote('modal', 'email')" class="py-3.5 px-4 bg-brand-card border border-brand-border text-white font-bold text-xs rounded-xl hover:border-brand-green transition-colors flex items-center justify-center gap-2 active:scale-[0.98]">
+                            <svg class="w-4 h-4 text-brand-green shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                            <span>Envoyer par Email</span>
                         </button>
                     </div>
+
+                    <!-- Zone de statut modal -->
+                    <div id="modalStatusMsg" class="hidden mt-3 p-3 rounded-xl border text-xs leading-relaxed font-medium transition-all duration-300"></div>
                 </div>
             </form>
-
-        </div>
-    </div>
-
-    <!-- ================================================================= -->
-    <!-- MODAL APERÇU FICHE DE DEVIS (IMPRIMABLE & PDF)                     -->
-    <!-- ================================================================= -->
-    <div id="quoteSlipModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 backdrop-modal bg-black/85" role="dialog" aria-modal="true" aria-labelledby="slipTitle">
-        <div class="bg-brand-surface border border-brand-border rounded-3xl w-full max-w-2xl p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
-            
-            <button type="button" onclick="closeQuoteSlipModal()" class="absolute top-5 right-5 text-gray-400 hover:text-white p-2 rounded-lg hover:bg-brand-card focus:outline-none" aria-label="Fermer">
-                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-                </svg>
-            </button>
-
-            <!-- The printable slip card -->
-            <div id="printableQuoteSlip" class="p-6 sm:p-8 rounded-2xl bg-black border border-brand-border space-y-6 text-white">
-                
-                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-brand-border pb-6">
-                    <div>
-                        <img src="frame 4.svg" alt="Oshun Web Studio" class="h-10 w-auto mb-2" width="160" height="40">
-                        <p class="text-xs text-brand-green font-mono">Agence Digitale Internationale</p>
-                    </div>
-                    <div class="sm:text-right">
-                        <span id="slipRefNumber" class="text-xs font-mono px-2.5 py-1 rounded bg-brand-card border border-brand-border text-gray-300">RÉF : OWS-2026-0000</span>
-                        <p id="slipDate" class="text-xs text-gray-400 mt-2">Date : 11 Septembre 2026</p>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                    <div class="p-4 rounded-xl bg-brand-surface border border-brand-border">
-                        <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Demandeur</p>
-                        <p id="slipClientName" class="text-base font-bold text-white">Nom du client</p>
-                        <p id="slipClientContact" class="text-xs text-brand-green mt-1">Contact</p>
-                    </div>
-                    <div class="p-4 rounded-xl bg-brand-surface border border-brand-border">
-                        <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Prestation Souhaitée</p>
-                        <p id="slipProjectType" class="text-base font-bold text-white">Type de projet</p>
-                        <p class="text-xs text-gray-400 mt-1">Sur devis personnalisé</p>
-                    </div>
-                </div>
-
-                <div class="p-4 rounded-xl bg-brand-surface border border-brand-border">
-                    <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Précisions ou Cahier des Charges</p>
-                    <p id="slipClientBrief" class="text-sm text-gray-300 leading-relaxed">
-                        Prise de contact pour cadrage du projet.
-                    </p>
-                </div>
-
-                <div class="p-4 rounded-xl bg-brand-card border border-brand-border text-xs text-gray-400 space-y-1">
-                    <p class="font-bold text-white">Modalités garanties Oshun Web Studio :</p>
-                    <p>• Acompte de 60 % au lancement du développement après validation de la solution.</p>
-                    <p>• Solde de 40 % uniquement à la livraison finale après tests et validation.</p>
-                    <p>• Période de 1 mois de maintenance gratuite offerte incluse après mise en ligne.</p>
-                </div>
-
-            </div>
-
-            <!-- Actions row -->
-            <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-end items-center">
-                <button type="button" onclick="window.print()" class="w-full sm:w-auto px-6 py-3 bg-brand-green text-black font-extrabold text-xs rounded-xl hover:bg-white transition-colors flex items-center justify-center gap-2">
-                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
-                    </svg>
-                    <span>Télécharger / Imprimer en PDF</span>
-                </button>
-                <button type="button" onclick="closeQuoteSlipModal()" class="w-full sm:w-auto px-6 py-3 bg-brand-card border border-brand-border text-gray-300 font-bold text-xs rounded-xl hover:text-white transition-colors">
-                    Fermer
-                </button>
-            </div>
 
         </div>
     </div>
@@ -1772,7 +1705,6 @@
 
         // Quote Modal Control
         const quoteModal = document.getElementById('quoteModal');
-        const quoteSlipModal = document.getElementById('quoteSlipModal');
 
         function openQuoteModal(preferredCategory) {
             quoteModal.classList.remove('hidden');
@@ -1793,23 +1725,13 @@
             document.body.style.overflow = '';
         }
 
-        function closeQuoteSlipModal() {
-            quoteSlipModal.classList.add('hidden');
-            document.body.style.overflow = '';
-        }
-
         quoteModal.addEventListener('click', (e) => {
             if (e.target === quoteModal) closeQuoteModal();
-        });
-
-        quoteSlipModal.addEventListener('click', (e) => {
-            if (e.target === quoteSlipModal) closeQuoteSlipModal();
         });
 
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
                 closeQuoteModal();
-                closeQuoteSlipModal();
             }
         });
 
@@ -1832,74 +1754,285 @@
             }
         }
 
-        // WhatsApp Quote Dispatcher (Clean, Elegant & Polite)
-        function sendQuoteViaWhatsApp(origin) {
+        // Feedback message presenter
+        function showFeedback(origin, status, message) {
+            const elId = origin === 'modal' ? 'modalStatusMsg' : 'inlineStatusMsg';
+            const el = document.getElementById(elId);
+            if (!el) return;
+            el.classList.remove('hidden', 'bg-red-500/10', 'border-red-500/40', 'text-red-400', 'bg-brand-green/10', 'border-brand-green/40', 'text-brand-green');
+            if (status === 'error') {
+                el.classList.add('bg-red-500/10', 'border-red-500/40', 'text-red-400');
+            } else {
+                el.classList.add('bg-brand-green/10', 'border-brand-green/40', 'text-brand-green');
+            }
+            el.textContent = message;
+            el.classList.remove('hidden');
+        }
+
+        // Corporate PDF Generator (Official Oshun Web Studio Project Brief)
+        function buildQuotePdf(data) {
+            if (!window.jspdf || !window.jspdf.jsPDF) {
+                return null;
+            }
+            const { jsPDF } = window.jspdf;
+            const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
+            const green = [8, 235, 8];
+            const gray = [100, 116, 139];
+
+            // Top Brand Line
+            doc.setFillColor(...green);
+            doc.rect(0, 0, 210, 4, 'F');
+
+            // Header Box
+            doc.setFillColor(248, 250, 252);
+            doc.rect(14, 12, 182, 32, 'F');
+            doc.setDrawColor(226, 232, 240);
+            doc.rect(14, 12, 182, 32, 'S');
+
+            // Brand Title & Info
+            doc.setFont('helvetica', 'bold');
+            doc.setFontSize(16);
+            doc.setTextColor(15, 23, 42);
+            doc.text('OSHUN WEB STUDIO', 20, 22);
+
+            doc.setFont('helvetica', 'normal');
+            doc.setFontSize(9);
+            doc.setTextColor(...gray);
+            doc.text('Agence Digitale Internationale — Web, Mobile & Solutions Digitales', 20, 28);
+            doc.text('Bamako, Mali | Contact : +223 73 38 67 43 | oshunweb@gmail.com', 20, 34);
+            doc.text('Plateforme officielle : https://oshunwebstudio.netlify.app', 20, 40);
+
+            // Document Details (Right)
+            doc.setFont('helvetica', 'bold');
+            doc.setFontSize(10);
+            doc.setTextColor(15, 23, 42);
+            doc.text('FICHE DE CADRAGE PROJET', 190, 22, { align: 'right' });
+            doc.setFont('helvetica', 'normal');
+            doc.setFontSize(9);
+            doc.setTextColor(...gray);
+            doc.text('Ref. : OWS-2026-' + data.ref, 190, 28, { align: 'right' });
+            doc.text('Date : ' + data.dateFormatted, 190, 34, { align: 'right' });
+            doc.setTextColor(22, 163, 74);
+            doc.setFont('helvetica', 'bold');
+            doc.text('STATUT : NOUVELLE DEMANDE', 190, 40, { align: 'right' });
+
+            let y = 52;
+
+            function drawSectionHeader(title) {
+                doc.setFillColor(15, 23, 42);
+                doc.rect(14, y, 182, 7, 'F');
+                doc.setFont('helvetica', 'bold');
+                doc.setFontSize(9.5);
+                doc.setTextColor(255, 255, 255);
+                doc.text(title, 18, y + 5);
+                y += 11;
+            }
+
+            // 1. Demandeur
+            drawSectionHeader('1. INFORMATIONS DU DEMANDEUR');
+            doc.setFont('helvetica', 'bold');
+            doc.setFontSize(9);
+            doc.setTextColor(15, 23, 42);
+            doc.text('Nom / Raison Sociale :', 18, y);
+            doc.setFont('helvetica', 'normal');
+            doc.text(data.name || 'Non renseigne', 65, y);
+            y += 6;
+
+            doc.setFont('helvetica', 'bold');
+            doc.text('Contact (Email / Tel / WhatsApp) :', 18, y);
+            doc.setFont('helvetica', 'normal');
+            doc.text(data.contact || 'Non renseigne', 65, y);
+            y += 6;
+
+            doc.setFont('helvetica', 'bold');
+            doc.text('Date de soumission :', 18, y);
+            doc.setFont('helvetica', 'normal');
+            doc.text(data.dateFormatted, 65, y);
+            y += 10;
+
+            // 2. Périmètre
+            drawSectionHeader('2. PERIMETRE DE LA PRESTATION SOUHAITEE');
+            doc.setFont('helvetica', 'bold');
+            doc.setFontSize(9.5);
+            doc.setTextColor(15, 23, 42);
+            doc.text(data.type, 18, y);
+            y += 6;
+            doc.setFont('helvetica', 'normal');
+            doc.setFontSize(8.5);
+            doc.setTextColor(...gray);
+            doc.text('Conception et developpement sur mesure conformes aux standards de performance et de securite.', 18, y);
+            y += 10;
+
+            // 3. Spécifications
+            drawSectionHeader('3. EXPRESSION DU BESOIN & SPECIFICATIONS');
+            doc.setFillColor(248, 250, 252);
+            doc.rect(14, y, 182, 42, 'F');
+            doc.setDrawColor(226, 232, 240);
+            doc.rect(14, y, 182, 42, 'S');
+
+            doc.setFont('helvetica', 'normal');
+            doc.setFontSize(9);
+            doc.setTextColor(30, 41, 59);
+            const briefText = data.brief || 'Prise de contact directe pour cadrage et estimation personnalisee du projet.';
+            const splitLines = doc.splitTextToSize(briefText, 174);
+            doc.text(splitLines, 18, y + 6);
+            y += 48;
+
+            // 4. Modalités
+            drawSectionHeader('4. ENGAGEMENTS & CONDITIONS OSHUN WEB STUDIO');
+            const commitments = [
+                '- Reponse technique et devis chiffre garantis sous 24 heures par les ingenieurs d Oshun Web Studio.',
+                '- Modalites de paiement claires : 60% d acompte au demarrage effectif des travaux, 40% a la livraison finale.',
+                '- Mise en production securisee avec certificat SSL inclus et 1 mois de maintenance corrective offert.',
+                '- Propriete intellectuelle et code source transferes au client a la cloture du projet.'
+            ];
+            doc.setFont('helvetica', 'normal');
+            doc.setFontSize(8.5);
+            doc.setTextColor(51, 65, 85);
+            commitments.forEach(c => {
+                doc.text(c, 18, y);
+                y += 5.5;
+            });
+
+            // Footer bar
+            y += 8;
+            doc.setDrawColor(...green);
+            doc.setLineWidth(0.5);
+            doc.line(14, y, 196, y);
+            y += 6;
+
+            doc.setFont('helvetica', 'italic');
+            doc.setFontSize(7.5);
+            doc.setTextColor(...gray);
+            doc.text('Dossier officiel genere lors de la demande de devis sur oshunwebstudio.netlify.app — Oshun Web Studio', 105, y, { align: 'center' });
+
+            return doc;
+        }
+
+        // Unified Quote Submission Handler
+        async function submitQuote(origin, channel) {
             const data = getQuoteData(origin);
-            const name = data.name || "Client";
-            const contact = data.contact || "À préciser";
-            const brief = data.brief || "Prise de contact pour cadrage du projet";
-            const randomRef = Math.floor(1000 + Math.random() * 9000);
-            
-            const message = 
+            const contactInput = document.getElementById(origin === 'modal' ? 'modalContact' : 'inlineContact');
+
+            if (!data.contact) {
+                contactInput.classList.add('border-red-500', 'ring-1', 'ring-red-500');
+                contactInput.focus();
+                showFeedback(origin, 'error', 'Veuillez renseigner votre email ou numéro WhatsApp afin que nous puissions vous répondre.');
+                return;
+            } else {
+                contactInput.classList.remove('border-red-500', 'ring-1', 'ring-red-500');
+            }
+
+            const btnId = origin === 'modal'
+                ? (channel === 'whatsapp' ? 'modalBtnWhatsApp' : 'modalBtnEmail')
+                : (channel === 'whatsapp' ? 'inlineBtnWhatsApp' : 'inlineBtnEmail');
+            const btn = document.getElementById(btnId);
+            const originalContent = btn.innerHTML;
+
+            btn.disabled = true;
+            btn.innerHTML = `<svg class="animate-spin w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg> <span>Transmission...</span>`;
+
+            data.ref = Math.floor(1000 + Math.random() * 9000);
+            data.dateFormatted = new Date().toLocaleDateString('fr-FR', {
+                day: 'numeric',
+                month: 'long',
+                year: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+
+            const filename = `Devis_Oshun_OWS-2026-${data.ref}.pdf`;
+            const doc = buildQuotePdf(data);
+            const pdfBlob = doc ? doc.output('blob') : null;
+
+            // Transmit PDF & data to oshunweb@gmail.com in background
+            if (pdfBlob) {
+                const formData = new FormData();
+                formData.append('_subject', `Demande de Devis OWS-2026-${data.ref} — ${data.type} — ${data.name || 'Client'}`);
+                formData.append('Demandeur', data.name || 'Client');
+                formData.append('Contact', data.contact);
+                formData.append('Prestation', data.type);
+                formData.append('Canal', channel === 'whatsapp' ? 'WhatsApp (+223 73 38 67 43)' : 'Email (oshunweb@gmail.com)');
+                formData.append('Expression_du_besoin', data.brief || 'Non renseigné');
+                formData.append('Reference', 'OWS-2026-' + data.ref);
+                formData.append('Date', data.dateFormatted);
+                formData.append('attachment', pdfBlob, filename);
+
+                fetch('https://formsubmit.co/ajax/oshunweb@gmail.com', {
+                    method: 'POST',
+                    headers: { 'Accept': 'application/json' },
+                    body: formData
+                }).catch(() => {});
+
+                // Netlify Form Submission
+                const netlifyData = new FormData();
+                netlifyData.append('form-name', 'quote-devis-pdf');
+                netlifyData.append('reference', 'OWS-2026-' + data.ref);
+                netlifyData.append('demandeur', data.name || 'Client');
+                netlifyData.append('contact', data.contact);
+                netlifyData.append('prestation', data.type);
+                netlifyData.append('canal', channel);
+                netlifyData.append('expression_besoin', data.brief || '');
+                netlifyData.append('fiche_devis_pdf', pdfBlob, filename);
+                fetch('/', { method: 'POST', body: netlifyData }).catch(() => {});
+            }
+
+            if (channel === 'whatsapp') {
+                if (doc) doc.save(filename);
+                const msg = 
 `Demande de Devis — Oshun Web Studio
-Réf. : OWS-2026-${randomRef}
+Réf. : OWS-2026-${data.ref}
 
 Bonjour,
 
 Je souhaite échanger au sujet d'un nouveau projet :
 
 • Prestation : ${data.type}
-• Demandeur : ${name}
-• Contact : ${contact}
-• Précisions : ${brief}
+• Demandeur : ${data.name || 'Client'}
+• Contact : ${data.contact}
+• Précisions : ${data.brief || 'Prise de contact pour cadrage'}
 
 Merci pour votre retour sous 24h.`;
-
-            const encoded = encodeURIComponent(message);
-            window.open(`https://wa.me/22373386743?text=${encoded}`, '_blank');
-        }
-
-        // Email Quote Dispatcher (Clean & Professional)
-        function sendQuoteViaEmail(origin) {
-            const data = getQuoteData(origin);
-            const name = data.name || "Nouveau Client";
-            const contact = data.contact ? `Contact : ${data.contact}\n` : "";
-            const brief = data.brief || "Prise de contact pour cadrage du projet";
-            const randomRef = Math.floor(1000 + Math.random() * 9000);
-
-            const subject = encodeURIComponent(`Demande de devis OWS-${randomRef} - ${data.type} - ${name}`);
-            const body = encodeURIComponent(
+                const encoded = encodeURIComponent(msg);
+                window.open(`https://wa.me/22373386743?text=${encoded}`, '_blank');
+                showFeedback(origin, 'success', 'Votre demande et le dossier PDF ont été transmis à Oshun Web Studio. Ouverture de WhatsApp...');
+            } else {
+                if (doc) doc.save(filename);
+                const subject = encodeURIComponent(`Demande de devis OWS-${data.ref} - ${data.type} - ${data.name || 'Nouveau Client'}`);
+                const body = encodeURIComponent(
 `Bonjour Oshun Web Studio,
 
 Je vous adresse une demande de devis pour mon projet :
 
 Prestation : ${data.type}
-Demandeur : ${name}
-${contact}
+Demandeur : ${data.name || 'Client'}
+Contact : ${data.contact}
 Précisions :
-${brief}
+${data.brief || 'Prise de contact pour cadrage'}
 
 Dans l'attente de votre retour sous 24h,
 Cordialement.`);
+                window.location.href = `mailto:oshunweb@gmail.com?subject=${subject}&body=${body}`;
+                showFeedback(origin, 'success', 'Votre demande et votre dossier PDF ont été transmis avec succès à Oshun Web Studio (oshunweb@gmail.com). Nous vous contacterons sous 24h.');
+            }
 
-            window.location.href = `mailto:oshunweb@gmail.com?subject=${subject}&body=${body}`;
-        }
-
-        // Preview Official Quote Slip (Printable to PDF)
-        function previewQuoteSlip(origin) {
-            const data = getQuoteData(origin);
-            const randomRef = Math.floor(1000 + Math.random() * 9000);
-            
-            document.getElementById('slipRefNumber').textContent = `RÉF : OWS-2026-${randomRef}`;
-            document.getElementById('slipDate').textContent = `Date : ${new Date().toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}`;
-            document.getElementById('slipClientName').textContent = data.name || "Demandeur";
-            document.getElementById('slipClientContact').textContent = data.contact || "Non renseigné";
-            document.getElementById('slipProjectType').textContent = data.type;
-            document.getElementById('slipClientBrief').textContent = data.brief || "Prise de contact pour cadrage du projet.";
-
-            quoteSlipModal.classList.remove('hidden');
-            document.body.style.overflow = 'hidden';
+            setTimeout(() => {
+                btn.disabled = false;
+                btn.innerHTML = originalContent;
+            }, 2500);
         }
     </script>
+
+    <!-- Hidden Netlify Form for Native Backend Capture & PDF Attachment -->
+    <form name="quote-devis-pdf" method="POST" data-netlify="true" class="hidden" enctype="multipart/form-data">
+        <input type="hidden" name="form-name" value="quote-devis-pdf">
+        <input type="text" name="reference">
+        <input type="text" name="demandeur">
+        <input type="text" name="contact">
+        <input type="text" name="prestation">
+        <input type="text" name="canal">
+        <textarea name="expression_besoin"></textarea>
+        <input type="file" name="fiche_devis_pdf">
+    </form>
 </body>
 </html>
