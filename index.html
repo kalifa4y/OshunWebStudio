@@ -4,22 +4,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oshun Web Studio | Agence Digitale Internationale • Sites Web, Applications & SaaS</title>
+    
     <meta name="description"
-        content="OshunWebStudio - Agence digitale de création de sites web, apps mobiles, intégration paiement & SaaS. Prix adaptés au Mali, Afrique de l'Ouest & international.">
+        content="Oshun Web Studio est une agence digitale internationale. Création de sites web sur mesure, applications mobiles performantes, plateformes SaaS et intégration de paiement en ligne sécurisé. Demandez votre devis gratuit.">
+    <meta name="keywords"
+        content="agence digitale, agence web, création site web, création site internet, création application mobile, développement application web, développement application mobile, création e-commerce, développement logiciel, solution digitale, agence digitale internationale, création SaaS, développement SaaS, paiement en ligne">
+    <meta name="author" content="Oshun Web Studio">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://oshunwebstudio.com/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://oshunwebstudio.com/">
+    <meta property="og:title" content="Oshun Web Studio | Agence Digitale Internationale">
+    <meta property="og:description"
+        content="Conception sur mesure de sites web, applications mobiles, plateformes SaaS et paiement en ligne pour PME, startups et entreprises internationales.">
+    <meta property="og:image" content="https://oshunwebstudio.com/Frame%204.png">
+    <meta property="og:site_name" content="Oshun Web Studio">
+    <meta property="og:locale" content="fr_FR">
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://oshunwebstudio.com/">
+    <meta name="twitter:title" content="Oshun Web Studio | Agence Digitale Internationale">
+    <meta name="twitter:description"
+        content="Conception de sites web d'exception, applications mobiles et solutions digitales sur mesure. Obtenez votre devis personnalisé.">
+    <meta name="twitter:image" content="https://oshunwebstudio.com/Frame%204.png">
+
+    <!-- Favicon & Icons -->
+    <link rel="icon" type="image/jpeg" href="ows.jpg">
+    <link rel="shortcut icon" href="ows.jpg" type="image/jpeg">
+    <link rel="apple-touch-icon" href="ows.jpg">
     <meta name="theme-color" content="#000000">
 
-    <link rel="icon" type="image/png" href="ows.jpg">
-    <link rel="shortcut icon" href="ows.jpg" type="image/png">
-    <link rel="apple-touch-icon" href="ows.jpg">
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
-
-    <title>OshunWebStudio | Sites Web • Apps • Paiement • SaaS</title>
-
+    <!-- Preconnect Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
     <!-- TailwindCSS CDN -->
-    <script src="https://cdn.tailwindcss.com">
-    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
@@ -27,780 +52,1604 @@
                     colors: {
                         brand: {
                             green: '#08EB08',
+                            'green-light': '#38ef38',
+                            'green-glow': 'rgba(8, 235, 8, 0.15)',
                             black: '#000000',
                             white: '#FFFFFF',
-                            'gray-dark': '#0a0a0a',
-                            'gray-light': '#111111',
-                            'card': '#0f0f0f',
-                            'border': '#1f1f1f',
+                            dark: '#070908',
+                            surface: '#0d120f',
+                            card: '#101712',
+                            border: '#1b251e',
+                            'border-hover': '#2a3a2f',
+                            muted: '#94a3b8'
                         }
                     },
                     fontFamily: {
-                        sans: ['Inter', 'Cal Sans'],
-                        calsans: ['Cal Sans', 'Inter'],
+                        sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+                        display: ['Space Grotesk', 'Plus Jakarta Sans', 'sans-serif'],
                     },
-                    animation: {
-                        'fade-in': 'fadeIn 0.7s ease-out forwards',
-                        'slide-up': 'slideUp 0.7s ease-out forwards',
-                        'pulse-green': 'pulseGreen 2s infinite',
-                    },
-                    keyframes: {
-                        fadeIn: {
-                            '0%': { opacity: '0' },
-                            '100%': { opacity: '1' },
-                        },
-                        slideUp: {
-                            '0%': { opacity: '0', transform: 'translateY(30px)' },
-                            '100%': { opacity: '1', transform: 'translateY(0)' },
-                        },
-                        pulseGreen: {
-                            '0%, 100%': { boxShadow: '0 0 0 0 rgba(8, 235, 8, 0.4)' },
-                            '50%': { boxShadow: '0 0 0 18px rgba(8, 235, 8, 0)' },
-                        },
-                    },
-                },
-            },
+                    boxShadow: {
+                        'glow': '0 0 35px -5px rgba(8, 235, 8, 0.3)',
+                        'glow-sm': '0 0 20px -3px rgba(8, 235, 8, 0.25)',
+                    }
+                }
+            }
         };
     </script>
 
-    <!-- Google Fonts: Inter (fallback + body) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
-        rel="stylesheet">
+    <!-- Structured Data (Schema.org JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://oshunwebstudio.com/#organization",
+          "name": "Oshun Web Studio",
+          "url": "https://oshunwebstudio.com/",
+          "logo": "https://oshunwebstudio.com/Frame%204.png",
+          "email": "oshunweb@gmail.com",
+          "telephone": "+22373386743",
+          "description": "Agence digitale internationale spécialisée dans la création de sites web sur mesure, le développement d'applications mobiles, les plateformes SaaS et l'intégration de passerelles de paiement en ligne.",
+          "sameAs": [
+            "https://github.com/kalifa4y/oshunwebstudio"
+          ]
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://oshunwebstudio.com/#service-pro",
+          "name": "Oshun Web Studio",
+          "image": "https://oshunwebstudio.com/Frame%204.png",
+          "url": "https://oshunwebstudio.com/",
+          "priceRange": "Sur devis",
+          "areaServed": [
+            { "@type": "AdministrativeArea", "name": "International" },
+            { "@type": "AdministrativeArea", "name": "Afrique de l'Ouest" },
+            { "@type": "AdministrativeArea", "name": "Europe" }
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Solutions Digitales",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Création de Sites Web Sur Mesure",
+                  "description": "Sites vitrines, landing pages haute conversion, e-commerce et portfolios professionnels."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Développement d'Applications Web & Mobiles",
+                  "description": "Applications mobiles Android, iOS et plateformes web SaaS robustes et évolutives."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Intégration de Passerelles de Paiement en Ligne",
+                  "description": "Moyens de paiement locaux (Mobile Money, virement) et internationaux (cartes bancaires, PayPal, Skrill)."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Mise en Ligne & Maintenance Continue",
+                  "description": "Hébergement, domaine, monitoring de performance, sécurité SSL et 1 mois de maintenance offert après livraison."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://oshunwebstudio.com/#website",
+          "url": "https://oshunwebstudio.com/",
+          "name": "Oshun Web Studio",
+          "publisher": {
+            "@id": "https://oshunwebstudio.com/#organization"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://oshunwebstudio.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Comment obtenir un devis pour mon projet ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Il vous suffit de cliquer sur 'Obtenir un devis' sur notre site, de préciser votre besoin via notre configurateur rapide, puis d'envoyer votre demande par WhatsApp ou par Email. Nous vous répondons sous 24 heures avec une proposition adaptée."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Comment se déroule la collaboration sur un projet ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Notre processus s'articule en 7 étapes simples : prise de contact, définition précise du cahier des charges, proposition de solution visuelle, validation de la direction, développement après versement de l'acompte de 60%, phase de tests et ajustements, puis livraison finale après règlement des 40% restants."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quand débute le développement et quelles sont les modalités de paiement ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Le développement commence immédiatement après la validation du cahier des charges et le versement d'un acompte de 60%. Le solde de 40% est réglé uniquement à la validation finale du projet, juste avant la livraison et la mise en ligne."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quels types de projets réalisez-vous ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nous concevons des sites vitrines, des landing pages orientées conversion, des boutiques e-commerce complètes, des portfolios, des applications mobiles iOS et Android, ainsi que des plateformes web logicielles et SaaS sur mesure."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Proposez-vous un accompagnement et une maintenance après la livraison ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Une période de 1 mois de maintenance gratuite est systématiquement incluse après la livraison pour effectuer les ajustements et corrections liés au projet. Des forfaits de suivi continu sont également disponibles selon vos besoins."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Travaillez-vous avec des clients situés à l'international ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Absolument. Oshun Web Studio est une agence digitale internationale. Nous collaborons avec des entrepreneurs, des PME, des créateurs et des institutions en Afrique de l'Ouest, en Europe et partout dans le monde."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 
     <style>
-        @font-face {
-            font-family: 'Cal Sans';
-            src: url('https://cdn.jsdelivr.net/npm/cal-sans@1.0.1/dist/webfonts/CalSans-SemiBold.woff2') format('woff2');
-            font-weight: 600;
-            font-style: normal;
-            font-display: swap;
+        /* Base Dark Architecture */
+        html {
+            color-scheme: dark;
         }
 
-        @font-face {
-            font-family: 'Cal Sans';
-            src: url('https://cdn.jsdelivr.net/npm/cal-sans@1.0.1/dist/webfonts/CalSans-Bold.woff2') format('woff2');
-            font-weight: 700;
-            font-style: normal;
-            font-display: swap;
+        body {
+            background-color: #000000;
+            color: #FFFFFF;
+            overflow-x: hidden;
         }
 
-        /* Custom scrollbar */
+        /* Ambient subtle grid background */
+        .bg-grid-pattern {
+            background-image: 
+                radial-gradient(circle at 50% 0%, rgba(8, 235, 8, 0.08) 0%, transparent 50%),
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 100% 100%, 48px 48px, 48px 48px;
+        }
+
+        /* Custom Scrollbar */
         ::-webkit-scrollbar {
-            width: 6px;
+            width: 7px;
         }
-
         ::-webkit-scrollbar-track {
-            background: #0a0a0a;
+            background: #050705;
         }
-
         ::-webkit-scrollbar-thumb {
+            background: #1e2e22;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
             background: #08EB08;
-            border-radius: 10px;
         }
 
-        .reveal {
+        /* Subtle Reveal Animations */
+        .reveal-node {
             opacity: 0;
-            transform: translateY(30px);
-            transition: all 0.7s ease-out;
+            transform: translateY(24px);
+            transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
         }
-
-        .reveal.visible {
+        .reveal-node.revealed {
             opacity: 1;
             transform: translateY(0);
         }
 
-        .logo-dot {
-            display: inline-block;
-            width: 10px;
-            height: 10px;
-            background: #08EB08;
-            border-radius: 50%;
-            animation: pulseGreen 2s infinite;
-            vertical-align: middle;
-            margin-left: 2px;
+        @media (prefers-reduced-motion: reduce) {
+            .reveal-node {
+                opacity: 1 !important;
+                transform: none !important;
+                transition: none !important;
+            }
         }
 
-        .card-hover {
-            transition: all 0.3s ease;
+        /* Card Interactive Surface */
+        .interactive-card {
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .interactive-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(8, 235, 8, 0.45);
+            box-shadow: 0 16px 36px -10px rgba(8, 235, 8, 0.12);
         }
 
-        .card-hover:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 20px 40px rgba(8, 235, 8, 0.15);
-            border-color: #08EB08;
-        }
-
-        /* Full black background with subtle gradient */
-        body {
-            background-color: #000000;
-            color: #ffffff;
-        }
-
-        /* Soft green glow on hover for black cards */
-        .bg-card {
-            background-color: #0f0f0f;
+        /* Modal Blur */
+        .backdrop-modal {
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
         }
     </style>
 </head>
 
-<body class="bg-black text-white font-sans antialiased">
+<body class="bg-black text-white antialiased selection:bg-brand-green selection:text-black">
 
-    <!-- BACKGROUND ANIMÉ -->
-    <div class="fixed inset-0 -z-10">
-        <div class="aura-background-component w-full h-full">
-            <div data-us-project="yaha7Bz5f3cRBAa5js9K"></div>
-        </div>
-    </div>
+    <!-- ================================================================= -->
+    <!-- HEADER & NAVBAR                                                   -->
+    <!-- ================================================================= -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-black/85 backdrop-blur-md border-b border-brand-border/70 transition-all duration-300" id="mainHeader">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between" aria-label="Navigation principale">
+            
+            <!-- Brand Logo -->
+            <a href="#hero" class="flex items-center gap-3 focus:outline-none focus:ring-2 focus:ring-brand-green rounded-lg p-1" aria-label="Retour à l'accueil Oshun Web Studio">
+                <img src="frame 4.svg" alt="Oshun Web Studio Logo" class="h-9 sm:h-11 w-auto object-contain" width="180" height="44">
+            </a>
 
-    <!-- ==================== NAVBAR ==================== -->
-    <nav id="navbar"
-        class="fixed top-0 left-0 w-full z-50 bg-black/90 backdrop-blur-md border-b border-gray-800 transition-all duration-300">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-16 lg:h-20">
-                <a href="#hero" class="flex items-center hover:opacity-80 transition-opacity select-none">
-                    <img src="Frame 4.svg" alt="Oshun Web Logo"
-                        class="h-10 sm:h-12 md:h-14 lg:h-16 w-auto object-contain">
+            <!-- Desktop Links -->
+            <div class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-300">
+                <a href="#services" class="hover:text-brand-green transition-colors py-1">Services</a>
+                <a href="#pourquoi" class="hover:text-brand-green transition-colors py-1">Pourquoi Oshun</a>
+                <a href="#processus" class="hover:text-brand-green transition-colors py-1">Processus</a>
+                <a href="#produits" class="hover:text-brand-green transition-colors py-1">Produits</a>
+                <a href="#paiement" class="hover:text-brand-green transition-colors py-1">Paiement</a>
+                <a href="#faq" class="hover:text-brand-green transition-colors py-1">FAQ</a>
+            </div>
 
-                </a>
+            <!-- Desktop Header CTA -->
+            <div class="hidden lg:flex items-center gap-4">
+                <button type="button" onclick="openQuoteModal()" class="px-5 py-2.5 bg-brand-green text-black font-bold text-sm rounded-full hover:bg-white hover:text-black hover:shadow-glow-sm transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-brand-green">
+                    Obtenir un devis
+                </button>
+            </div>
 
-                <div class="hidden lg:flex items-center gap-8 text-sm font-medium">
-                    <a href="#services" class="text-gray-300 hover:text-brand-green transition-colors">Services</a>
-                    <a href="#tarifs" class="text-gray-300 hover:text-brand-green transition-colors">Tarifs</a>
-                    <a href="#saas" class="text-gray-300 hover:text-brand-green transition-colors">SaaS</a>
-                    <a href="#paiement" class="text-gray-300 hover:text-brand-green transition-colors">Paiement</a>
-                    <a href="#faq" class="text-gray-300 hover:text-brand-green transition-colors">Infos</a>
-                    <a href="#contact"
-                        class="px-5 py-2.5 bg-brand-green text-black font-semibold rounded-full hover:bg-white hover:text-black transition-all duration-300 shadow-md hover:shadow-lg">
-                        Démarrez un projet
-                    </a>
-                </div>
+            <!-- Mobile Hamburger Button -->
+            <button id="mobileMenuToggle" type="button" class="lg:hidden p-2.5 rounded-lg text-gray-300 hover:text-white hover:bg-brand-surface focus:outline-none focus:ring-2 focus:ring-brand-green" aria-expanded="false" aria-controls="mobileMenu" aria-label="Ouvrir le menu">
+                <svg id="hamburgerIcon" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+                <svg id="closeIcon" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </nav>
 
-                <button id="menuBtn"
-                    class="lg:hidden relative w-9 h-9 flex flex-col items-center justify-center gap-1.5 z-50"
-                    aria-label="Menu">
-                    <span class="block w-6 h-0.5 bg-white transition-all duration-300 rounded-full" id="bar1"></span>
-                    <span class="block w-6 h-0.5 bg-white transition-all duration-300 rounded-full" id="bar2"></span>
-                    <span class="block w-5 h-0.5 bg-white transition-all duration-300 rounded-full self-end"
-                        id="bar3"></span>
+        <!-- Mobile Drawer -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-brand-surface/98 border-b border-brand-border px-4 pt-4 pb-6 space-y-3">
+            <a href="#services" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-card hover:text-brand-green">Services</a>
+            <a href="#pourquoi" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-card hover:text-brand-green">Pourquoi Oshun</a>
+            <a href="#processus" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-card hover:text-brand-green">Processus</a>
+            <a href="#produits" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-card hover:text-brand-green">Produits</a>
+            <a href="#paiement" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-card hover:text-brand-green">Paiement</a>
+            <a href="#faq" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-card hover:text-brand-green">FAQ</a>
+            
+            <div class="pt-2">
+                <button type="button" onclick="openQuoteModal(); closeMobileMenu();" class="w-full py-3 bg-brand-green text-black font-bold text-center rounded-xl hover:bg-white transition-colors">
+                    Obtenir un devis
                 </button>
             </div>
         </div>
+    </header>
 
-        <div id="mobileMenu"
-            class="lg:hidden hidden bg-black border-t border-gray-800 shadow-2xl absolute top-full left-0 w-full pb-6 px-4 transition-all duration-300">
-            <div class="flex flex-col gap-4 pt-4 text-base font-medium">
-                <a href="#services"
-                    class="mobile-link py-2 px-3 rounded-lg text-gray-300 hover:bg-gray-900 hover:text-brand-green transition-colors">Services</a>
-                <a href="#tarifs"
-                    class="mobile-link py-2 px-3 rounded-lg text-gray-300 hover:bg-gray-900 hover:text-brand-green transition-colors">Tarifs</a>
-                <a href="#saas"
-                    class="mobile-link py-2 px-3 rounded-lg text-gray-300 hover:bg-gray-900 hover:text-brand-green transition-colors">SaaS</a>
-                <a href="#paiement"
-                    class="mobile-link py-2 px-3 rounded-lg text-gray-300 hover:bg-gray-900 hover:text-brand-green transition-colors">Paiement</a>
-                <a href="#faq"
-                    class="mobile-link py-2 px-3 rounded-lg text-gray-300 hover:bg-gray-900 hover:text-brand-green transition-colors">Infos</a>
-                <a href="#contact"
-                    class="mobile-link py-3 px-5 bg-brand-green text-black font-semibold rounded-full text-center hover:bg-white transition-all duration-300">Démarrez
-                    un projet</a>
-            </div>
-        </div>
-    </nav>
+    <main>
+        <!-- ============================================================= -->
+        <!-- HERO SECTION                                                  -->
+        <!-- ============================================================= -->
+        <section id="hero" class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 px-4 sm:px-6 lg:px-8 bg-grid-pattern border-b border-brand-border/40">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                    
+                    <!-- Left Hero Content (Clear value in < 5s) -->
+                    <div class="lg:col-span-7 text-center lg:text-left">
+                        <!-- Positioning Badge -->
+                        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-brand-surface border border-brand-border text-xs sm:text-sm text-gray-300 mb-6 reveal-node">
+                            <span class="w-2.5 h-2.5 rounded-full bg-brand-green animate-pulse"></span>
+                            <span>Agence Digitale Internationale</span>
+                        </div>
 
-    <!-- ==================== HERO ==================== -->
-    <section id="hero"
-        class="relative min-h-screen flex items-center justify-center pt-20 lg:pt-24 pb-16 px-4 sm:px-6 lg:px-8 bg-black">
-        <div class="absolute inset-0 opacity-[0.03] pointer-events-none"
-            style="background-image: radial-gradient(circle, #08EB08 1px, transparent 1px); background-size: 30px 30px;">
-        </div>
+                        <!-- Single Strategic H1 -->
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold tracking-tight text-white leading-[1.12] mb-6 reveal-node">
+                            Des solutions digitales pensées pour <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-green via-brand-green-light to-white">vos projets</span>.
+                        </h1>
 
-        <div class="max-w-5xl mx-auto text-center relative z-10">
-            <div
-                class="inline-flex items-center gap-2 px-4 py-1.5 bg-gray-900 border border-gray-800 rounded-full text-xs sm:text-sm font-medium text-gray-300 mb-6 reveal">
-                <span class="w-2 h-2 bg-brand-green rounded-full animate-pulse"></span>
-                Basé au Mali • Clients dans le monde entier
-            </div>
+                        <!-- Human, commercial, benefit-oriented text -->
+                        <p class="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed reveal-node">
+                            Oshun Web Studio crée des sites web d'exception, des applications mobiles performantes et des solutions digitales sur mesure pour accélérer votre développement.
+                        </p>
 
-            <h1
-                class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-calsans font-bold tracking-tight leading-[1.08] mb-6 text-white reveal">
-                Votre <span class="text-brand-green">vision</span>,<br>
-                notre <span class="relative">code<span
-                        class="absolute -bottom-1 left-0 w-full h-1.5 bg-brand-green/30 rounded-full"></span></span>.
-            </h1>
+                        <!-- Primary & Secondary CTA Buttons -->
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center mb-10 reveal-node">
+                            <button type="button" onclick="openQuoteModal()" class="w-full sm:w-auto px-8 py-4 bg-brand-green text-black font-extrabold text-base rounded-full hover:bg-white hover:shadow-glow transition-all duration-300 flex items-center justify-center gap-3 group">
+                                <span>Obtenir un devis</span>
+                                <svg class="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                </svg>
+                            </button>
+                            <a href="#produits" class="w-full sm:w-auto px-8 py-4 bg-brand-surface border border-brand-border text-white font-semibold text-base rounded-full hover:border-brand-green/60 hover:bg-brand-card transition-all duration-300 text-center">
+                                Découvrir nos réalisations
+                            </a>
+                        </div>
 
-            <p class="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto mb-10 reveal leading-relaxed">
-                OshunWebStudio crée des <strong class="text-white">sites web sur mesure</strong>, des <strong
-                    class="text-white">applications mobiles</strong> et des <strong class="text-white">SaaS</strong> qui
-                génèrent du revenu passif. Du Mali au monde entier — qualité premium, prix justes.
-            </p>
-
-            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center reveal">
-                <a href="#tarifs"
-                    class="w-full sm:w-auto px-8 py-4 bg-brand-green text-black font-bold rounded-full text-lg hover:bg-white hover:text-black transition-all duration-300 shadow-lg hover:shadow-xl animate-pulse-green">
-                    Voir les tarifs
-                </a>
-                <a href="#services"
-                    class="w-full sm:w-auto px-8 py-4 bg-transparent border-2 border-white text-white font-semibold rounded-full text-lg hover:bg-white hover:text-black transition-all duration-300">
-                    Nos services
-                </a>
-            </div>
-
-            <div class="flex flex-wrap justify-center items-center gap-6 mt-12 text-xs sm:text-sm text-gray-500 reveal">
-                <span>✅ Sites Vitrine</span>
-                <span>✅ E-Commerce</span>
-                <span>✅ Apps Mobiles</span>
-                <span>✅ Paiement Mobile Money</span>
-                <span>✅ SaaS</span>
-            </div>
-        </div>
-    </section>
-    <!-- ==================== SERVICES ==================== -->
-    <section id="services" class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-black">
-        <div class="max-w-6xl mx-auto">
-            <div class="text-center mb-16 reveal">
-                <span class="text-brand-green font-semibold text-sm tracking-widest uppercase">Notre Expertise</span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-calsans font-bold mt-3 mb-4 text-white">Des Solutions
-                    Digitales Sur-Mesure
-                </h2>
-                <p class="text-gray-400 max-w-xl mx-auto">De la création de votre identité web au déploiement
-                    d'applications complexes, nous transformons vos idées en plateformes performantes et rentables.</p>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-                <div
-                    class="card-hover bg-card border border-gray-800 rounded-2xl p-6 lg:p-8 reveal group cursor-default">
-                    <div
-                        class="w-12 h-12 bg-brand-green/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-green/20 transition-colors">
-                        <svg class="w-6 h-6 text-brand-green" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 0a1 1 0 01-1-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 01-1 1h-2z" />
-                        </svg>
+                        <!-- Micro-badges (real SVG icons, no emojis) -->
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs sm:text-sm text-gray-400 reveal-node pt-2 border-t border-brand-border/60">
+                            <div class="flex items-center gap-2">
+                                <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                </svg>
+                                <span>100% Sur Mesure</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                </svg>
+                                <span>Web & Mobile</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                </svg>
+                                <span>Paiement Intégré</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                </svg>
+                                <span>1 Mois Suivi Offert</span>
+                            </div>
+                        </div>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Site Vitrine Pro</h3>
-                    <p class="text-gray-400 text-sm mb-4">Asseyez la crédibilité de votre entreprise avec un site
-                        professionnel, optimisé pour le référencement local.</p>
-                    <span class="text-brand-green font-bold text-lg">à partir de 300k FCFA</span>
-                </div>
 
-                <div
-                    class="card-hover bg-card border border-gray-800 rounded-2xl p-6 lg:p-8 reveal group cursor-default">
-                    <div
-                        class="w-12 h-12 bg-brand-green/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-green/20 transition-colors">
-                        <svg class="w-6 h-6 text-brand-green" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M13 10V3L4 14h7v7l9-11h-7z" />
-                        </svg>
+                    <!-- Right Hero Showcase Visuals (Mockups, Dashboard, Mobile) -->
+                    <div class="lg:col-span-5 relative reveal-node">
+                        <div class="relative mx-auto max-w-lg lg:max-w-none">
+                            
+                            <!-- Glowing Ambient Backdrop -->
+                            <div class="absolute -inset-1.5 bg-gradient-to-tr from-brand-green/20 via-brand-green/5 to-transparent rounded-3xl blur-2xl -z-10"></div>
+
+                            <!-- Main Web Dashboard Mockup -->
+                            <div class="rounded-2xl bg-brand-surface border border-brand-border shadow-2xl overflow-hidden">
+                                <!-- Browser Window Bar -->
+                                <div class="px-4 py-3 bg-brand-card border-b border-brand-border flex items-center justify-between">
+                                    <div class="flex items-center gap-2">
+                                        <div class="w-3 h-3 rounded-full bg-red-500/80"></div>
+                                        <div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
+                                        <div class="w-3 h-3 rounded-full bg-green-500/80"></div>
+                                    </div>
+                                    <div class="px-3 py-1 rounded bg-black/60 text-gray-400 text-xs font-mono flex items-center gap-1.5">
+                                        <svg class="w-3 h-3 text-brand-green" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                                        </svg>
+                                        <span>oshunwebstudio.com/client-suite</span>
+                                    </div>
+                                    <div class="w-4"></div>
+                                </div>
+
+                                <!-- Dashboard Interface Body -->
+                                <div class="p-5 sm:p-6 space-y-4">
+                                    <div class="flex items-center justify-between">
+                                        <div>
+                                            <p class="text-xs text-gray-400">Croissance Digitale</p>
+                                            <p class="text-xl font-display font-bold text-white">+184% ce mois</p>
+                                        </div>
+                                        <span class="px-2.5 py-1 bg-brand-green/15 text-brand-green text-xs font-semibold rounded-full border border-brand-green/30">
+                                            Performance Active
+                                        </span>
+                                    </div>
+
+                                    <!-- Chart Bar Simulation -->
+                                    <div class="grid grid-cols-7 gap-2 items-end h-28 pt-4 px-2 bg-black/40 rounded-xl border border-brand-border/60">
+                                        <div class="bg-brand-border rounded-t h-35% w-full"></div>
+                                        <div class="bg-brand-border rounded-t h-50% w-full"></div>
+                                        <div class="bg-brand-border rounded-t h-40% w-full"></div>
+                                        <div class="bg-brand-border rounded-t h-70% w-full"></div>
+                                        <div class="bg-brand-border rounded-t h-60% w-full"></div>
+                                        <div class="bg-brand-border rounded-t h-85% w-full"></div>
+                                        <div class="bg-brand-green rounded-t h-95% w-full shadow-glow-sm"></div>
+                                    </div>
+
+                                    <!-- Action Metrics Mini-grid -->
+                                    <div class="grid grid-cols-2 gap-3 pt-1">
+                                        <div class="p-3 bg-brand-card rounded-xl border border-brand-border">
+                                            <div class="text-xs text-gray-400">Transactions</div>
+                                            <div class="text-base font-bold text-white mt-0.5">Direct & Sécurisé</div>
+                                        </div>
+                                        <div class="p-3 bg-brand-card rounded-xl border border-brand-border">
+                                            <div class="text-xs text-gray-400">Disponibilité</div>
+                                            <div class="text-base font-bold text-brand-green mt-0.5">99.9% Uptime</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Overlapping Floating Mobile Smartphone Frame -->
+                            <div class="absolute -bottom-6 -left-4 sm:-bottom-8 sm:-left-8 w-48 sm:w-56 rounded-2xl bg-black border-2 border-brand-border shadow-2xl p-3 transform rotate-[-2deg] transition-transform duration-300 hover:rotate-0">
+                                <div class="flex items-center justify-between pb-2 border-b border-brand-border">
+                                    <div class="w-8 h-1 bg-gray-700 rounded-full mx-auto"></div>
+                                </div>
+                                <div class="pt-3 space-y-2 text-left">
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-[10px] text-gray-400">Application</span>
+                                        <span class="text-[10px] text-brand-green font-bold">iOS / Android</span>
+                                    </div>
+                                    <div class="p-2 rounded-lg bg-brand-surface border border-brand-border">
+                                        <p class="text-[11px] font-bold text-white">Commande validée</p>
+                                        <p class="text-[9px] text-gray-400">Paiement instantané</p>
+                                    </div>
+                                    <div class="w-full py-1.5 bg-brand-green text-black text-[10px] font-bold rounded text-center">
+                                        Payer en 1 clic
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Floating Payment Validation Badge -->
+                            <div class="absolute -top-4 -right-2 sm:-top-6 sm:-right-4 bg-brand-card/95 border border-brand-green/40 shadow-glow-sm rounded-xl px-4 py-2.5 flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-full bg-brand-green/20 flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-brand-green" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-[11px] text-gray-400">Passerelle certifiée</p>
+                                    <p class="text-xs font-bold text-white">Paiement Réussi</p>
+                                </div>
+                            </div>
+
+                        </div>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Landing Page Impact</h3>
-                    <p class="text-gray-400 text-sm mb-4">Une page unique ultra-optimisée, conçue avec un seul objectif
-                        : convertir vos visiteurs en clients.</p>
-                    <span class="text-brand-green font-bold text-lg">à partir de 150k FCFA</span>
-                </div>
 
-                <div
-                    class="card-hover bg-card border border-gray-800 rounded-2xl p-6 lg:p-8 reveal group cursor-default">
-                    <div
-                        class="w-12 h-12 bg-brand-green/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-green/20 transition-colors">
-                        <svg class="w-6 h-6 text-brand-green" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
-                        </svg>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">E-Commerce Local</h3>
-                    <p class="text-gray-400 text-sm mb-4">Votre boutique clé en main. Gestion des commandes et
-                        intégration des paiements Mobile Money incluse.</p>
-                    <span class="text-brand-green font-bold text-lg">à partir de 500k FCFA</span>
-                </div>
-
-                <div
-                    class="card-hover bg-card border border-gray-800 rounded-2xl p-6 lg:p-8 reveal group cursor-default">
-                    <div
-                        class="w-12 h-12 bg-brand-green/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-green/20 transition-colors">
-                        <svg class="w-6 h-6 text-brand-green" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                        </svg>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Portfolio Élégant</h3>
-                    <p class="text-gray-400 text-sm mb-4">Démarquez-vous avec une vitrine visuelle épurée, idéale pour
-                        les freelances, artistes et consultants.</p>
-                    <span class="text-brand-green font-bold text-lg">à partir de 70k FCFA</span>
-                </div>
-
-                <div
-                    class="card-hover bg-card border border-gray-800 rounded-2xl p-6 lg:p-8 reveal group cursor-default">
-                    <div
-                        class="w-12 h-12 bg-brand-green/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-green/20 transition-colors">
-                        <svg class="w-6 h-6 text-brand-green" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                        </svg>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Application Web (SaaS)</h3>
-                    <p class="text-gray-400 text-sm mb-4">Développement sur-mesure de plateformes métiers, dashboards
-                        sécurisés et outils SaaS évolutifs.</p>
-                    <span class="text-brand-green font-bold text-lg">à partir de 800k FCFA</span>
-                </div>
-
-                <div
-                    class="card-hover bg-card border border-gray-800 rounded-2xl p-6 lg:p-8 reveal group cursor-default">
-                    <div
-                        class="w-12 h-12 bg-brand-green/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-brand-green/20 transition-colors">
-                        <svg class="w-6 h-6 text-brand-green" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
-                        </svg>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Mise en Production</h3>
-                    <p class="text-gray-400 text-sm mb-4">Déploiement sécurisé : configuration domaine, serveurs cloud,
-                        certificats SSL et emails professionnels.</p>
-                    <span class="text-brand-green font-bold text-lg">à partir de 50k FCFA</span>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ==================== TARIFS - APPS & PAIEMENT ==================== -->
-    <section id="tarifs" class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-gray-900">
-        <div class="max-w-6xl mx-auto">
-            <div class="text-center mb-16 reveal">
-                <span class="text-brand-green font-semibold text-sm tracking-widest uppercase">Investissement
-                    Rentable</span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-calsans font-bold mt-3 mb-4 text-white">Apps Mobiles &
-                    Écosystème de Paiement</h2>
-                <p class="text-gray-400 max-w-xl mx-auto">Des tarifs transparents pour propulser votre business. <br
-                        class="hidden sm:block">Prix optimisés pour le Mali et la sous-région — <a href="#contact"
-                        class="text-brand-green underline font-medium">contactez-nous</a> pour un devis international.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 mb-16">
-                <div class="bg-card rounded-2xl p-6 lg:p-8 border border-gray-800 card-hover reveal text-center">
-                    <img src="assets/icons/android.png" class="h-14 mx-auto" alt="Android">
-                    <h3 class="text-xl font-bold text-white mb-1">App Android</h3>
-                    <p class="text-gray-400 text-sm mb-3">Développement natif ciblé</p>
-                    <span class="text-brand-green font-bold text-2xl">400k FCFA</span>
-                    <p class="text-xs text-gray-500 mt-2">à partir de</p>
-                </div>
-                <div class="bg-card rounded-2xl p-6 lg:p-8 border border-gray-800 card-hover reveal text-center">
-                    <img src="assets/icons/apple.png" class="h-16 mx-auto" alt="apple">
-                    <h3 class="text-xl font-bold text-white mb-1">App iOS</h3>
-                    <p class="text-gray-400 text-sm mb-3">Expérience premium & fluide</p>
-                    <span class="text-brand-green font-bold text-2xl">500k FCFA</span>
-                    <p class="text-xs text-gray-500 mt-2">à partir de</p>
-                </div>
-                <div
-                    class="bg-card rounded-2xl p-6 lg:p-8 border border-gray-800 card-hover reveal text-center sm:col-span-2 lg:col-span-1">
-                    <img src="assets/icons/cross.png" class="h-16 mx-auto" alt="cross-platform">
-                    <h3 class="text-xl font-bold text-white mb-1">Cross Platform (Best-Seller)</h3>
-                    <p class="text-gray-400 text-sm mb-3">Une base de code, iOS & Android</p>
-                    <span class="text-brand-green font-bold text-2xl">650k FCFA</span>
-                    <p class="text-xs text-gray-500 mt-2">à partir de</p>
-                </div>
-            </div>
-
-           <div class="bg-card rounded-2xl p-8 lg:p-10 border border-gray-800 reveal">
-    <h3 class="text-2xl font-calsans font-bold mb-8 text-center text-white">💳 Intégration Paiement & Suivi Continu</h3>
-    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-        
-        <!-- Pack Starter -->
-        <div class="p-6 rounded-xl bg-orange-900/30 border border-orange-800/50 flex flex-col justify-between">
-            <div class="text-center mb-6">
-                <img src="assets/icons/orange-money.svg" class="h-14 mx-auto mb-3" alt="Pack Starter">
-                <span class="text-2xl font-bold text-orange-300 block">Pack Starter</span>
-                <p class="text-brand-green font-bold text-2xl mt-2">300k FCFA</p>
-                <p class="text-xs text-gray-400 mt-1">Passerelle Unifiée (Redirection / Popup)</p>
-            </div>
-            <ul class="text-left text-sm text-gray-300 space-y-3 border-t border-orange-800/30 pt-4">
-                <li class="flex items-start">
-                    <span class="text-brand-green mr-2 font-bold">✓</span>
-                    <span>Activation simultanée de <strong>Orange Money, Wave Mali et Moov Money</strong>.</span>
-                </li>
-                <li class="flex items-start">
-                    <span class="text-brand-green mr-2 font-bold">✓</span>
-                    <span>Intégration standard idéale pour CMS (WooCommerce, Shopify, PrestaShop).</span>
-                </li>
-                <li class="flex items-start">
-                    <span class="text-brand-green mr-2 font-bold">✓</span>
-                    <span>Accompagnement complet pour la création de votre dossier juridique (KYC Marchand).</span>
-                </li>
-                <li class="flex items-start">
-                    <span class="text-brand-green mr-2 font-bold">✓</span>
-                    <span>Sécurisation des transactions via le guichet crypté CinetPay.</span>
-                </li>
-                <li class="flex items-start">
-                    <span class="text-brand-green mr-2 font-bold">✓</span>
-                    <span>Garantie support technique de <strong>1 mois offert</strong> après la mise en ligne.</span>
-                </li>
-            </ul>
-        </div>
-
-        
-
-        <!-- Maintenance -->
-        <div class="p-6 rounded-xl bg-green-900/30 border border-green-800/50 flex flex-col justify-between">
-            <div class="text-center mb-6">
-                <img src="assets/icons/moov-money.png" class="h-14 mx-auto mb-3" alt="Maintenance Mensuelle">
-                <span class="text-2xl font-bold text-green-300 block">Maintenance</span>
-                <p class="text-brand-green font-bold text-2xl mt-2">25k FCFA <span class="text-sm font-normal text-gray-400">/ mois</span></p>
-                <p class="text-xs text-gray-400 mt-1">Sérénité Technique & Continuité de Service</p>
-            </div>
-            <ul class="text-left text-sm text-gray-300 space-y-3 border-t border-green-800/30 pt-4">
-                <li class="flex items-start">
-                    <span class="text-brand-green mr-2 font-bold">✓</span>
-                    <span>Monitoring continu (24h/24) des flux de paiement pour prévenir toute interruption de vos ventes.</span>
-                </li>
-                <li class="flex items-start">
-                    <span class="text-brand-green mr-2 font-bold">✓</span>
-                    <span>Mises à jour de sécurité régulières des modules et scripts d'intégration.</span>
-                </li>
-                <li class="flex items-start">
-                    <span class="text-brand-green mr-2 font-bold">✓</span>
-                    <span>Sauvegardes automatiques et sécurisées de votre base de données transactionnelle.</span>
-                </li>
-                <li class="flex items-start">
-                    <span class="text-brand-green mr-2 font-bold">✓</span>
-                    <span><strong>Assistance prioritaire sous 4h</strong> en cas d'anomalie ou de mise à jour des API opérateurs.</span>
-                </li>
-            </ul>
-        </div>
-
-    </div>
-</div>
-
-            <p class="text-center text-sm text-gray-500 mt-8 reveal">🌍 Les offres de paiement intègrent nativement les
-                moyens locaux les plus populaires. <strong class="text-white">Un accompagnement stratégique est inclus
-                    dans chacune de nos prestations.</strong></p>
-        </div>
-    </section>
-    <!-- ==================== PAIEMENT ==================== -->
-    <section id="paiement" class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-gray-900">
-        <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-16 reveal">
-                <span class="text-brand-green font-semibold text-sm tracking-widest uppercase">Moyens de paiement</span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-calsans font-bold mt-3 mb-4 text-white">Comment payer ?
-                </h2>
-                <p class="text-gray-400 max-w-xl mx-auto">Nous acceptons une large gamme de moyens de paiement pour vous
-                    faciliter la vie.</p>
-            </div>
-
-            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 lg:gap-6 reveal">
-
-                <div class="bg-card rounded-xl p-5 border border-gray-800 text-center card-hover">
-                    <img src="assets/icons/bank.svg" class="h-14 mx-auto mb-2" alt="Bank Transfer">
-                    <span class="text-sm font-semibold text-gray-300">Virement bancaire</span>
-                </div>
-
-                <div class="bg-card rounded-xl p-5 border border-gray-800 text-center card-hover">
-                    <img src="assets/icons/orange-money.svg" class="h-14 mx-auto mb-2" alt="Orange Money">
-                    <span class="text-sm font-semibold text-gray-300">Orange Money</span>
-                </div>
-
-                <div class="bg-card rounded-xl p-5 border border-gray-800 text-center card-hover">
-                    <img src="assets/icons/wave.png" class="h-14 mx-auto mb-2" alt="Wave">
-                    <span class="text-sm font-semibold text-gray-300">Wave</span>
-                </div>
-
-                <div class="bg-card rounded-xl p-5 border border-gray-800 text-center card-hover">
-                    <img src="assets/icons/tether.svg" class="h-14 mx-auto mb-2" alt="USDT USDC">
-                    <span class="text-sm font-semibold text-gray-300">USDT / USDC</span>
-                </div>
-
-                <div class="bg-card rounded-xl p-5 border border-gray-800 text-center card-hover">
-                    <img src="assets/icons/paypal.svg" class="h-14 mx-auto mb-2" alt="PayPal">
-                    <span class="text-sm font-semibold text-gray-300">PayPal</span>
-                </div>
-
-                <div class="bg-card rounded-xl p-5 border border-gray-800 text-center card-hover">
-                    <img src="assets/icons/skrill.svg" class="h-14 mx-auto mb-2" alt="Skrill">
-                    <span class="text-sm font-semibold text-gray-300">Skrill</span>
-                </div>
-
-            </div>
-
-            <div class="mt-10 p-6 bg-red-900/20 border border-red-800 rounded-2xl reveal">
-                <h4 class="font-bold text-red-400 mb-2 flex items-center gap-2">🚫 Nous n'acceptons PAS :</h4>
-                <ul class="text-sm text-red-300 space-y-1">
-                    <li>• Les espèces au-delà de <strong>2 000 000 FCFA</strong></li>
-                    <li>• Les chèques ni effets de commerce</li>
-                    <li>• Les paiements à crédit</li>
-                </ul>
-            </div>
-
-            <div class="mt-6 p-6 bg-card border border-gray-800 rounded-2xl reveal">
-                <h4 class="font-bold text-white mb-2 flex items-center gap-2">🔙 Politique de remboursement</h4>
-                <p class="text-sm text-gray-400">Pas de remboursement sans justification valable. En cas de
-                    remboursement accepté, le client peut réclamer <strong class="text-brand-green">uniquement 47% de la
-                        somme totale</strong> versée. Toute la somme affichée sur le devis doit être réglée <strong
-                        class="text-white">avant la livraison</strong> du projet.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== FAQ / INFOS ==================== -->
-    <section id="faq" class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-black">
-        <div class="max-w-4xl mx-auto">
-            <div class="text-center mb-16 reveal">
-                <span class="text-brand-green font-semibold text-sm tracking-widest uppercase">Infos clés</span>
-                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-calsans font-bold mt-3 mb-4 text-white">Ce qu'il faut
-                    savoir</h2>
-            </div>
-
-            <div class="space-y-4 reveal">
-                <details
-                    class="group bg-card rounded-2xl p-6 border border-gray-800 hover:border-brand-green/30 transition-colors cursor-pointer">
-                    <summary class="font-bold text-lg text-white flex items-center justify-between list-none">
-                        🤝 Comment je travaille avec d'autres développeurs
-                        <span class="text-brand-green text-xl group-open:rotate-45 transition-transform">+</span>
-                    </summary>
-                    <p class="mt-4 text-gray-400 text-sm leading-relaxed">
-                        Je dispose d'un <strong class="text-white">groupe WhatsApp</strong> avec des développeurs de
-                        confiance. Quand un projet client arrive, je poste le job dans le groupe comme une « chasse aux
-                        primes ». Les développeurs intéressés postulent, je sélectionne le meilleur profil, et je le
-                        rémunère sur le projet. <br><br>
-                        ✅ Pas de salariés à charge <br>
-                        ✅ Flexibilité totale <br>
-                        ✅ Qualité garantie par la compétition
+        <!-- ============================================================= -->
+        <!-- SERVICES SECTION (4 Core Pillars)                             -->
+        <!-- ============================================================= -->
+        <section id="services" class="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-black">
+            <div class="max-w-7xl mx-auto">
+                
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-20 reveal-node">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Nos Domaines d'Expertise</span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mt-3 mb-5">
+                        Des solutions conçues pour votre croissance
+                    </h2>
+                    <p class="text-gray-300 text-base sm:text-lg leading-relaxed">
+                        Chaque projet est unique. Nous concevons, développons et optimisons votre écosystème digital pour transformer vos visiteurs en clients.
                     </p>
-                </details>
+                </div>
 
-                <details
-                    class="group bg-card rounded-2xl p-6 border border-gray-800 hover:border-brand-green/30 transition-colors cursor-pointer">
-                    <summary class="font-bold text-lg text-white flex items-center justify-between list-none">
-                        ⚖️ Structure légale
-                        <span class="text-brand-green text-xl group-open:rotate-45 transition-transform">+</span>
-                    </summary>
-                    <p class="mt-4 text-gray-400 text-sm leading-relaxed">
-                        L'agence sera d'abord enregistrée en tant qu'<strong class="text-white">entreprise
-                            individuelle</strong> (coût : 10 000 FCFA), puis évoluera en <strong
-                            class="text-white">société individuelle</strong> une fois certains objectifs atteints. Tout
-                        sera entièrement légal et déclaré.
-                    </p>
-                </details>
+                <!-- 4 Major Service Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+                    
+                    <!-- 1. Sites Web -->
+                    <article class="interactive-card bg-brand-surface border border-brand-border rounded-2xl p-7 sm:p-9 flex flex-col justify-between reveal-node">
+                        <div>
+                            <div class="w-14 h-14 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center mb-6 text-brand-green">
+                                <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-display font-bold text-white mb-3">Sites Web</h3>
+                            <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-6">
+                                Des plateformes web modernes et ultra-rapides, pensées pour valoriser votre image et générer des conversions régulières.
+                            </p>
+                            <ul class="space-y-2.5 text-sm text-gray-300 mb-8">
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Sites vitrines d'autorité pour entreprises et organisations</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Landing pages chirurgicales orientées acquisition & vente</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Boutiques e-commerce complètes avec gestion fluide du catalogue</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Portfolios haut de gamme pour créateurs et professionnels</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="pt-6 border-t border-brand-border/60 flex items-center justify-between">
+                            <span class="text-xs font-semibold text-gray-400">Tarification sur mesure</span>
+                            <button type="button" onclick="openQuoteModal('Sites Web')" class="text-sm font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
+                                <span>Demander un devis</span>
+                                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
 
-                <details
-                    class="group bg-card rounded-2xl p-6 border border-gray-800 hover:border-brand-green/30 transition-colors cursor-pointer">
-                    <summary class="font-bold text-lg text-white flex items-center justify-between list-none">
-                        📣 Comment j'attire des clients
-                        <span class="text-brand-green text-xl group-open:rotate-45 transition-transform">+</span>
-                    </summary>
-                    <p class="mt-4 text-gray-400 text-sm leading-relaxed">
-                        • <strong class="text-white">TikTok</strong> : ma notoriété auprès de mes abonnés<br>
-                        • <strong class="text-white">YouTube</strong> : contenu éducatif + promotion<br>
-                        • <strong class="text-white">Démarchage direct</strong> : démos personnalisées pour les
-                        entreprises<br>
-                        • <strong class="text-white">Bouche à oreille</strong> : la qualité de nos livrables parle pour
-                        nous
-                    </p>
-                </details>
+                    <!-- 2. Applications -->
+                    <article class="interactive-card bg-brand-surface border border-brand-border rounded-2xl p-7 sm:p-9 flex flex-col justify-between reveal-node">
+                        <div>
+                            <div class="w-14 h-14 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center mb-6 text-brand-green">
+                                <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-display font-bold text-white mb-3">Applications</h3>
+                            <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-6">
+                                Des applications intuitives, réactives et adaptées aux usages mobiles et ordinateurs, conçues pour offrir une expérience sans friction.
+                            </p>
+                            <ul class="space-y-2.5 text-sm text-gray-300 mb-8">
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Applications web sur mesure et plateformes SaaS métier</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Applications mobiles natives pour smartphones Android</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Applications mobiles optimisées pour l'écosystème Apple iOS</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Solutions multiplateformes harmonisées avec une base de code unifiée</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="pt-6 border-t border-brand-border/60 flex items-center justify-between">
+                            <span class="text-xs font-semibold text-gray-400">Tarification sur mesure</span>
+                            <button type="button" onclick="openQuoteModal('Applications')" class="text-sm font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
+                                <span>Demander un devis</span>
+                                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
 
-                <details
-                    class="group bg-card rounded-2xl p-6 border border-gray-800 hover:border-brand-green/30 transition-colors cursor-pointer">
-                    <summary class="font-bold text-lg text-white flex items-center justify-between list-none">
-                        🎯 Qui sont nos clients ?
-                        <span class="text-brand-green text-xl group-open:rotate-45 transition-transform">+</span>
-                    </summary>
-                    <p class="mt-4 text-gray-400 text-sm leading-relaxed">
-                        Nous ciblons <strong class="text-white">les entreprises</strong> (PME, startups, grands groupes)
-                        mais aussi <strong class="text-white">les particuliers</strong> qui ont un projet digital. Du
-                        Mali à l'international — nous parlons le langage de nos clients, quel que soit leur pays.
-                    </p>
-                </details>
+                    <!-- 3. Paiement en Ligne -->
+                    <article class="interactive-card bg-brand-surface border border-brand-border rounded-2xl p-7 sm:p-9 flex flex-col justify-between reveal-node">
+                        <div>
+                            <div class="w-14 h-14 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center mb-6 text-brand-green">
+                                <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-display font-bold text-white mb-3">Paiement en Ligne</h3>
+                            <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-6">
+                                Permettez à vos clients de payer directement depuis votre site ou votre application, en toute sécurité.
+                            </p>
+                            <ul class="space-y-2.5 text-sm text-gray-300 mb-8">
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Moyens de paiement locaux : Orange Money, Wave et virement</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Moyens internationaux : Cartes bancaires (Visa, Mastercard), PayPal, Skrill</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Validation sécurisée des encaissements et notifications automatiques</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Parcours d'achat simplifié pour maximiser le taux de validation</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="pt-6 border-t border-brand-border/60 flex items-center justify-between">
+                            <span class="text-xs font-semibold text-gray-400">Tarification sur mesure</span>
+                            <button type="button" onclick="openQuoteModal('Paiement en ligne')" class="text-sm font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
+                                <span>Demander un devis</span>
+                                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- 4. Mise en Ligne & Maintenance -->
+                    <article class="interactive-card bg-brand-surface border border-brand-border rounded-2xl p-7 sm:p-9 flex flex-col justify-between reveal-node">
+                        <div>
+                            <div class="w-14 h-14 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center mb-6 text-brand-green">
+                                <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-display font-bold text-white mb-3">Mise en Ligne & Maintenance</h3>
+                            <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-6">
+                                Nous mettons votre projet en ligne et assurons sa maintenance pour une tranquillité d'esprit absolue.
+                            </p>
+                            <ul class="space-y-2.5 text-sm text-gray-300 mb-8">
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Hébergement haute disponibilité et gestion du nom de domaine</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Optimisation technique des performances et temps de chargement éclair</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span>Référencement naturel (SEO) nativement intégré dès la conception</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                    <span class="text-white font-semibold">1 mois de maintenance offert inclus pour les corrections liées au projet</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="pt-6 border-t border-brand-border/60 flex items-center justify-between">
+                            <span class="text-xs font-semibold text-gray-400">Tarification sur mesure</span>
+                            <button type="button" onclick="openQuoteModal('Mise en ligne et maintenance')" class="text-sm font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
+                                <span>Demander un devis</span>
+                                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ==================== REJOINDRE LE GROUPE DEV ==================== -->
-    <section class="py-16 lg:py-20 px-4 sm:px-6 lg:px-8 bg-gray-900 text-white">
-        <div class="max-w-4xl mx-auto text-center reveal">
-            <span class="text-brand-green font-semibold text-sm tracking-widest uppercase">Développeurs</span>
-            <h2 class="text-3xl sm:text-4xl font-calsans font-bold mt-3 mb-4">Rejoignez notre réseau</h2>
-            <p class="text-gray-400 max-w-xl mx-auto mb-8 text-sm leading-relaxed">
-                Vous êtes développeur (web, mobile, backend) ? Intégrez notre <strong class="text-brand-green">groupe
-                    WhatsApp</strong> privé et soyez notifié des projets disponibles. Travaillez en freelance, soyez
-                payé à la mission.
-            </p>
-            <a href="#contact"
-                class="inline-block px-8 py-4 bg-brand-green text-black font-bold rounded-full hover:bg-white transition-all duration-300 shadow-lg">
-                📱 Demander à rejoindre le groupe
-            </a>
-        </div>
-    </section>
+        <!-- ============================================================= -->
+        <!-- POURQUOI OSHUN (Valeur ajoutée & Positionnement)              -->
+        <!-- ============================================================= -->
+        <section id="pourquoi" class="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-brand-surface/60 border-y border-brand-border/60">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal-node">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Excellence & Méthode</span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mt-3 mb-5">
+                        Pourquoi choisir Oshun Web Studio
+                    </h2>
+                    <p class="text-gray-300 text-base sm:text-lg leading-relaxed">
+                        Nous allions exigence technique, vision commerciale et design contemporain pour livrer des produits digitaux qui génèrent des résultats réels.
+                    </p>
+                </div>
 
-    
-    <!-- ==================== CONTACT ==================== -->
-    <section id="contact" class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 bg-black">
-        <div class="max-w-3xl mx-auto text-center reveal">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                    
+                    <div class="p-7 bg-brand-card rounded-2xl border border-brand-border reveal-node">
+                        <div class="w-12 h-12 rounded-xl bg-brand-green/10 text-brand-green flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-display font-bold text-white mb-2">Solutions 100% Sur Mesure</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Chaque ligne de code et chaque écran répondent exactement à vos objectifs d'affaires. Aucun modèle impersonnel ni contrainte superflue.
+                        </p>
+                    </div>
 
-            <span class="text-brand-green font-semibold text-sm tracking-widest uppercase">
-                On démarre ?
-            </span>
+                    <div class="p-7 bg-brand-card rounded-2xl border border-brand-border reveal-node">
+                        <div class="w-12 h-12 rounded-xl bg-brand-green/10 text-brand-green flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-display font-bold text-white mb-2">Approche Moderne & Rapide</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Nous utilisons les standards actuels les plus fiables pour garantir des interfaces fluides, légères et instantanément réactives.
+                        </p>
+                    </div>
 
-            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-calsans font-bold mt-3 mb-4 text-white">
-                Prêt à concrétiser votre projet
-            </h2>
+                    <div class="p-7 bg-brand-card rounded-2xl border border-brand-border reveal-node">
+                        <div class="w-12 h-12 rounded-xl bg-brand-green/10 text-brand-green flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-display font-bold text-white mb-2">Expérience Simple & Humaine</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Zéro jargon incompréhensible. Un interlocuteur dédié vous guide avec clarté, de la première prise de contact jusqu'à la mise en ligne.
+                        </p>
+                    </div>
 
-            <p class="text-gray-400 mb-10 text-sm leading-relaxed">
-                Que vous soyez au Mali, en Afrique de l'Ouest ou ailleurs dans le monde,
-                <strong class="text-white">OshunWebStudio</strong> est là pour vous.
-                Demandez un devis gratuit, sans engagement.
-            </p>
+                    <div class="p-7 bg-brand-card rounded-2xl border border-brand-border reveal-node">
+                        <div class="w-12 h-12 rounded-xl bg-brand-green/10 text-brand-green flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-display font-bold text-white mb-2">Rayonnement International</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Capacité éprouvée à concevoir des plateformes multi-devises et multi-marchés répondant aux standards mondiaux.
+                        </p>
+                    </div>
 
-            <div class="flex flex-col sm:flex-row gap-4 justify-center flex-wrap">
+                    <div class="p-7 bg-brand-card rounded-2xl border border-brand-border reveal-node">
+                        <div class="w-12 h-12 rounded-xl bg-brand-green/10 text-brand-green flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-display font-bold text-white mb-2">SEO & Visibilité Google</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Chaque structure HTML, métadonnée et balise Schema.org est orchestrée pour que votre solution soit immédiatement comprise et valorisée par les moteurs de recherche.
+                        </p>
+                    </div>
 
-                <!-- EMAIL -->
-                <a href="mailto:oshunweb@gmail.com"
-                    class="px-7 py-4 bg-brand-green text-black font-bold rounded-full hover:bg-white hover:text-black transition-all duration-300 shadow-md text-lg flex items-center justify-center gap-3">
+                    <div class="p-7 bg-brand-card rounded-2xl border border-brand-border reveal-node">
+                        <div class="w-12 h-12 rounded-xl bg-brand-green/10 text-brand-green flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-display font-bold text-white mb-2">Paiement Échelonné & Clarté</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Un cadre transparent : 60% au lancement du développement, 40% uniquement à la livraison finale validée, avec 1 mois de support inclus.
+                        </p>
+                    </div>
 
-                    <i class="fa-solid fa-envelope text-xl"></i>
-                    <span>Email</span>
-                </a>
+                </div>
+            </div>
+        </section>
 
-                <!-- WHATSAPP -->
-                <a href="https://wa.me/22389869204" target="_blank" rel="noopener"
-                    class="px-7 py-4 bg-green-600 text-white font-bold rounded-full hover:bg-green-500 transition-all duration-300 shadow-md text-lg flex items-center justify-center gap-3">
+        <!-- ============================================================= -->
+        <!-- PROCESSUS CLIENT (7 Étapes Graphiques Claires)                 -->
+        <!-- ============================================================= -->
+        <section id="processus" class="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-black">
+            <div class="max-w-7xl mx-auto">
+                
+                <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-20 reveal-node">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Méthodologie Éprouvée</span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mt-3 mb-5">
+                        Comment se déroule votre projet
+                    </h2>
+                    <p class="text-gray-300 text-base sm:text-lg leading-relaxed">
+                        Une collaboration transparente et structurée en 7 étapes simples, de la première idée jusqu'à la mise en production.
+                    </p>
+                </div>
 
-                    <i class="fa-brands fa-whatsapp text-2xl"></i>
-                    <span>WhatsApp</span>
-                </a>
+                <!-- 7-Step Graphic Process -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-7 gap-4">
+                    
+                    <!-- Étape 1 -->
+                    <div class="p-5 bg-brand-surface border border-brand-border rounded-xl flex flex-col justify-between reveal-node">
+                        <div>
+                            <span class="inline-block w-8 h-8 rounded-lg bg-brand-card text-brand-green font-mono font-bold text-xs flex items-center justify-center border border-brand-border mb-3">01</span>
+                            <h3 class="text-base font-bold text-white mb-1.5">Présentation</h3>
+                            <p class="text-xs text-gray-400 leading-relaxed">
+                                Vous nous présentez votre projet en ligne ou en rendez-vous.
+                            </p>
+                        </div>
+                    </div>
 
-                <!-- TIKTOK -->
-                <a href="https://tiktok.com/@kalifa47y" target="_blank" rel="noopener"
-                    class="px-7 py-4 bg-white text-black font-bold rounded-full hover:bg-gray-200 transition-all duration-300 shadow-md text-lg flex items-center justify-center gap-3">
+                    <!-- Étape 2 -->
+                    <div class="p-5 bg-brand-surface border border-brand-border rounded-xl flex flex-col justify-between reveal-node">
+                        <div>
+                            <span class="inline-block w-8 h-8 rounded-lg bg-brand-card text-brand-green font-mono font-bold text-xs flex items-center justify-center border border-brand-border mb-3">02</span>
+                            <h3 class="text-base font-bold text-white mb-1.5">Définition</h3>
+                            <p class="text-xs text-gray-400 leading-relaxed">
+                                Discussion approfondie et cadrage du cahier des charges.
+                            </p>
+                        </div>
+                    </div>
 
-                    <i class="fa-brands fa-tiktok text-xl"></i>
-                    <span>TikTok</span>
-                </a>
+                    <!-- Étape 3 -->
+                    <div class="p-5 bg-brand-surface border border-brand-border rounded-xl flex flex-col justify-between reveal-node">
+                        <div>
+                            <span class="inline-block w-8 h-8 rounded-lg bg-brand-card text-brand-green font-mono font-bold text-xs flex items-center justify-center border border-brand-border mb-3">03</span>
+                            <h3 class="text-base font-bold text-white mb-1.5">Solution</h3>
+                            <p class="text-xs text-gray-400 leading-relaxed">
+                                Conception sur mesure et première proposition visuelle.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Étape 4 -->
+                    <div class="p-5 bg-brand-surface border border-brand-border rounded-xl flex flex-col justify-between reveal-node">
+                        <div>
+                            <span class="inline-block w-8 h-8 rounded-lg bg-brand-card text-brand-green font-mono font-bold text-xs flex items-center justify-center border border-brand-border mb-3">04</span>
+                            <h3 class="text-base font-bold text-white mb-1.5">Validation</h3>
+                            <p class="text-xs text-gray-400 leading-relaxed">
+                                Vous validez les orientations avant d'entamer le développement.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Étape 5 -->
+                    <div class="p-5 bg-brand-surface border-2 border-brand-green/60 rounded-xl flex flex-col justify-between reveal-node shadow-glow-sm">
+                        <div>
+                            <span class="inline-block w-8 h-8 rounded-lg bg-brand-green text-black font-mono font-bold text-xs flex items-center justify-center mb-3">05</span>
+                            <h3 class="text-base font-bold text-white mb-1.5">Développement</h3>
+                            <p class="text-xs text-gray-300 leading-relaxed">
+                                Devis établi puis versement de <strong class="text-brand-green">60 % d'avance</strong> pour démarrer.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Étape 6 -->
+                    <div class="p-5 bg-brand-surface border border-brand-border rounded-xl flex flex-col justify-between reveal-node">
+                        <div>
+                            <span class="inline-block w-8 h-8 rounded-lg bg-brand-card text-brand-green font-mono font-bold text-xs flex items-center justify-center border border-brand-border mb-3">06</span>
+                            <h3 class="text-base font-bold text-white mb-1.5">Tests & Retours</h3>
+                            <p class="text-xs text-gray-400 leading-relaxed">
+                                Démonstration concrète, retours et corrections minutieuses.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Étape 7 -->
+                    <div class="p-5 bg-brand-surface border-2 border-white/60 rounded-xl flex flex-col justify-between reveal-node">
+                        <div>
+                            <span class="inline-block w-8 h-8 rounded-lg bg-white text-black font-mono font-bold text-xs flex items-center justify-center mb-3">07</span>
+                            <h3 class="text-base font-bold text-white mb-1.5">Livraison</h3>
+                            <p class="text-xs text-gray-300 leading-relaxed">
+                                Validation finale, paiement des <strong class="text-white">40 % restants</strong> et mise en ligne avec 1 mois offert.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ============================================================= -->
+        <!-- PRODUITS DÉVELOPPÉS PAR OSHUN (Showcase Projets Réels)       -->
+        <!-- ============================================================= -->
+        <section id="produits" class="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-brand-surface/40 border-t border-brand-border/60">
+            <div class="max-w-7xl mx-auto">
+                
+                <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-20 reveal-node">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Produits & SaaS</span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mt-3 mb-5">
+                        Solutions développées par Oshun
+                    </h2>
+                    <p class="text-gray-300 text-base sm:text-lg leading-relaxed">
+                        Découvrez une sélection de plateformes, applications et logiciels conçus par notre studio pour répondre à des besoins réels.
+                    </p>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- 1. Zap2 -->
+                    <article class="interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between reveal-node">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
+                                    Z2
+                                </div>
+                                <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
+                                    SaaS IA Vidéo
+                                </span>
+                            </div>
+                            <h3 class="text-2xl font-display font-bold text-white mb-2">Zap2</h3>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                                Plateforme automatisée de repurposing vidéo transformant les flux et vidéos longues en Shorts & Reels viraux 9:16 avec sous-titres cinétiques et publication autonome.
+                            </p>
+                        </div>
+                        <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
+                            <span class="text-xs text-gray-400">En production</span>
+                            <a href="https://zap2.onrender.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
+                                <span>Voir le produit</span>
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 2. Stream Pass Manager -->
+                    <article class="interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between reveal-node">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
+                                    SP
+                                </div>
+                                <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
+                                    Gestion d'Accès
+                                </span>
+                            </div>
+                            <h3 class="text-2xl font-display font-bold text-white mb-2">Stream Pass Manager</h3>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                                Solution cloud de gestion, de sécurisation et d'attribution d'accès pour services de streaming, avec synchronisation temps réel et protection des identifiants.
+                            </p>
+                        </div>
+                        <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
+                            <span class="text-xs text-gray-400">Plateforme Métier</span>
+                            <button type="button" onclick="openQuoteModal('SaaS type Stream Pass Manager')" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
+                                <span>Étudier ce cas</span>
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- 3. Maison Alice -->
+                    <article class="interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between reveal-node">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
+                                    MA
+                                </div>
+                                <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
+                                    E-Commerce Luxe
+                                </span>
+                            </div>
+                            <h3 class="text-2xl font-display font-bold text-white mb-2">Maison Alice</h3>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                                Plateforme digitale e-commerce et vitrine expérientielle pour maison de mode et prêt-à-porter, alliant esthétique premium et parcours d'achat épuré.
+                            </p>
+                        </div>
+                        <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
+                            <span class="text-xs text-gray-400">Commerce Digital</span>
+                            <button type="button" onclick="openQuoteModal('E-commerce type Maison Alice')" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
+                                <span>Étudier ce cas</span>
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- 4. AutoPost -->
+                    <article class="interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between reveal-node">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
+                                    AP
+                                </div>
+                                <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
+                                    Marketing Automation
+                                </span>
+                            </div>
+                            <h3 class="text-2xl font-display font-bold text-white mb-2">AutoPost</h3>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                                Solution d'automatisation de diffusion multi-plateforme permettant aux marques et créateurs de programmer, synchroniser et amplifier leurs contenus.
+                            </p>
+                        </div>
+                        <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
+                            <span class="text-xs text-gray-400">Outil SaaS</span>
+                            <button type="button" onclick="openQuoteModal('Automatisation type AutoPost')" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
+                                <span>Étudier ce cas</span>
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- 5. Kansaye Froids -->
+                    <article class="interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between reveal-node">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
+                                    KF
+                                </div>
+                                <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
+                                    Site d'Entreprise
+                                </span>
+                            </div>
+                            <h3 class="text-2xl font-display font-bold text-white mb-2">Kansaye Froids</h3>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                                Vitrine web institutionnelle et commerciale dédiée aux solutions industrielles et climatiques, optimisée pour le référencement et la conversion de devis.
+                            </p>
+                        </div>
+                        <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
+                            <span class="text-xs text-gray-400">En production</span>
+                            <a href="https://kansayefroids.netlify.app/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
+                                <span>Voir le produit</span>
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card CTA Projet personnalisé -->
+                    <div class="interactive-card bg-gradient-to-br from-brand-card to-brand-surface border border-brand-green/30 rounded-2xl p-7 flex flex-col justify-between reveal-node">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-brand-green text-black flex items-center justify-center font-display font-bold text-xl mb-5 shadow-glow-sm">
+                                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 4v16m8-8H4" />
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-display font-bold text-white mb-2">Votre Projet Ici</h3>
+                            <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                                Vous avez une idée d'application, de plateforme logicielle ou de boutique sur mesure ? Donnons-lui vie ensemble.
+                            </p>
+                        </div>
+                        <button type="button" onclick="openQuoteModal()" class="w-full py-3 bg-brand-green text-black font-extrabold text-sm rounded-xl hover:bg-white transition-colors text-center">
+                            Lancer mon projet
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ============================================================= -->
+        <!-- MOYENS DE PAIEMENT (Grille de Confiance & Logos Vectoriels)    -->
+        <!-- ============================================================= -->
+        <section id="paiement" class="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-black">
+            <div class="max-w-6xl mx-auto">
+                
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal-node">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Flexibilité & Sécurité</span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mt-3 mb-5">
+                        Moyens de paiement acceptés
+                    </h2>
+                    <p class="text-gray-300 text-base sm:text-lg leading-relaxed">
+                        Pour faciliter le règlement de vos prestations, nous acceptons les moyens de paiement les plus fiables à l'échelle locale et internationale.
+                    </p>
+                </div>
+
+                <!-- Payment Methods Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+                    
+                    <!-- Volet Local -->
+                    <div class="bg-brand-surface border border-brand-border rounded-2xl p-7 sm:p-8 reveal-node">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="w-3 h-3 rounded-full bg-brand-green"></span>
+                            <h3 class="text-xl font-display font-bold text-white">Règlement Local</h3>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-6">
+                            Idéal pour nos clients en Afrique de l'Ouest avec validation instantanée.
+                        </p>
+                        <div class="grid grid-cols-3 gap-4">
+                            <div class="p-4 bg-brand-card rounded-xl border border-brand-border text-center flex flex-col items-center justify-center">
+                                <img src="assets/icons/orange-money.svg" alt="Orange Money" class="h-10 w-auto mb-2 object-contain" width="40" height="40">
+                                <span class="text-xs font-medium text-gray-300">Orange Money</span>
+                            </div>
+                            <div class="p-4 bg-brand-card rounded-xl border border-brand-border text-center flex flex-col items-center justify-center">
+                                <img src="assets/icons/wave.png" alt="Wave" class="h-10 w-auto mb-2 object-contain" width="40" height="40">
+                                <span class="text-xs font-medium text-gray-300">Wave</span>
+                            </div>
+                            <div class="p-4 bg-brand-card rounded-xl border border-brand-border text-center flex flex-col items-center justify-center">
+                                <img src="assets/icons/bank.svg" alt="Virement bancaire" class="h-10 w-auto mb-2 object-contain" width="40" height="40">
+                                <span class="text-xs font-medium text-gray-300">Virement</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Volet International -->
+                    <div class="bg-brand-surface border border-brand-border rounded-2xl p-7 sm:p-8 reveal-node">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="w-3 h-3 rounded-full bg-white"></span>
+                            <h3 class="text-xl font-display font-bold text-white">Règlement International</h3>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-6">
+                            Des solutions universelles adaptées aux virements et règlements transfrontaliers.
+                        </p>
+                        <div class="grid grid-cols-3 gap-4">
+                            <div class="p-4 bg-brand-card rounded-xl border border-brand-border text-center flex flex-col items-center justify-center">
+                                <img src="assets/icons/card.svg" alt="Carte Bancaire Visa Mastercard" class="h-10 w-auto mb-2 object-contain" width="40" height="40">
+                                <span class="text-xs font-medium text-gray-300">Carte Bancaire</span>
+                            </div>
+                            <div class="p-4 bg-brand-card rounded-xl border border-brand-border text-center flex flex-col items-center justify-center">
+                                <img src="assets/icons/paypal.svg" alt="PayPal" class="h-10 w-auto mb-2 object-contain" width="40" height="40">
+                                <span class="text-xs font-medium text-gray-300">PayPal</span>
+                            </div>
+                            <div class="p-4 bg-brand-card rounded-xl border border-brand-border text-center flex flex-col items-center justify-center">
+                                <img src="assets/icons/skrill.svg" alt="Skrill" class="h-10 w-auto mb-2 object-contain" width="40" height="40">
+                                <span class="text-xs font-medium text-gray-300">Skrill</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="mt-10 p-5 rounded-xl bg-brand-surface/70 border border-brand-border/80 text-center text-xs sm:text-sm text-gray-400 reveal-node">
+                    Toutes nos prestations font l'objet d'un contrat formel et d'une facture détaillée. Les modalités d'échéance (60% à la commande, 40% à la livraison) sont garanties par écrit.
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ============================================================= -->
+        <!-- FAQ (Questions Clés & Accordéon Accessible)                  -->
+        <!-- ============================================================= -->
+        <section id="faq" class="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-brand-surface/30 border-t border-brand-border/60">
+            <div class="max-w-4xl mx-auto">
+                
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal-node">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Questions Fréquentes</span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mt-3 mb-5">
+                        Ce qu'il faut savoir
+                    </h2>
+                    <p class="text-gray-300 text-base sm:text-lg leading-relaxed">
+                        Des réponses claires et immédiates aux interrogations les plus courantes sur notre fonctionnement.
+                    </p>
+                </div>
+
+                <div class="space-y-4 reveal-node">
+                    
+                    <details class="group bg-brand-card rounded-2xl p-6 border border-brand-border transition-colors hover:border-brand-green/40">
+                        <summary class="font-bold text-base sm:text-lg text-white flex items-center justify-between cursor-pointer list-none">
+                            <span>Comment obtenir un devis pour mon projet ?</span>
+                            <span class="w-7 h-7 rounded-full bg-brand-surface text-brand-green flex items-center justify-center font-bold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
+                        </summary>
+                        <p class="mt-4 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-brand-border/60 pt-4">
+                            Il vous suffit de cliquer sur le bouton « Obtenir un devis » sur cette page. Vous pourrez préciser le type de solution souhaité (site vitrine, application mobile, e-commerce, SaaS) et nous transmettre directement votre demande via WhatsApp ou Email. Nous revenons vers vous sous 24 heures avec une proposition détaillée.
+                        </p>
+                    </details>
+
+                    <details class="group bg-brand-card rounded-2xl p-6 border border-brand-border transition-colors hover:border-brand-green/40">
+                        <summary class="font-bold text-base sm:text-lg text-white flex items-center justify-between cursor-pointer list-none">
+                            <span>Comment se déroule la réalisation d'un projet ?</span>
+                            <span class="w-7 h-7 rounded-full bg-brand-surface text-brand-green flex items-center justify-center font-bold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
+                        </summary>
+                        <p class="mt-4 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-brand-border/60 pt-4">
+                            Notre processus suit 7 étapes clés : prise de contact, cadrage du cahier des charges, proposition de maquette, validation de la direction, développement actif avec 60% d'avance, phase de tests et ajustements avec vous, puis validation finale avec solde des 40% restants avant la mise en ligne.
+                        </p>
+                    </details>
+
+                    <details class="group bg-brand-card rounded-2xl p-6 border border-brand-border transition-colors hover:border-brand-green/40">
+                        <summary class="font-bold text-base sm:text-lg text-white flex items-center justify-between cursor-pointer list-none">
+                            <span>Quand commence le développement et quelles sont les modalités ?</span>
+                            <span class="w-7 h-7 rounded-full bg-brand-surface text-brand-green flex items-center justify-center font-bold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
+                        </summary>
+                        <p class="mt-4 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-brand-border/60 pt-4">
+                            Le développement démarre dès que le cahier des charges est validé par vos soins et que l'acompte de 60% est versé. Le reliquat de 40% n'est exigé qu'au terme des tests complets, lorsque vous validez le rendu final avant son déploiement public.
+                        </p>
+                    </details>
+
+                    <details class="group bg-brand-card rounded-2xl p-6 border border-brand-border transition-colors hover:border-brand-green/40">
+                        <summary class="font-bold text-base sm:text-lg text-white flex items-center justify-between cursor-pointer list-none">
+                            <span>Quels types de projets réalisez-vous ?</span>
+                            <span class="w-7 h-7 rounded-full bg-brand-surface text-brand-green flex items-center justify-center font-bold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
+                        </summary>
+                        <p class="mt-4 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-brand-border/60 pt-4">
+                            Nous prenons en charge la création de sites internet (vitrine, landing page, e-commerce, portfolio), d'applications mobiles (Android et iOS), d'applications web métier (SaaS, tableaux de bord de gestion), ainsi que l'intégration sécurisée de modules de paiement en ligne.
+                        </p>
+                    </details>
+
+                    <details class="group bg-brand-card rounded-2xl p-6 border border-brand-border transition-colors hover:border-brand-green/40">
+                        <summary class="font-bold text-base sm:text-lg text-white flex items-center justify-between cursor-pointer list-none">
+                            <span>Proposez-vous la maintenance après livraison ?</span>
+                            <span class="w-7 h-7 rounded-full bg-brand-surface text-brand-green flex items-center justify-center font-bold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
+                        </summary>
+                        <p class="mt-4 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-brand-border/60 pt-4">
+                            Oui. Une période de 1 mois de maintenance gratuite est systématiquement offerte après la livraison pour effectuer les vérifications et corrections éventuelles liées au projet. Par la suite, nous proposons des accompagnements de suivi technique sur mesure.
+                        </p>
+                    </details>
+
+                    <details class="group bg-brand-card rounded-2xl p-6 border border-brand-border transition-colors hover:border-brand-green/40">
+                        <summary class="font-bold text-base sm:text-lg text-white flex items-center justify-between cursor-pointer list-none">
+                            <span>Travaillez-vous avec des clients internationaux ?</span>
+                            <span class="w-7 h-7 rounded-full bg-brand-surface text-brand-green flex items-center justify-center font-bold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
+                        </summary>
+                        <p class="mt-4 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-brand-border/60 pt-4">
+                            Oui, Oshun Web Studio collabore avec des entreprises, des startups et des particuliers partout dans le monde. Nos échanges s'effectuent par visio-conférence et messagerie sécurisée, avec des contrats conformes et des moyens de paiement internationaux.
+                        </p>
+                    </details>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ============================================================= -->
+        <!-- CTA FINAL & CONFIGURATEUR DE DEVIS                            -->
+        <!-- ============================================================= -->
+        <section id="devis" class="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-black relative border-t border-brand-border/60">
+            <div class="max-w-4xl mx-auto">
+                
+                <div class="text-center mb-14 reveal-node">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Démarrons Ensemble</span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mt-3 mb-4">
+                        Vous avez un projet ? Parlons-en.
+                    </h2>
+                    <p class="text-gray-300 text-base sm:text-lg leading-relaxed">
+                        Chaque projet est unique. Obtenez une estimation claire et un retour personnalisé sous 24h.
+                    </p>
+                </div>
+
+                <!-- Integrated Fast Quote Request Engine -->
+                <div class="bg-brand-surface border border-brand-border rounded-3xl p-6 sm:p-10 shadow-2xl reveal-node">
+                    <form id="quoteInlineForm" onsubmit="event.preventDefault();" class="space-y-8">
+                        
+                        <!-- 1. Type de projet -->
+                        <div>
+                            <label class="block text-sm font-semibold text-white mb-3">1. Quel type de projet souhaitez-vous créer ?</label>
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3" id="projectTypeSelector">
+                                <button type="button" data-val="Site Web" class="quote-pill px-4 py-3 rounded-xl border border-brand-border bg-brand-card text-xs sm:text-sm font-medium text-gray-300 hover:border-brand-green text-center active-pill border-brand-green text-white bg-brand-green/10">
+                                    Site Web
+                                </button>
+                                <button type="button" data-val="Application Mobile" class="quote-pill px-4 py-3 rounded-xl border border-brand-border bg-brand-card text-xs sm:text-sm font-medium text-gray-300 hover:border-brand-green text-center">
+                                    App Mobile
+                                </button>
+                                <button type="button" data-val="Plateforme SaaS" class="quote-pill px-4 py-3 rounded-xl border border-brand-border bg-brand-card text-xs sm:text-sm font-medium text-gray-300 hover:border-brand-green text-center">
+                                    Plateforme SaaS
+                                </button>
+                                <button type="button" data-val="E-Commerce & Paiement" class="quote-pill px-4 py-3 rounded-xl border border-brand-border bg-brand-card text-xs sm:text-sm font-medium text-gray-300 hover:border-brand-green text-center">
+                                    E-Commerce
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- 2. Informations de contact -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="inlineName" class="block text-xs font-semibold text-gray-300 mb-2">Votre nom ou entreprise *</label>
+                                <input type="text" id="inlineName" required placeholder="Ex. Fatoumata Traoré / Société Alpha" class="w-full px-4 py-3 rounded-xl bg-brand-card border border-brand-border text-white text-sm focus:outline-none focus:border-brand-green">
+                            </div>
+                            <div>
+                                <label for="inlineContact" class="block text-xs font-semibold text-gray-300 mb-2">Email ou Numéro WhatsApp *</label>
+                                <input type="text" id="inlineContact" required placeholder="Ex. contact@entreprise.com ou +223..." class="w-full px-4 py-3 rounded-xl bg-brand-card border border-brand-border text-white text-sm focus:outline-none focus:border-brand-green">
+                            </div>
+                        </div>
+
+                        <!-- 3. Brève description -->
+                        <div>
+                            <label for="inlineBrief" class="block text-xs font-semibold text-gray-300 mb-2">Décrivez brièvement votre besoin ou vos objectifs</label>
+                            <textarea id="inlineBrief" rows="3" placeholder="Ex. Nous voulons lancer un site e-commerce avec paiement local et international d'ici 6 semaines..." class="w-full px-4 py-3 rounded-xl bg-brand-card border border-brand-border text-white text-sm focus:outline-none focus:border-brand-green resize-none"></textarea>
+                        </div>
+
+                        <!-- 4. Transmission simultanée (Deux canaux demandés : WhatsApp & Email) -->
+                        <div class="pt-2 border-t border-brand-border/60">
+                            <p class="text-xs text-gray-400 mb-4 text-center">Choisissez votre canal de transmission privilégié :</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                
+                                <!-- Bouton WhatsApp -->
+                                <button type="button" onclick="sendQuoteViaWhatsApp('inline')" class="py-4 px-6 bg-[#25D366] text-black font-extrabold text-sm rounded-xl hover:bg-white transition-all duration-300 flex items-center justify-center gap-2.5 shadow-lg">
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                        <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm.01 1.67c4.54 0 8.24 3.7 8.24 8.24 0 2.2-.86 4.28-2.42 5.83a8.194 8.194 0 01-5.82 2.41c-1.47 0-2.92-.4-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.188 8.188 0 01-1.26-4.38c0-4.54 3.7-8.24 8.22-8.24zm4.52 11.59c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.01-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.88.86-.88 2.09 0 1.24.9 2.43 1.03 2.6.13.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.43.53.6.19 1.15.16 1.59.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.17-.47-.3z"/>
+                                    </svg>
+                                    <span>Envoyer via WhatsApp</span>
+                                </button>
+
+                                <!-- Bouton Email -->
+                                <button type="button" onclick="sendQuoteViaEmail('inline')" class="py-4 px-6 bg-brand-surface border border-brand-border text-white font-extrabold text-sm rounded-xl hover:border-brand-green hover:bg-brand-card transition-all duration-300 flex items-center justify-center gap-2.5">
+                                    <svg class="w-5 h-5 text-brand-green" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                    </svg>
+                                    <span>Envoyer par Email</span>
+                                </button>
+
+                            </div>
+                        </div>
+
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ================================================================= -->
+    <!-- FOOTER SÉMANTIQUE                                                 -->
+    <!-- ================================================================= -->
+    <footer class="py-14 px-4 sm:px-6 lg:px-8 bg-black border-t border-brand-border/80 text-gray-400">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-brand-border/60">
+                
+                <div class="md:col-span-2 space-y-4">
+                    <img src="frame 4.svg" alt="Oshun Web Studio" class="h-10 w-auto object-contain" width="160" height="40">
+                    <p class="text-sm text-gray-300 max-w-sm leading-relaxed">
+                        Agence digitale internationale. Nous concevons des sites web, des applications mobiles et des plateformes logicielles sur mesure pour développer vos activités.
+                    </p>
+                    <p class="text-xs text-brand-green font-medium">
+                        Disponibilité mondiale • Devis sous 24h
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Navigation</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#services" class="hover:text-brand-green transition-colors">Services</a></li>
+                        <li><a href="#pourquoi" class="hover:text-brand-green transition-colors">Pourquoi Oshun</a></li>
+                        <li><a href="#processus" class="hover:text-brand-green transition-colors">Processus Client</a></li>
+                        <li><a href="#produits" class="hover:text-brand-green transition-colors">Produits & SaaS</a></li>
+                        <li><a href="#paiement" class="hover:text-brand-green transition-colors">Moyens de Paiement</a></li>
+                        <li><a href="#faq" class="hover:text-brand-green transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Contact Direct</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li>
+                            <a href="mailto:oshunweb@gmail.com" class="hover:text-brand-green transition-colors flex items-center gap-2">
+                                <svg class="w-4 h-4 text-brand-green" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                                <span>oshunweb@gmail.com</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/22373386743" target="_blank" rel="noopener noreferrer" class="hover:text-brand-green transition-colors flex items-center gap-2">
+                                <svg class="w-4 h-4 text-brand-green" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                </svg>
+                                <span>+223 73 38 67 43</span>
+                            </a>
+                        </li>
+                        <li class="pt-2">
+                            <button type="button" onclick="openQuoteModal()" class="text-xs font-bold text-brand-green hover:underline">
+                                Demander un devis sur mesure
+                            </button>
+                        </li>
+                    </ul>
+                </div>
 
             </div>
 
-            <p class="text-xs text-gray-500 mt-8 flex items-center justify-center gap-2">
-                <i class="fa-solid fa-location-dot text-brand-green"></i>
-                <span>
-                    Les prix varient selon votre pays. Un devis personnalisé vous sera fourni après prise de contact.
-                </span>
-            </p>
-
-        </div>
-    </section>
-
-    <!-- ==================== FOOTER ==================== -->
-
-    <footer class="py-10 px-4 sm:px-6 lg:px-8 bg-black text-white border-t border-gray-800">
-        <div
-            class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6 text-sm text-gray-400">
-            <img src="Frame 4.svg" alt="Oshun Web Studio" class="h-10 sm:h-12 md:h-14 lg:h-16 w-auto object-contain">
-
-            <p>&copy; <span id="currentYear">2026</span> OshunWebStudio. Tous droits réservés.</p>
-            <p class="text-xs">
-                🟢 Entreprise en cours d'immatriculation légale • Mali
-            </p>
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
+                <p>&copy; <span id="copyrightYear">2026</span> Oshun Web Studio. Tous droits réservés.</p>
+                <p>Agence Digitale Internationale • Conception Web, Mobile & SaaS</p>
+            </div>
         </div>
     </footer>
 
-    <button id="backToTop"
-        class="fixed bottom-6 right-6 z-50 w-12 h-12 bg-brand-green text-black rounded-full shadow-lg flex items-center justify-center text-xl font-bold opacity-0 pointer-events-none transition-all duration-300 hover:bg-white hover:text-black"
-        aria-label="Retour en haut" title="Retour en haut">
-        ↑
+    <!-- ================================================================= -->
+    <!-- MODAL DE DEVIS INTERACTIF (Accessibilité Clavier & Focus Trap)    -->
+    <!-- ================================================================= -->
+    <div id="quoteModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 backdrop-modal bg-black/80" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="bg-brand-surface border border-brand-border rounded-3xl w-full max-w-xl p-6 sm:p-8 shadow-2xl relative">
+            
+            <!-- Close Button -->
+            <button type="button" onclick="closeQuoteModal()" class="absolute top-5 right-5 text-gray-400 hover:text-white p-2 rounded-lg hover:bg-brand-card focus:outline-none" aria-label="Fermer la boîte de dialogue">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+
+            <h3 id="modalTitle" class="text-2xl font-display font-bold text-white mb-2">Demande de devis</h3>
+            <p class="text-gray-300 text-xs sm:text-sm mb-6">Précisez votre besoin pour recevoir une proposition adaptée sous 24h.</p>
+
+            <form onsubmit="event.preventDefault();" class="space-y-5">
+                <div>
+                    <label class="block text-xs font-semibold text-white mb-2">Type de prestation</label>
+                    <select id="modalProject" class="w-full px-4 py-3 rounded-xl bg-brand-card border border-brand-border text-white text-sm focus:outline-none focus:border-brand-green">
+                        <option value="Site Web Sur Mesure">Site Web Sur Mesure</option>
+                        <option value="Application Mobile (Android / iOS)">Application Mobile (Android / iOS)</option>
+                        <option value="Plateforme SaaS / Solution Web">Plateforme SaaS / Solution Web</option>
+                        <option value="Paiement en Ligne & E-commerce">Paiement en Ligne & E-commerce</option>
+                        <option value="Mise en Ligne & Maintenance">Mise en Ligne & Maintenance</option>
+                        <option value="Autre Projet Digital">Autre Projet Digital</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="modalName" class="block text-xs font-semibold text-gray-300 mb-2">Nom ou Organisation *</label>
+                    <input type="text" id="modalName" required placeholder="Votre nom" class="w-full px-4 py-3 rounded-xl bg-brand-card border border-brand-border text-white text-sm focus:outline-none focus:border-brand-green">
+                </div>
+
+                <div>
+                    <label for="modalContact" class="block text-xs font-semibold text-gray-300 mb-2">Email ou WhatsApp *</label>
+                    <input type="text" id="modalContact" required placeholder="contact@example.com ou +223..." class="w-full px-4 py-3 rounded-xl bg-brand-card border border-brand-border text-white text-sm focus:outline-none focus:border-brand-green">
+                </div>
+
+                <div>
+                    <label for="modalDetails" class="block text-xs font-semibold text-gray-300 mb-2">Description succincte du projet</label>
+                    <textarea id="modalDetails" rows="3" placeholder="Objectifs clés, délais souhaités..." class="w-full px-4 py-3 rounded-xl bg-brand-card border border-brand-border text-white text-sm focus:outline-none focus:border-brand-green resize-none"></textarea>
+                </div>
+
+                <div class="pt-3 border-t border-brand-border/60">
+                    <p class="text-xs text-gray-400 mb-3 text-center">Transmettre simultanément par :</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <button type="button" onclick="sendQuoteViaWhatsApp('modal')" class="py-3 px-4 bg-[#25D366] text-black font-bold text-xs rounded-xl hover:bg-white transition-colors flex items-center justify-center gap-2">
+                            <span>WhatsApp (+223 73 38 67 43)</span>
+                        </button>
+                        <button type="button" onclick="sendQuoteViaEmail('modal')" class="py-3 px-4 bg-brand-card border border-brand-border text-white font-bold text-xs rounded-xl hover:border-brand-green transition-colors flex items-center justify-center gap-2">
+                            <span>Email (oshunweb@gmail.com)</span>
+                        </button>
+                    </div>
+                </div>
+            </form>
+
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" type="button" class="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-brand-green text-black flex items-center justify-center font-bold opacity-0 pointer-events-none transition-all duration-300 hover:bg-white hover:shadow-glow focus:outline-none focus:ring-2 focus:ring-brand-green" aria-label="Remonter en haut de page">
+        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
     </button>
 
+    <!-- ================================================================= -->
+    <!-- LOGIQUE CLIENT & INTERACTIONS                                    -->
+    <!-- ================================================================= -->
     <script>
-        const menuBtn = document.getElementById('menuBtn');
-        const mobileMenu = document.getElementById('mobileMenu');
-        const bar1 = document.getElementById('bar1');
-        const bar2 = document.getElementById('bar2');
-        const bar3 = document.getElementById('bar3');
-        const mobileLinks = document.querySelectorAll('.mobile-link');
-        let menuOpen = false;
+        // Set dynamic copyright year
+        document.getElementById('copyrightYear').textContent = new Date().getFullYear();
 
-        menuBtn.addEventListener('click', () => {
-            menuOpen = !menuOpen;
-            if (menuOpen) {
-                mobileMenu.classList.remove('hidden');
-                bar1.style.transform = 'rotate(45deg) translate(4px, 4px)';
-                bar2.style.opacity = '0';
-                bar3.style.transform = 'rotate(-45deg) translate(4px, -4px)';
-                bar3.style.width = '24px';
-            } else {
-                mobileMenu.classList.add('hidden');
-                bar1.style.transform = 'rotate(0) translate(0, 0)';
-                bar2.style.opacity = '1';
-                bar3.style.transform = 'rotate(0) translate(0, 0)';
-                bar3.style.width = '20px';
-            }
-        });
-
-        mobileLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-                menuOpen = false;
-                bar1.style.transform = 'rotate(0) translate(0, 0)';
-                bar2.style.opacity = '1';
-                bar3.style.transform = 'rotate(0) translate(0, 0)';
-                bar3.style.width = '20px';
-            });
-        });
-
-        const backToTop = document.getElementById('backToTop');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 600) {
-                backToTop.classList.remove('opacity-0', 'pointer-events-none');
-                backToTop.classList.add('opacity-100');
-            } else {
-                backToTop.classList.add('opacity-0', 'pointer-events-none');
-                backToTop.classList.remove('opacity-100');
-            }
-        });
-        backToTop.addEventListener('click', () => {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-
-        const navbar = document.getElementById('navbar');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 20) {
-                navbar.classList.add('shadow-md');
-            } else {
-                navbar.classList.remove('shadow-md');
-            }
-        });
-
-        const revealElements = document.querySelectorAll('.reveal');
+        // Reveal animations on scroll
+        const revealNodes = document.querySelectorAll('.reveal-node');
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
+                    entry.target.classList.add('revealed');
                     observer.unobserve(entry.target);
                 }
             });
         }, {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
+            threshold: 0.08,
+            rootMargin: '0px 0px -40px 0px'
+        });
+        revealNodes.forEach(node => observer.observe(node));
+
+        // Mobile Menu Control
+        const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const hamburgerIcon = document.getElementById('hamburgerIcon');
+        const closeIcon = document.getElementById('closeIcon');
+
+        function toggleMobileMenu() {
+            const isClosed = mobileMenu.classList.contains('hidden');
+            if (isClosed) {
+                mobileMenu.classList.remove('hidden');
+                hamburgerIcon.classList.add('hidden');
+                closeIcon.classList.remove('hidden');
+                mobileMenuToggle.setAttribute('aria-expanded', 'true');
+            } else {
+                closeMobileMenu();
+            }
+        }
+
+        function closeMobileMenu() {
+            mobileMenu.classList.add('hidden');
+            hamburgerIcon.classList.remove('hidden');
+            closeIcon.classList.add('hidden');
+            mobileMenuToggle.setAttribute('aria-expanded', 'false');
+        }
+
+        mobileMenuToggle.addEventListener('click', toggleMobileMenu);
+
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', closeMobileMenu);
         });
 
-        revealElements.forEach(el => observer.observe(el));
+        // Back to top behavior
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 400) {
+                backToTop.classList.remove('opacity-0', 'pointer-events-none');
+                backToTop.classList.add('opacity-100');
+            } else {
+                backToTop.classList.remove('opacity-100');
+                backToTop.classList.add('opacity-0', 'pointer-events-none');
+            }
+        }, { passive: true });
 
-        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
 
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                const href = this.getAttribute('href');
-                if (href === '#') return;
-                const target = document.querySelector(href);
-                if (target) {
-                    e.preventDefault();
-                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }
+        // Inline Quote Pill Selection
+        let selectedProjectType = "Site Web";
+        const pills = document.querySelectorAll('#projectTypeSelector .quote-pill');
+        pills.forEach(pill => {
+            pill.addEventListener('click', () => {
+                pills.forEach(p => {
+                    p.classList.remove('border-brand-green', 'text-white', 'bg-brand-green/10');
+                    p.classList.add('border-brand-border', 'text-gray-300');
+                });
+                pill.classList.add('border-brand-green', 'text-white', 'bg-brand-green/10');
+                pill.classList.remove('border-brand-border', 'text-gray-300');
+                selectedProjectType = pill.getAttribute('data-val');
             });
         });
 
-        console.log('%c🟢 OshunWebStudio %c• Prêt.',
-            'color: #08EB08; font-weight: bold; font-size: 18px;',
-            'color: #fff;');
-        console.log('%cAgence digitale • Sites web • Apps • SaaS • Paiement',
-            'color: #aaa; font-size: 12px;');
+        // Quote Modal Control
+        const quoteModal = document.getElementById('quoteModal');
+
+        function openQuoteModal(preferredCategory) {
+            quoteModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            if (preferredCategory) {
+                const select = document.getElementById('modalProject');
+                for (let i = 0; i < select.options.length; i++) {
+                    if (select.options[i].value.toLowerCase().includes(preferredCategory.toLowerCase())) {
+                        select.selectedIndex = i;
+                        break;
+                    }
+                }
+            }
+        }
+
+        function closeQuoteModal() {
+            quoteModal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        quoteModal.addEventListener('click', (e) => {
+            if (e.target === quoteModal) closeQuoteModal();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !quoteModal.classList.contains('hidden')) {
+                closeQuoteModal();
+            }
+        });
+
+        // WhatsApp & Email Quote Dispatchers
+        function getQuoteData(origin) {
+            if (origin === 'modal') {
+                return {
+                    type: document.getElementById('modalProject').value,
+                    name: document.getElementById('modalName').value.trim(),
+                    contact: document.getElementById('modalContact').value.trim(),
+                    brief: document.getElementById('modalDetails').value.trim()
+                };
+            } else {
+                return {
+                    type: selectedProjectType,
+                    name: document.getElementById('inlineName').value.trim(),
+                    contact: document.getElementById('inlineContact').value.trim(),
+                    brief: document.getElementById('inlineBrief').value.trim()
+                };
+            }
+        }
+
+        function sendQuoteViaWhatsApp(origin) {
+            const data = getQuoteData(origin);
+            const name = data.name || "Client";
+            const contact = data.contact ? `\n- Contact : ${data.contact}` : "";
+            const brief = data.brief ? `\n- Description : ${data.brief}` : "";
+            
+            const message = `Bonjour Oshun Web Studio,\n\nJe souhaite obtenir un devis pour un projet :\n- Type de projet : ${data.type}\n- Demandeur : ${name}${contact}${brief}\n\nMerci de me recontacter.`;
+            
+            const encoded = encodeURIComponent(message);
+            window.open(`https://wa.me/22373386743?text=${encoded}`, '_blank');
+        }
+
+        function sendQuoteViaEmail(origin) {
+            const data = getQuoteData(origin);
+            const name = data.name || "Nouveau Client";
+            const contact = data.contact ? `\nContact : ${data.contact}` : "";
+            const brief = data.brief ? `\nDescription : ${data.brief}` : "";
+
+            const subject = encodeURIComponent(`Demande de devis - ${data.type} - ${name}`);
+            const body = encodeURIComponent(`Bonjour Oshun Web Studio,\n\nJe vous adresse ma demande de devis :\n\nType de projet : ${data.type}\nNom : ${name}${contact}${brief}\n\nDans l'attente de votre proposition,\nCordialement.`);
+
+            window.location.href = `mailto:oshunweb@gmail.com?subject=${subject}&body=${body}`;
+        }
     </script>
-
 </body>
-
 </html>
