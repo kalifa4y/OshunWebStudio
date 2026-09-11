@@ -106,45 +106,7 @@
             { "@type": "AdministrativeArea", "name": "International" },
             { "@type": "AdministrativeArea", "name": "Afrique de l'Ouest" },
             { "@type": "AdministrativeArea", "name": "Europe" }
-          ],
-          "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "Solutions Digitales",
-            "itemListElement": [
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Création de Sites Web Sur Mesure",
-                  "description": "Sites vitrines, landing pages haute conversion, e-commerce et portfolios professionnels."
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Développement d'Applications Web & Mobiles",
-                  "description": "Applications mobiles Android, iOS et plateformes web SaaS robustes et évolutives."
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Intégration de Passerelles de Paiement en Ligne",
-                  "description": "Moyens de paiement locaux (Mobile Money, virement) et internationaux (cartes bancaires, PayPal, Skrill)."
-                }
-              },
-              {
-                "@type": "Offer",
-                "itemOffered": {
-                  "@type": "Service",
-                  "name": "Mise en Ligne & Maintenance Continue",
-                  "description": "Hébergement, domaine, monitoring de performance, sécurité SSL et 1 mois de maintenance offert après livraison."
-                }
-              }
-            ]
-          }
+          ]
         },
         {
           "@type": "WebSite",
@@ -164,23 +126,23 @@
               "name": "Comment obtenir un devis pour mon projet ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Il vous suffit de cliquer sur 'Obtenir un devis' sur notre site, de préciser votre besoin via notre configurateur rapide, puis d'envoyer votre demande par WhatsApp ou par Email. Nous vous répondons sous 24 heures avec une proposition adaptée."
+                "text": "Cliquez simplement sur 'Obtenir un devis' sur notre site et transmettez votre besoin par WhatsApp ou Email. Nous vous répondons sous 24h avec une estimation personnalisée."
               }
             },
             {
               "@type": "Question",
-              "name": "Comment se déroule la collaboration sur un projet ?",
+              "name": "Comment se déroule la réalisation d'un projet ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Notre processus s'articule en 7 étapes simples : prise de contact, définition précise du cahier des charges, proposition de solution visuelle, validation de la direction, développement après versement de l'acompte de 60%, phase de tests et ajustements, puis livraison finale après règlement des 40% restants."
+                "text": "Notre collaboration s'articule en 7 étapes : présentation, cadrage, proposition visuelle, validation, développement actif, tests et retours, puis livraison et mise en ligne."
               }
             },
             {
               "@type": "Question",
-              "name": "Quand débute le développement et quelles sont les modalités de paiement ?",
+              "name": "Quand débute le développement et quelles sont les modalités ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Le développement commence immédiatement après la validation du cahier des charges et le versement d'un acompte de 60%. Le solde de 40% est réglé uniquement à la validation finale du projet, juste avant la livraison et la mise en ligne."
+                "text": "Le développement commence dès validation du cahier des charges et versement de l'acompte de 60%. Le solde de 40% est réglé uniquement à la validation finale avant mise en ligne."
               }
             },
             {
@@ -188,23 +150,23 @@
               "name": "Quels types de projets réalisez-vous ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nous concevons des sites vitrines, des landing pages orientées conversion, des boutiques e-commerce complètes, des portfolios, des applications mobiles iOS et Android, ainsi que des plateformes web logicielles et SaaS sur mesure."
+                "text": "Nous concevons des sites vitrines, landing pages, boutiques e-commerce, applications mobiles iOS et Android, ainsi que des plateformes web logicielles et SaaS sur mesure."
               }
             },
             {
               "@type": "Question",
-              "name": "Proposez-vous un accompagnement et une maintenance après la livraison ?",
+              "name": "Proposez-vous la maintenance après livraison ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Oui. Une période de 1 mois de maintenance gratuite est systématiquement incluse après la livraison pour effectuer les ajustements et corrections liés au projet. Des forfaits de suivi continu sont également disponibles selon vos besoins."
+                "text": "Oui. Une période de 1 mois de maintenance gratuite est systématiquement offerte après livraison pour assurer les corrections et vérifications du projet."
               }
             },
             {
               "@type": "Question",
-              "name": "Travaillez-vous avec des clients situés à l'international ?",
+              "name": "Travaillez-vous avec des clients internationaux ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Absolument. Oshun Web Studio est une agence digitale internationale. Nous collaborons avec des entrepreneurs, des PME, des créateurs et des institutions en Afrique de l'Ouest, en Europe et partout dans le monde."
+                "text": "Absolument. Oshun Web Studio collabore avec des clients en Afrique de l'Ouest, en Europe et partout dans le monde avec contrats et paiements sécurisés."
               }
             }
           ]
@@ -267,6 +229,9 @@
                 transform: none !important;
                 transition: none !important;
             }
+            .circuit-beam {
+                animation: none !important;
+            }
         }
 
         /* Card Interactive Surface */
@@ -284,6 +249,41 @@
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
         }
+
+        /* Circuit Imprimé Zigzag Timeline Styles */
+        .circuit-track-line {
+            background: linear-gradient(to bottom, #142017, #08EB08 50%, #142017);
+            box-shadow: 0 0 15px rgba(8, 235, 8, 0.4);
+        }
+
+        @keyframes circuitPulse {
+            0% { transform: translateY(-100%); opacity: 0; }
+            50% { opacity: 1; }
+            100% { transform: translateY(1000%); opacity: 0; }
+        }
+
+        .circuit-beam {
+            animation: circuitPulse 4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+        }
+
+        /* Print Media Styles for Official Quote Slip */
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printableQuoteSlip, #printableQuoteSlip * {
+                visibility: visible;
+            }
+            #printableQuoteSlip {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                color: #000 !important;
+                background: #fff !important;
+                padding: 24px;
+            }
+        }
     </style>
 </head>
 
@@ -295,7 +295,7 @@
     <header class="fixed top-0 left-0 w-full z-50 bg-black/85 backdrop-blur-md border-b border-brand-border/70 transition-all duration-300" id="mainHeader">
         <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between" aria-label="Navigation principale">
             
-            <!-- Brand Logo -->
+            <!-- Brand Logo (Enlarged) -->
             <a href="#hero" class="flex items-center gap-3 focus:outline-none focus:ring-2 focus:ring-brand-green rounded-lg p-1" aria-label="Retour à l'accueil Oshun Web Studio">
                 <img src="frame 4.svg" alt="Oshun Web Studio Logo" class="h-10 sm:h-12 md:h-14 w-auto object-contain" width="220" height="52">
             </a>
@@ -306,6 +306,10 @@
                 <a href="#pourquoi" class="hover:text-brand-green transition-colors py-1">Pourquoi Oshun</a>
                 <a href="#processus" class="hover:text-brand-green transition-colors py-1">Processus</a>
                 <a href="#produits" class="hover:text-brand-green transition-colors py-1">Produits</a>
+                <a href="projets.html" class="hover:text-brand-green transition-colors py-1 flex items-center gap-1">
+                    <span>Tous les projets</span>
+                    <span class="text-[10px] bg-brand-green/20 text-brand-green font-bold px-1.5 py-0.5 rounded-full">12</span>
+                </a>
                 <a href="#paiement" class="hover:text-brand-green transition-colors py-1">Paiement</a>
                 <a href="#faq" class="hover:text-brand-green transition-colors py-1">FAQ</a>
             </div>
@@ -334,6 +338,10 @@
             <a href="#pourquoi" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-card hover:text-brand-green">Pourquoi Oshun</a>
             <a href="#processus" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-card hover:text-brand-green">Processus</a>
             <a href="#produits" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-card hover:text-brand-green">Produits</a>
+            <a href="projets.html" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-card hover:text-brand-green flex items-center justify-between">
+                <span>Tous les projets</span>
+                <span class="text-xs bg-brand-green/20 text-brand-green font-bold px-2 py-0.5 rounded-full">12</span>
+            </a>
             <a href="#paiement" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-card hover:text-brand-green">Paiement</a>
             <a href="#faq" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-brand-card hover:text-brand-green">FAQ</a>
             
@@ -353,25 +361,21 @@
             <div class="max-w-7xl mx-auto">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
                     
-                    <!-- Left Hero Content (Clear value in < 5s) -->
+                    <!-- Left Hero Content -->
                     <div class="lg:col-span-7 text-center lg:text-left">
-                        <!-- Positioning Badge -->
                         <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-brand-surface border border-brand-border text-xs sm:text-sm text-gray-300 mb-6 reveal-node">
                             <span class="w-2.5 h-2.5 rounded-full bg-brand-green animate-pulse"></span>
                             <span>Agence Digitale Internationale</span>
                         </div>
 
-                        <!-- Single Strategic H1 -->
                         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold tracking-tight text-white leading-[1.12] mb-6 reveal-node">
                             Des solutions digitales pensées pour <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-green via-brand-green-light to-white">vos projets</span>.
                         </h1>
 
-                        <!-- Human, commercial, benefit-oriented text -->
                         <p class="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed reveal-node">
                             Oshun Web Studio crée des sites web d'exception, des applications mobiles performantes et des solutions digitales sur mesure pour accélérer votre développement.
                         </p>
 
-                        <!-- Primary & Secondary CTA Buttons -->
                         <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center mb-10 reveal-node">
                             <button type="button" onclick="openQuoteModal()" class="w-full sm:w-auto px-8 py-4 bg-brand-green text-black font-extrabold text-base rounded-full hover:bg-white hover:shadow-glow transition-all duration-300 flex items-center justify-center gap-3 group">
                                 <span>Obtenir un devis</span>
@@ -384,7 +388,7 @@
                             </a>
                         </div>
 
-                        <!-- Micro-badges (real SVG icons, no emojis) -->
+                        <!-- Micro-badges -->
                         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs sm:text-sm text-gray-400 reveal-node pt-2 border-t border-brand-border/60">
                             <div class="flex items-center gap-2">
                                 <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -413,16 +417,13 @@
                         </div>
                     </div>
 
-                    <!-- Right Hero Showcase Visuals (Mockups, Dashboard, Mobile) -->
+                    <!-- Right Hero Showcase Visuals -->
                     <div class="lg:col-span-5 relative reveal-node">
                         <div class="relative mx-auto max-w-lg lg:max-w-none">
-                            
-                            <!-- Glowing Ambient Backdrop -->
                             <div class="absolute -inset-1.5 bg-gradient-to-tr from-brand-green/20 via-brand-green/5 to-transparent rounded-3xl blur-2xl -z-10"></div>
 
                             <!-- Main Web Dashboard Mockup -->
                             <div class="rounded-2xl bg-brand-surface border border-brand-border shadow-2xl overflow-hidden">
-                                <!-- Browser Window Bar -->
                                 <div class="px-4 py-3 bg-brand-card border-b border-brand-border flex items-center justify-between">
                                     <div class="flex items-center gap-2">
                                         <div class="w-3 h-3 rounded-full bg-red-500/80"></div>
@@ -438,7 +439,6 @@
                                     <div class="w-4"></div>
                                 </div>
 
-                                <!-- Dashboard Interface Body -->
                                 <div class="p-5 sm:p-6 space-y-4">
                                     <div class="flex items-center justify-between">
                                         <div>
@@ -450,7 +450,6 @@
                                         </span>
                                     </div>
 
-                                    <!-- Chart Bar Simulation -->
                                     <div class="grid grid-cols-7 gap-2 items-end h-28 pt-4 px-2 bg-black/40 rounded-xl border border-brand-border/60">
                                         <div class="bg-brand-border rounded-t h-35% w-full"></div>
                                         <div class="bg-brand-border rounded-t h-50% w-full"></div>
@@ -461,7 +460,6 @@
                                         <div class="bg-brand-green rounded-t h-95% w-full shadow-glow-sm"></div>
                                     </div>
 
-                                    <!-- Action Metrics Mini-grid -->
                                     <div class="grid grid-cols-2 gap-3 pt-1">
                                         <div class="p-3 bg-brand-card rounded-xl border border-brand-border">
                                             <div class="text-xs text-gray-400">Transactions</div>
@@ -516,66 +514,58 @@
         </section>
 
         <!-- ============================================================= -->
-        <!-- SERVICES SECTION (4 Core Pillars)                             -->
+        <!-- SERVICES (Texte Épuré & Logos Officiels)                       -->
         <!-- ============================================================= -->
         <section id="services" class="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-black">
             <div class="max-w-7xl mx-auto">
                 
-                <!-- Section Header -->
                 <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-20 reveal-node">
                     <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Nos Domaines d'Expertise</span>
-                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mt-3 mb-5">
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mt-3 mb-4">
                         Des solutions conçues pour votre croissance
                     </h2>
                     <p class="text-gray-300 text-base sm:text-lg leading-relaxed">
-                        Chaque projet est unique. Nous concevons, développons et optimisons votre écosystème digital pour transformer vos visiteurs en clients.
+                        Des réalisations sur mesure, claires et performantes, orientées vers la rentabilité de votre activité.
                     </p>
                 </div>
 
-                <!-- 4 Major Service Cards -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
                     
                     <!-- 1. Sites Web -->
                     <article class="interactive-card bg-brand-surface border border-brand-border rounded-2xl p-7 sm:p-9 flex flex-col justify-between reveal-node">
                         <div>
-                            <div class="w-14 h-14 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center mb-6 text-brand-green">
-                                <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                                </svg>
+                            <div class="flex items-center justify-between mb-6">
+                                <div class="w-14 h-14 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center text-brand-green">
+                                    <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                    </svg>
+                                </div>
+                                <div class="flex gap-2">
+                                    <span class="px-2.5 py-1 bg-brand-card border border-brand-border rounded-lg text-xs font-medium text-gray-300">Vitrine</span>
+                                    <span class="px-2.5 py-1 bg-brand-card border border-brand-border rounded-lg text-xs font-medium text-gray-300">Landing</span>
+                                    <span class="px-2.5 py-1 bg-brand-card border border-brand-border rounded-lg text-xs font-medium text-gray-300">E-commerce</span>
+                                </div>
                             </div>
-                            <h3 class="text-2xl font-display font-bold text-white mb-3">Sites Web</h3>
+
+                            <h3 class="text-2xl font-display font-bold text-white mb-2">Sites Web</h3>
                             <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-6">
-                                Des plateformes web modernes et ultra-rapides, pensées pour valoriser votre image et générer des conversions régulières.
+                                Développez votre crédibilité avec des plateformes web fluides, optimisées pour convertir vos visiteurs en clients.
                             </p>
-                            <ul class="space-y-2.5 text-sm text-gray-300 mb-8">
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span>Sites vitrines d'autorité pour entreprises et organisations</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span>Landing pages chirurgicales orientées acquisition & vente</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span>Boutiques e-commerce complètes avec gestion fluide du catalogue</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span>Portfolios haut de gamme pour créateurs et professionnels</span>
-                                </li>
-                            </ul>
+
+                            <div class="grid grid-cols-2 gap-2.5 mb-6">
+                                <div class="p-3 rounded-xl bg-brand-card border border-brand-border">
+                                    <p class="text-xs text-gray-400">Vitrines & Portfolios</p>
+                                    <p class="text-sm font-bold text-white mt-0.5">Image & Notoriété</p>
+                                </div>
+                                <div class="p-3 rounded-xl bg-brand-card border border-brand-border">
+                                    <p class="text-xs text-gray-400">Landing & E-Commerce</p>
+                                    <p class="text-sm font-bold text-white mt-0.5">Ventes & Commandes</p>
+                                </div>
+                            </div>
                         </div>
-                        <div class="pt-6 border-t border-brand-border/60 flex items-center justify-between">
-                            <span class="text-xs font-semibold text-gray-400">Tarification sur mesure</span>
+
+                        <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
+                            <span class="text-xs font-semibold text-gray-400">Sur mesure</span>
                             <button type="button" onclick="openQuoteModal('Sites Web')" class="text-sm font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
                                 <span>Demander un devis</span>
                                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -585,47 +575,47 @@
                         </div>
                     </article>
 
-                    <!-- 2. Applications -->
+                    <!-- 2. Applications (Avec logos officiels Android & Apple iOS) -->
                     <article class="interactive-card bg-brand-surface border border-brand-border rounded-2xl p-7 sm:p-9 flex flex-col justify-between reveal-node">
                         <div>
-                            <div class="w-14 h-14 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center mb-6 text-brand-green">
-                                <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
-                                </svg>
+                            <div class="flex items-center justify-between mb-6">
+                                <div class="w-14 h-14 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center text-brand-green">
+                                    <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                                    </svg>
+                                </div>
+                                <!-- Official Logos Display: Android, Apple iOS -->
+                                <div class="flex items-center gap-3">
+                                    <div class="flex items-center gap-1.5 px-3 py-1 bg-brand-card border border-brand-border rounded-lg">
+                                        <img src="assets/icons/android.png" alt="Android Official" class="h-4 w-auto object-contain" width="16" height="16">
+                                        <span class="text-xs font-bold text-white">Android</span>
+                                    </div>
+                                    <div class="flex items-center gap-1.5 px-3 py-1 bg-brand-card border border-brand-border rounded-lg">
+                                        <img src="assets/icons/apple.png" alt="Apple iOS Official" class="h-4 w-auto object-contain" width="16" height="16">
+                                        <span class="text-xs font-bold text-white">iOS</span>
+                                    </div>
+                                </div>
                             </div>
-                            <h3 class="text-2xl font-display font-bold text-white mb-3">Applications</h3>
+
+                            <h3 class="text-2xl font-display font-bold text-white mb-2">Applications</h3>
                             <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-6">
-                                Des applications intuitives, réactives et adaptées aux usages mobiles et ordinateurs, conçues pour offrir une expérience sans friction.
+                                Des applications intuitives et réactives conçues pour tous les écrans, sans lenteur ni friction d'usage.
                             </p>
-                            <ul class="space-y-2.5 text-sm text-gray-300 mb-8">
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span>Applications web sur mesure et plateformes SaaS métier</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span>Applications mobiles natives pour smartphones Android</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span>Applications mobiles optimisées pour l'écosystème Apple iOS</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span>Solutions multiplateformes harmonisées avec une base de code unifiée</span>
-                                </li>
-                            </ul>
+
+                            <div class="grid grid-cols-2 gap-2.5 mb-6">
+                                <div class="p-3 rounded-xl bg-brand-card border border-brand-border">
+                                    <p class="text-xs text-gray-400">Mobiles (iOS & Android)</p>
+                                    <p class="text-sm font-bold text-white mt-0.5">Expérience Native</p>
+                                </div>
+                                <div class="p-3 rounded-xl bg-brand-card border border-brand-border">
+                                    <p class="text-xs text-gray-400">Web Apps & SaaS</p>
+                                    <p class="text-sm font-bold text-white mt-0.5">Outils Métier</p>
+                                </div>
+                            </div>
                         </div>
-                        <div class="pt-6 border-t border-brand-border/60 flex items-center justify-between">
-                            <span class="text-xs font-semibold text-gray-400">Tarification sur mesure</span>
+
+                        <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
+                            <span class="text-xs font-semibold text-gray-400">Sur mesure</span>
                             <button type="button" onclick="openQuoteModal('Applications')" class="text-sm font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
                                 <span>Demander un devis</span>
                                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -635,47 +625,42 @@
                         </div>
                     </article>
 
-                    <!-- 3. Paiement en Ligne -->
+                    <!-- 3. Paiement en Ligne (Avec logos officiels) -->
                     <article class="interactive-card bg-brand-surface border border-brand-border rounded-2xl p-7 sm:p-9 flex flex-col justify-between reveal-node">
                         <div>
-                            <div class="w-14 h-14 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center mb-6 text-brand-green">
-                                <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
-                                </svg>
+                            <div class="flex items-center justify-between mb-6">
+                                <div class="w-14 h-14 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center text-brand-green">
+                                    <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+                                    </svg>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <img src="assets/icons/orange-money.svg" alt="Orange Money" class="h-6 w-auto object-contain" width="24" height="24">
+                                    <img src="assets/icons/wave.png" alt="Wave" class="h-6 w-auto object-contain" width="24" height="24">
+                                    <img src="assets/icons/card.svg" alt="Carte Bancaire" class="h-6 w-auto object-contain" width="24" height="24">
+                                    <img src="assets/icons/paypal.svg" alt="PayPal" class="h-6 w-auto object-contain" width="24" height="24">
+                                </div>
                             </div>
-                            <h3 class="text-2xl font-display font-bold text-white mb-3">Paiement en Ligne</h3>
+
+                            <h3 class="text-2xl font-display font-bold text-white mb-2">Paiement en Ligne</h3>
                             <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-6">
-                                Permettez à vos clients de payer directement depuis votre site ou votre application, en toute sécurité.
+                                Permettez à vos clients de payer directement sur votre site ou votre application, localement comme à l'international.
                             </p>
-                            <ul class="space-y-2.5 text-sm text-gray-300 mb-8">
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span>Moyens de paiement locaux : Orange Money, Wave et virement</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span>Moyens internationaux : Cartes bancaires (Visa, Mastercard), PayPal, Skrill</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span>Validation sécurisée des encaissements et notifications automatiques</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span>Parcours d'achat simplifié pour maximiser le taux de validation</span>
-                                </li>
-                            </ul>
+
+                            <div class="grid grid-cols-2 gap-2.5 mb-6">
+                                <div class="p-3 rounded-xl bg-brand-card border border-brand-border">
+                                    <p class="text-xs text-gray-400">Mobile Money & Virement</p>
+                                    <p class="text-sm font-bold text-white mt-0.5">Afrique de l'Ouest</p>
+                                </div>
+                                <div class="p-3 rounded-xl bg-brand-card border border-brand-border">
+                                    <p class="text-xs text-gray-400">Cartes & PayPal</p>
+                                    <p class="text-sm font-bold text-white mt-0.5">International</p>
+                                </div>
+                            </div>
                         </div>
-                        <div class="pt-6 border-t border-brand-border/60 flex items-center justify-between">
-                            <span class="text-xs font-semibold text-gray-400">Tarification sur mesure</span>
+
+                        <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
+                            <span class="text-xs font-semibold text-gray-400">Sur mesure</span>
                             <button type="button" onclick="openQuoteModal('Paiement en ligne')" class="text-sm font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
                                 <span>Demander un devis</span>
                                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -688,44 +673,37 @@
                     <!-- 4. Mise en Ligne & Maintenance -->
                     <article class="interactive-card bg-brand-surface border border-brand-border rounded-2xl p-7 sm:p-9 flex flex-col justify-between reveal-node">
                         <div>
-                            <div class="w-14 h-14 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center mb-6 text-brand-green">
-                                <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                                </svg>
+                            <div class="flex items-center justify-between mb-6">
+                                <div class="w-14 h-14 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center text-brand-green">
+                                    <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                    </svg>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="px-2.5 py-1 bg-brand-green/15 text-brand-green border border-brand-green/30 rounded-lg text-xs font-bold">1 Mois Offert</span>
+                                    <span class="px-2.5 py-1 bg-brand-card border border-brand-border rounded-lg text-xs font-medium text-gray-300">99.9% Uptime</span>
+                                </div>
                             </div>
-                            <h3 class="text-2xl font-display font-bold text-white mb-3">Mise en Ligne & Maintenance</h3>
+
+                            <h3 class="text-2xl font-display font-bold text-white mb-2">Mise en Ligne & Maintenance</h3>
                             <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-6">
-                                Nous mettons votre projet en ligne et assurons sa maintenance pour une tranquillité d'esprit absolue.
+                                Nous mettons votre projet en ligne et assurons sa maintenance continue pour une tranquillité d'esprit absolue.
                             </p>
-                            <ul class="space-y-2.5 text-sm text-gray-300 mb-8">
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span>Hébergement haute disponibilité et gestion du nom de domaine</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span>Optimisation technique des performances et temps de chargement éclair</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span>Référencement naturel (SEO) nativement intégré dès la conception</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <svg class="w-4 h-4 text-brand-green flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                    </svg>
-                                    <span class="text-white font-semibold">1 mois de maintenance offert inclus pour les corrections liées au projet</span>
-                                </li>
-                            </ul>
+
+                            <div class="grid grid-cols-2 gap-2.5 mb-6">
+                                <div class="p-3 rounded-xl bg-brand-card border border-brand-border">
+                                    <p class="text-xs text-gray-400">Hébergement & Domaine</p>
+                                    <p class="text-sm font-bold text-white mt-0.5">Clé en Main</p>
+                                </div>
+                                <div class="p-3 rounded-xl bg-brand-card border border-brand-border">
+                                    <p class="text-xs text-gray-400">Corrections Gratuites</p>
+                                    <p class="text-sm font-bold text-brand-green mt-0.5">1 Mois Inclus</p>
+                                </div>
+                            </div>
                         </div>
-                        <div class="pt-6 border-t border-brand-border/60 flex items-center justify-between">
-                            <span class="text-xs font-semibold text-gray-400">Tarification sur mesure</span>
+
+                        <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
+                            <span class="text-xs font-semibold text-gray-400">Sur mesure</span>
                             <button type="button" onclick="openQuoteModal('Mise en ligne et maintenance')" class="text-sm font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
                                 <span>Demander un devis</span>
                                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -741,7 +719,7 @@
         </section>
 
         <!-- ============================================================= -->
-        <!-- POURQUOI OSHUN (Valeur ajoutée & Positionnement)              -->
+        <!-- POURQUOI OSHUN                                                -->
         <!-- ============================================================= -->
         <section id="pourquoi" class="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-brand-surface/60 border-y border-brand-border/60">
             <div class="max-w-7xl mx-auto">
@@ -765,7 +743,7 @@
                         </div>
                         <h3 class="text-xl font-display font-bold text-white mb-2">Solutions 100% Sur Mesure</h3>
                         <p class="text-gray-300 text-sm leading-relaxed">
-                            Chaque ligne de code et chaque écran répondent exactement à vos objectifs d'affaires. Aucun modèle impersonnel ni contrainte superflue.
+                            Chaque ligne de code répond exactement à vos objectifs d'affaires. Aucun modèle impersonnel ni contrainte superflue.
                         </p>
                     </div>
 
@@ -789,7 +767,7 @@
                         </div>
                         <h3 class="text-xl font-display font-bold text-white mb-2">Expérience Simple & Humaine</h3>
                         <p class="text-gray-300 text-sm leading-relaxed">
-                            Zéro jargon incompréhensible. Un interlocuteur dédié vous guide avec clarté, de la première prise de contact jusqu'à la mise en ligne.
+                            Zéro jargon incompréhensible. Un interlocuteur dédié vous guide avec clarté de la première prise de contact jusqu'à la mise en ligne.
                         </p>
                     </div>
 
@@ -801,7 +779,7 @@
                         </div>
                         <h3 class="text-xl font-display font-bold text-white mb-2">Rayonnement International</h3>
                         <p class="text-gray-300 text-sm leading-relaxed">
-                            Capacité éprouvée à concevoir des plateformes multi-devises et multi-marchés répondant aux standards mondiaux.
+                            Capacité éprouvée à concevoir des plateformes multi-devises et multi-marchés répondant aux exigences mondiales.
                         </p>
                     </div>
 
@@ -813,7 +791,7 @@
                         </div>
                         <h3 class="text-xl font-display font-bold text-white mb-2">SEO & Visibilité Google</h3>
                         <p class="text-gray-300 text-sm leading-relaxed">
-                            Chaque structure HTML, métadonnée et balise Schema.org est orchestrée pour que votre solution soit immédiatement comprise et valorisée par les moteurs de recherche.
+                            Chaque structure HTML et balise Schema.org est orchestrée pour que votre solution soit valorisée par les moteurs de recherche.
                         </p>
                     </div>
 
@@ -823,9 +801,9 @@
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                             </svg>
                         </div>
-                        <h3 class="text-xl font-display font-bold text-white mb-2">Paiement Échelonné & Clarté</h3>
+                        <h3 class="text-xl font-display font-bold text-white mb-2">Paiement Échelonné Garanti</h3>
                         <p class="text-gray-300 text-sm leading-relaxed">
-                            Un cadre transparent : 60% au lancement du développement, 40% uniquement à la livraison finale validée, avec 1 mois de support inclus.
+                            60 % d'avance au lancement du développement, et 40 % restants uniquement à la livraison finale validée, avec 1 mois de support offert.
                         </p>
                     </div>
 
@@ -834,124 +812,184 @@
         </section>
 
         <!-- ============================================================= -->
-        <!-- PROCESSUS CLIENT (7 Étapes Graphiques Claires)                 -->
+        <!-- PROCESSUS CLIENT (Zigzag Circuit Imprimé Lumineux)            -->
         <!-- ============================================================= -->
-        <section id="processus" class="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-black">
-            <div class="max-w-7xl mx-auto">
+        <section id="processus" class="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-black relative overflow-hidden">
+            <div class="max-w-6xl mx-auto relative">
                 
-                <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-20 reveal-node">
+                <div class="text-center max-w-3xl mx-auto mb-20 reveal-node">
                     <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Méthodologie Éprouvée</span>
-                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mt-3 mb-5">
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mt-3 mb-4">
                         Comment se déroule votre projet
                     </h2>
                     <p class="text-gray-300 text-base sm:text-lg leading-relaxed">
-                        Une collaboration transparente et structurée en 7 étapes simples, de la première idée jusqu'à la mise en production.
+                        Un parcours transparent en 7 étapes reliées de façon fluide, de la première idée jusqu'à la mise en ligne.
                     </p>
                 </div>
 
-                <!-- 7-Step Graphic Process -->
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-7 gap-4">
+                <!-- Zigzag Circuit Board Timeline Container -->
+                <div class="relative">
                     
-                    <!-- Étape 1 -->
-                    <div class="p-5 bg-brand-surface border border-brand-border rounded-xl flex flex-col justify-between reveal-node">
-                        <div>
-                            <span class="inline-block w-8 h-8 rounded-lg bg-brand-card text-brand-green font-mono font-bold text-xs flex items-center justify-center border border-brand-border mb-3">01</span>
-                            <h3 class="text-base font-bold text-white mb-1.5">Présentation</h3>
-                            <p class="text-xs text-gray-400 leading-relaxed">
-                                Vous nous présentez votre projet en ligne ou en rendez-vous.
-                            </p>
-                        </div>
+                    <!-- Vertical Circuit Track Line (Center on Desktop, Left on Mobile) -->
+                    <div class="absolute top-4 bottom-4 left-6 lg:left-1/2 w-1 -translate-x-1/2 circuit-track-line rounded-full overflow-hidden">
+                        <div class="w-full h-32 bg-white/80 circuit-beam blur-sm"></div>
                     </div>
 
-                    <!-- Étape 2 -->
-                    <div class="p-5 bg-brand-surface border border-brand-border rounded-xl flex flex-col justify-between reveal-node">
-                        <div>
-                            <span class="inline-block w-8 h-8 rounded-lg bg-brand-card text-brand-green font-mono font-bold text-xs flex items-center justify-center border border-brand-border mb-3">02</span>
-                            <h3 class="text-base font-bold text-white mb-1.5">Définition</h3>
-                            <p class="text-xs text-gray-400 leading-relaxed">
-                                Discussion approfondie et cadrage du cahier des charges.
-                            </p>
+                    <!-- Steps List in Alternating Zigzag Layout -->
+                    <div class="space-y-12 lg:space-y-16 relative">
+                        
+                        <!-- Step 01 (Left on desktop) -->
+                        <div class="relative flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pl-14 lg:pl-0 reveal-node">
+                            <div class="lg:w-[45%] lg:text-right">
+                                <div class="bg-brand-surface border border-brand-border p-6 rounded-2xl interactive-card">
+                                    <span class="text-xs font-mono font-bold text-brand-green uppercase tracking-wider">Étape 01</span>
+                                    <h3 class="text-xl font-display font-bold text-white mt-1 mb-2">Présentation</h3>
+                                    <p class="text-sm text-gray-300 leading-relaxed">
+                                        Vous nous présentez votre projet en ligne ou lors d'un rendez-vous pour faire connaissance.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Center Circuit Node -->
+                            <div class="absolute left-6 lg:left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-brand-surface border-2 border-brand-green flex items-center justify-center text-brand-green font-mono font-bold text-xs shadow-glow-sm">
+                                01
+                            </div>
+                            <div class="hidden lg:block lg:w-[45%]"></div>
                         </div>
-                    </div>
 
-                    <!-- Étape 3 -->
-                    <div class="p-5 bg-brand-surface border border-brand-border rounded-xl flex flex-col justify-between reveal-node">
-                        <div>
-                            <span class="inline-block w-8 h-8 rounded-lg bg-brand-card text-brand-green font-mono font-bold text-xs flex items-center justify-center border border-brand-border mb-3">03</span>
-                            <h3 class="text-base font-bold text-white mb-1.5">Solution</h3>
-                            <p class="text-xs text-gray-400 leading-relaxed">
-                                Conception sur mesure et première proposition visuelle.
-                            </p>
+                        <!-- Step 02 (Right on desktop) -->
+                        <div class="relative flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pl-14 lg:pl-0 reveal-node">
+                            <div class="hidden lg:block lg:w-[45%]"></div>
+                            <!-- Center Circuit Node -->
+                            <div class="absolute left-6 lg:left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-brand-surface border-2 border-brand-green flex items-center justify-center text-brand-green font-mono font-bold text-xs shadow-glow-sm">
+                                02
+                            </div>
+                            <div class="lg:w-[45%]">
+                                <div class="bg-brand-surface border border-brand-border p-6 rounded-2xl interactive-card">
+                                    <span class="text-xs font-mono font-bold text-brand-green uppercase tracking-wider">Étape 02</span>
+                                    <h3 class="text-xl font-display font-bold text-white mt-1 mb-2">Définition</h3>
+                                    <p class="text-sm text-gray-300 leading-relaxed">
+                                        Échange approfondi et cadrage précis de vos besoins pour poser un cahier des charges clair.
+                                    </p>
+                                </div>
+                            </div>
                         </div>
-                    </div>
 
-                    <!-- Étape 4 -->
-                    <div class="p-5 bg-brand-surface border border-brand-border rounded-xl flex flex-col justify-between reveal-node">
-                        <div>
-                            <span class="inline-block w-8 h-8 rounded-lg bg-brand-card text-brand-green font-mono font-bold text-xs flex items-center justify-center border border-brand-border mb-3">04</span>
-                            <h3 class="text-base font-bold text-white mb-1.5">Validation</h3>
-                            <p class="text-xs text-gray-400 leading-relaxed">
-                                Vous validez les orientations avant d'entamer le développement.
-                            </p>
+                        <!-- Step 03 (Left on desktop) -->
+                        <div class="relative flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pl-14 lg:pl-0 reveal-node">
+                            <div class="lg:w-[45%] lg:text-right">
+                                <div class="bg-brand-surface border border-brand-border p-6 rounded-2xl interactive-card">
+                                    <span class="text-xs font-mono font-bold text-brand-green uppercase tracking-wider">Étape 03</span>
+                                    <h3 class="text-xl font-display font-bold text-white mt-1 mb-2">Solution</h3>
+                                    <p class="text-sm text-gray-300 leading-relaxed">
+                                        Conception sur mesure et première proposition visuelle pour valider l'ergonomie.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Center Circuit Node -->
+                            <div class="absolute left-6 lg:left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-brand-surface border-2 border-brand-green flex items-center justify-center text-brand-green font-mono font-bold text-xs shadow-glow-sm">
+                                03
+                            </div>
+                            <div class="hidden lg:block lg:w-[45%]"></div>
                         </div>
-                    </div>
 
-                    <!-- Étape 5 -->
-                    <div class="p-5 bg-brand-surface border-2 border-brand-green/60 rounded-xl flex flex-col justify-between reveal-node shadow-glow-sm">
-                        <div>
-                            <span class="inline-block w-8 h-8 rounded-lg bg-brand-green text-black font-mono font-bold text-xs flex items-center justify-center mb-3">05</span>
-                            <h3 class="text-base font-bold text-white mb-1.5">Développement</h3>
-                            <p class="text-xs text-gray-300 leading-relaxed">
-                                Devis établi puis versement de <strong class="text-brand-green">60 % d'avance</strong> pour démarrer.
-                            </p>
+                        <!-- Step 04 (Right on desktop) -->
+                        <div class="relative flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pl-14 lg:pl-0 reveal-node">
+                            <div class="hidden lg:block lg:w-[45%]"></div>
+                            <!-- Center Circuit Node -->
+                            <div class="absolute left-6 lg:left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-brand-surface border-2 border-brand-green flex items-center justify-center text-brand-green font-mono font-bold text-xs shadow-glow-sm">
+                                04
+                            </div>
+                            <div class="lg:w-[45%]">
+                                <div class="bg-brand-surface border border-brand-border p-6 rounded-2xl interactive-card">
+                                    <span class="text-xs font-mono font-bold text-brand-green uppercase tracking-wider">Étape 04</span>
+                                    <h3 class="text-xl font-display font-bold text-white mt-1 mb-2">Validation</h3>
+                                    <p class="text-sm text-gray-300 leading-relaxed">
+                                        Vous validez la maquette et les fonctionnalités avant de lancer le code.
+                                    </p>
+                                </div>
+                            </div>
                         </div>
-                    </div>
 
-                    <!-- Étape 6 -->
-                    <div class="p-5 bg-brand-surface border border-brand-border rounded-xl flex flex-col justify-between reveal-node">
-                        <div>
-                            <span class="inline-block w-8 h-8 rounded-lg bg-brand-card text-brand-green font-mono font-bold text-xs flex items-center justify-center border border-brand-border mb-3">06</span>
-                            <h3 class="text-base font-bold text-white mb-1.5">Tests & Retours</h3>
-                            <p class="text-xs text-gray-400 leading-relaxed">
-                                Démonstration concrète, retours et corrections minutieuses.
-                            </p>
+                        <!-- Step 05 (Left on desktop - 60% avance mise en valeur) -->
+                        <div class="relative flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pl-14 lg:pl-0 reveal-node">
+                            <div class="lg:w-[45%] lg:text-right">
+                                <div class="bg-brand-surface border-2 border-brand-green p-6 rounded-2xl interactive-card shadow-glow-sm">
+                                    <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-brand-green/20 text-brand-green text-xs font-bold mb-2">
+                                        Étape Clé
+                                    </div>
+                                    <h3 class="text-xl font-display font-bold text-white mb-2">Développement</h3>
+                                    <p class="text-sm text-gray-300 leading-relaxed">
+                                        Établissement du devis validé, versement de <strong class="text-brand-green">60 % d'avance</strong> et démarrage actif du développement.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Center Circuit Node -->
+                            <div class="absolute left-6 lg:left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-brand-green text-black flex items-center justify-center font-mono font-extrabold text-sm shadow-glow">
+                                05
+                            </div>
+                            <div class="hidden lg:block lg:w-[45%]"></div>
                         </div>
-                    </div>
 
-                    <!-- Étape 7 -->
-                    <div class="p-5 bg-brand-surface border-2 border-white/60 rounded-xl flex flex-col justify-between reveal-node">
-                        <div>
-                            <span class="inline-block w-8 h-8 rounded-lg bg-white text-black font-mono font-bold text-xs flex items-center justify-center mb-3">07</span>
-                            <h3 class="text-base font-bold text-white mb-1.5">Livraison</h3>
-                            <p class="text-xs text-gray-300 leading-relaxed">
-                                Validation finale, paiement des <strong class="text-white">40 % restants</strong> et mise en ligne avec 1 mois offert.
-                            </p>
+                        <!-- Step 06 (Right on desktop) -->
+                        <div class="relative flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pl-14 lg:pl-0 reveal-node">
+                            <div class="hidden lg:block lg:w-[45%]"></div>
+                            <!-- Center Circuit Node -->
+                            <div class="absolute left-6 lg:left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-brand-surface border-2 border-brand-green flex items-center justify-center text-brand-green font-mono font-bold text-xs shadow-glow-sm">
+                                06
+                            </div>
+                            <div class="lg:w-[45%]">
+                                <div class="bg-brand-surface border border-brand-border p-6 rounded-2xl interactive-card">
+                                    <span class="text-xs font-mono font-bold text-brand-green uppercase tracking-wider">Étape 06</span>
+                                    <h3 class="text-xl font-display font-bold text-white mt-1 mb-2">Tests & Retours</h3>
+                                    <p class="text-sm text-gray-300 leading-relaxed">
+                                        Présentation concrète de votre plateforme, recueil de vos retours et ajustements de finition.
+                                    </p>
+                                </div>
+                            </div>
                         </div>
-                    </div>
 
+                        <!-- Step 07 (Left on desktop - 40% & Livraison) -->
+                        <div class="relative flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pl-14 lg:pl-0 reveal-node">
+                            <div class="lg:w-[45%] lg:text-right">
+                                <div class="bg-brand-surface border-2 border-white/70 p-6 rounded-2xl interactive-card">
+                                    <span class="text-xs font-mono font-bold text-white uppercase tracking-wider">Étape 07</span>
+                                    <h3 class="text-xl font-display font-bold text-white mt-1 mb-2">Livraison & 1 Mois Inclus</h3>
+                                    <p class="text-sm text-gray-300 leading-relaxed">
+                                        Validation finale, règlement des <strong class="text-white">40 % restants</strong>, déploiement public et <strong class="text-brand-green">1 mois de maintenance offert</strong>.
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- Center Circuit Node -->
+                            <div class="absolute left-6 lg:left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-white text-black flex items-center justify-center font-mono font-extrabold text-sm shadow-md">
+                                07
+                            </div>
+                            <div class="hidden lg:block lg:w-[45%]"></div>
+                        </div>
+
+                    </div>
                 </div>
 
             </div>
         </section>
 
         <!-- ============================================================= -->
-        <!-- PRODUITS DÉVELOPPÉS PAR OSHUN (Showcase Projets Réels)       -->
+        <!-- PRODUITS & SAAS (Showcase + Bouton Page Projets)             -->
         <!-- ============================================================= -->
         <section id="produits" class="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-brand-surface/40 border-t border-brand-border/60">
             <div class="max-w-7xl mx-auto">
                 
                 <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-20 reveal-node">
-                    <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Produits & SaaS</span>
-                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mt-3 mb-5">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Nos Réalisations</span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mt-3 mb-4">
                         Solutions développées par Oshun
                     </h2>
                     <p class="text-gray-300 text-base sm:text-lg leading-relaxed">
-                        Découvrez une sélection de plateformes, applications et logiciels conçus par notre studio pour répondre à des besoins réels.
+                        Un aperçu de nos produits logiciels, applications et plateformes e-commerce conçus pour des besoins réels.
                     </p>
                 </div>
 
-                <!-- Products Grid -->
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Top Products Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-14">
                     
                     <!-- 1. Zap2 -->
                     <article class="interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between reveal-node">
@@ -966,7 +1004,7 @@
                             </div>
                             <h3 class="text-2xl font-display font-bold text-white mb-2">Zap2</h3>
                             <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                                Plateforme automatisée de repurposing vidéo transformant les flux et vidéos longues en Shorts & Reels viraux 9:16 avec sous-titres cinétiques et publication autonome.
+                                Plateforme automatisée de repurposing vidéo transformant les vidéos longues en Shorts & Reels 9:16 avec sous-titres cinétiques.
                             </p>
                         </div>
                         <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
@@ -980,25 +1018,25 @@
                         </div>
                     </article>
 
-                    <!-- 2. Stream Pass Manager -->
+                    <!-- 2. FereWari -->
                     <article class="interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between reveal-node">
                         <div>
                             <div class="flex items-center justify-between mb-5">
                                 <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
-                                    SP
+                                    FW
                                 </div>
                                 <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
-                                    Gestion d'Accès
+                                    PWA & Gestion
                                 </span>
                             </div>
-                            <h3 class="text-2xl font-display font-bold text-white mb-2">Stream Pass Manager</h3>
+                            <h3 class="text-2xl font-display font-bold text-white mb-2">FereWari</h3>
                             <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                                Solution cloud de gestion, de sécurisation et d'attribution d'accès pour services de streaming, avec synchronisation temps réel et protection des identifiants.
+                                Application Progressive Web Offline-First ultra-rapide conçue pour la gestion des stocks, ventes et trésorerie des commerçants et artisans.
                             </p>
                         </div>
                         <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
-                            <span class="text-xs text-gray-400">Plateforme Métier</span>
-                            <button type="button" onclick="openQuoteModal('SaaS type Stream Pass Manager')" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
+                            <span class="text-xs text-gray-400">Application PWA</span>
+                            <button type="button" onclick="openQuoteModal('Solution type FereWari')" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
                                 <span>Étudier ce cas</span>
                                 <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
@@ -1020,7 +1058,7 @@
                             </div>
                             <h3 class="text-2xl font-display font-bold text-white mb-2">Maison Alice</h3>
                             <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                                Plateforme digitale e-commerce et vitrine expérientielle pour maison de mode et prêt-à-porter, alliant esthétique premium et parcours d'achat épuré.
+                                Plateforme digitale e-commerce et vitrine de prêt-à-porter haut de gamme alliant esthétique luxueuse et commandes instantanées.
                             </p>
                         </div>
                         <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
@@ -1034,25 +1072,25 @@
                         </div>
                     </article>
 
-                    <!-- 4. AutoPost -->
+                    <!-- 4. ImmoMali -->
                     <article class="interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between reveal-node">
                         <div>
                             <div class="flex items-center justify-between mb-5">
                                 <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
-                                    AP
+                                    IM
                                 </div>
                                 <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
-                                    Marketing Automation
+                                    SaaS Immobilier
                                 </span>
                             </div>
-                            <h3 class="text-2xl font-display font-bold text-white mb-2">AutoPost</h3>
+                            <h3 class="text-2xl font-display font-bold text-white mb-2">ImmoMali</h3>
                             <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                                Solution d'automatisation de diffusion multi-plateforme permettant aux marques et créateurs de programmer, synchroniser et amplifier leurs contenus.
+                                Solution web complète pour agences immobilières facilitant la gestion des baux, mandats, annonces et paiements de loyers.
                             </p>
                         </div>
                         <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
-                            <span class="text-xs text-gray-400">Outil SaaS</span>
-                            <button type="button" onclick="openQuoteModal('Automatisation type AutoPost')" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
+                            <span class="text-xs text-gray-400">Plateforme Métier</span>
+                            <button type="button" onclick="openQuoteModal('Plateforme type ImmoMali')" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
                                 <span>Étudier ce cas</span>
                                 <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
@@ -1069,12 +1107,12 @@
                                     KF
                                 </div>
                                 <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
-                                    Site d'Entreprise
+                                    Site Institutionnel
                                 </span>
                             </div>
                             <h3 class="text-2xl font-display font-bold text-white mb-2">Kansaye Froids</h3>
                             <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                                Vitrine web institutionnelle et commerciale dédiée aux solutions industrielles et climatiques, optimisée pour le référencement et la conversion de devis.
+                                Vitrine web pour entreprise de génie frigorifique et climatisation, optimisée pour le référencement et les demandes de devis d'entreprises.
                             </p>
                         </div>
                         <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
@@ -1088,31 +1126,50 @@
                         </div>
                     </article>
 
-                    <!-- Card CTA Projet personnalisé -->
-                    <div class="interactive-card bg-gradient-to-br from-brand-card to-brand-surface border border-brand-green/30 rounded-2xl p-7 flex flex-col justify-between reveal-node">
+                    <!-- 6. NekaWari -->
+                    <article class="interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between reveal-node">
                         <div>
-                            <div class="w-12 h-12 rounded-xl bg-brand-green text-black flex items-center justify-center font-display font-bold text-xl mb-5 shadow-glow-sm">
-                                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 4v16m8-8H4" />
-                                </svg>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
+                                    NW
+                                </div>
+                                <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
+                                    Fintech & Budget
+                                </span>
                             </div>
-                            <h3 class="text-2xl font-display font-bold text-white mb-2">Votre Projet Ici</h3>
+                            <h3 class="text-2xl font-display font-bold text-white mb-2">NekaWari</h3>
                             <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                                Vous avez une idée d'application, de plateforme logicielle ou de boutique sur mesure ? Donnons-lui vie ensemble.
+                                Application fintech de suivi budgétaire et de planification financière pour piloter sereinement entrées, sorties et épargne.
                             </p>
                         </div>
-                        <button type="button" onclick="openQuoteModal()" class="w-full py-3 bg-brand-green text-black font-extrabold text-sm rounded-xl hover:bg-white transition-colors text-center">
-                            Lancer mon projet
-                        </button>
-                    </div>
+                        <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
+                            <span class="text-xs text-gray-400">Application Web</span>
+                            <button type="button" onclick="openQuoteModal('Application type NekaWari')" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
+                                <span>Étudier ce cas</span>
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
 
+                </div>
+
+                <!-- Call to Action Banner to View All 12 Projects -->
+                <div class="text-center reveal-node">
+                    <a href="projets.html" class="inline-flex items-center gap-3 px-8 py-4 bg-brand-surface border border-brand-green/50 text-white font-bold text-base rounded-full hover:bg-brand-green hover:text-black hover:shadow-glow transition-all duration-300 group">
+                        <span>Explorer l'ensemble de nos 12 projets</span>
+                        <svg class="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </a>
                 </div>
 
             </div>
         </section>
 
         <!-- ============================================================= -->
-        <!-- MOYENS DE PAIEMENT (Grille de Confiance & Logos Vectoriels)    -->
+        <!-- MOYENS DE PAIEMENT (Conservés Intacts)                        -->
         <!-- ============================================================= -->
         <section id="paiement" class="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-black">
             <div class="max-w-6xl mx-auto">
@@ -1190,81 +1247,117 @@
         </section>
 
         <!-- ============================================================= -->
-        <!-- FAQ (Questions Clés & Accordéon Accessible)                  -->
+        <!-- FAQ (Lisibilité Maximale & Phrase Clé en 1 Seconde)           -->
         <!-- ============================================================= -->
         <section id="faq" class="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-brand-surface/30 border-t border-brand-border/60">
             <div class="max-w-4xl mx-auto">
                 
                 <div class="text-center max-w-3xl mx-auto mb-16 reveal-node">
                     <span class="text-xs font-bold uppercase tracking-widest text-brand-green">Questions Fréquentes</span>
-                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mt-3 mb-5">
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mt-3 mb-4">
                         Ce qu'il faut savoir
                     </h2>
                     <p class="text-gray-300 text-base sm:text-lg leading-relaxed">
-                        Des réponses claires et immédiates aux interrogations les plus courantes sur notre fonctionnement.
+                        Des réponses directes et immédiates pour comprendre notre façon de travailler en un coup d'œil.
                     </p>
                 </div>
 
                 <div class="space-y-4 reveal-node">
                     
+                    <!-- Q1 -->
                     <details class="group bg-brand-card rounded-2xl p-6 border border-brand-border transition-colors hover:border-brand-green/40">
                         <summary class="font-bold text-base sm:text-lg text-white flex items-center justify-between cursor-pointer list-none">
                             <span>Comment obtenir un devis pour mon projet ?</span>
                             <span class="w-7 h-7 rounded-full bg-brand-surface text-brand-green flex items-center justify-center font-bold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
                         </summary>
-                        <p class="mt-4 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-brand-border/60 pt-4">
-                            Il vous suffit de cliquer sur le bouton « Obtenir un devis » sur cette page. Vous pourrez préciser le type de solution souhaité (site vitrine, application mobile, e-commerce, SaaS) et nous transmettre directement votre demande via WhatsApp ou Email. Nous revenons vers vous sous 24 heures avec une proposition détaillée.
-                        </p>
+                        <div class="mt-4 border-t border-brand-border/60 pt-4 space-y-2">
+                            <p class="text-white font-bold text-sm sm:text-base leading-snug">
+                                Réponse rapide : Cliquez sur « Obtenir un devis », renseignez votre contact et recevez une estimation sous 24h par WhatsApp ou Email.
+                            </p>
+                            <p class="text-gray-400 text-xs sm:text-sm leading-relaxed">
+                                Le champ de description est <strong>totalement optionnel</strong> : le simple fait d'indiquer votre contact suffit pour que nous planifiions un court échange de cadrage gratuit.
+                            </p>
+                        </div>
                     </details>
 
+                    <!-- Q2 -->
                     <details class="group bg-brand-card rounded-2xl p-6 border border-brand-border transition-colors hover:border-brand-green/40">
                         <summary class="font-bold text-base sm:text-lg text-white flex items-center justify-between cursor-pointer list-none">
                             <span>Comment se déroule la réalisation d'un projet ?</span>
                             <span class="w-7 h-7 rounded-full bg-brand-surface text-brand-green flex items-center justify-center font-bold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
                         </summary>
-                        <p class="mt-4 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-brand-border/60 pt-4">
-                            Notre processus suit 7 étapes clés : prise de contact, cadrage du cahier des charges, proposition de maquette, validation de la direction, développement actif avec 60% d'avance, phase de tests et ajustements avec vous, puis validation finale avec solde des 40% restants avant la mise en ligne.
-                        </p>
+                        <div class="mt-4 border-t border-brand-border/60 pt-4 space-y-2">
+                            <p class="text-white font-bold text-sm sm:text-base leading-snug">
+                                Réponse rapide : Un parcours clair en 7 étapes, avec maquette visuelle avant tout démarrage de développement.
+                            </p>
+                            <p class="text-gray-400 text-xs sm:text-sm leading-relaxed">
+                                Nous définissons ensemble le cahier des charges, concevons la maquette, développons la solution, recueillons vos retours lors des tests, puis livrons votre plateforme prête à l'emploi.
+                            </p>
+                        </div>
                     </details>
 
+                    <!-- Q3 -->
                     <details class="group bg-brand-card rounded-2xl p-6 border border-brand-border transition-colors hover:border-brand-green/40">
                         <summary class="font-bold text-base sm:text-lg text-white flex items-center justify-between cursor-pointer list-none">
                             <span>Quand commence le développement et quelles sont les modalités ?</span>
                             <span class="w-7 h-7 rounded-full bg-brand-surface text-brand-green flex items-center justify-center font-bold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
                         </summary>
-                        <p class="mt-4 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-brand-border/60 pt-4">
-                            Le développement démarre dès que le cahier des charges est validé par vos soins et que l'acompte de 60% est versé. Le reliquat de 40% n'est exigé qu'au terme des tests complets, lorsque vous validez le rendu final avant son déploiement public.
-                        </p>
+                        <div class="mt-4 border-t border-brand-border/60 pt-4 space-y-2">
+                            <p class="text-white font-bold text-sm sm:text-base leading-snug">
+                                Réponse rapide : 60 % d'acompte au lancement du développement, et 40 % restants uniquement à la livraison finale validée.
+                            </p>
+                            <p class="text-gray-400 text-xs sm:text-sm leading-relaxed">
+                                Aucun règlement n'est exigé avant la validation complète de la direction du projet. Le solde n'est versé que lorsque vous avez testé et approuvé le résultat final.
+                            </p>
+                        </div>
                     </details>
 
+                    <!-- Q4 -->
                     <details class="group bg-brand-card rounded-2xl p-6 border border-brand-border transition-colors hover:border-brand-green/40">
                         <summary class="font-bold text-base sm:text-lg text-white flex items-center justify-between cursor-pointer list-none">
                             <span>Quels types de projets réalisez-vous ?</span>
                             <span class="w-7 h-7 rounded-full bg-brand-surface text-brand-green flex items-center justify-center font-bold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
                         </summary>
-                        <p class="mt-4 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-brand-border/60 pt-4">
-                            Nous prenons en charge la création de sites internet (vitrine, landing page, e-commerce, portfolio), d'applications mobiles (Android et iOS), d'applications web métier (SaaS, tableaux de bord de gestion), ainsi que l'intégration sécurisée de modules de paiement en ligne.
-                        </p>
+                        <div class="mt-4 border-t border-brand-border/60 pt-4 space-y-2">
+                            <p class="text-white font-bold text-sm sm:text-base leading-snug">
+                                Réponse rapide : Sites web (vitrine, landing, e-commerce), applications mobiles iOS/Android, et plateformes SaaS métier.
+                            </p>
+                            <p class="text-gray-400 text-xs sm:text-sm leading-relaxed">
+                                Nous intégrons également les systèmes de paiement en ligne (Mobile Money et cartes internationales) et déployons vos projets avec une infrastructure cloud sécurisée.
+                            </p>
+                        </div>
                     </details>
 
+                    <!-- Q5 -->
                     <details class="group bg-brand-card rounded-2xl p-6 border border-brand-border transition-colors hover:border-brand-green/40">
                         <summary class="font-bold text-base sm:text-lg text-white flex items-center justify-between cursor-pointer list-none">
                             <span>Proposez-vous la maintenance après livraison ?</span>
                             <span class="w-7 h-7 rounded-full bg-brand-surface text-brand-green flex items-center justify-center font-bold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
                         </summary>
-                        <p class="mt-4 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-brand-border/60 pt-4">
-                            Oui. Une période de 1 mois de maintenance gratuite est systématiquement offerte après la livraison pour effectuer les vérifications et corrections éventuelles liées au projet. Par la suite, nous proposons des accompagnements de suivi technique sur mesure.
-                        </p>
+                        <div class="mt-4 border-t border-brand-border/60 pt-4 space-y-2">
+                            <p class="text-white font-bold text-sm sm:text-base leading-snug">
+                                Réponse rapide : Oui, 1 mois de maintenance corrective est 100 % offert et inclus après chaque livraison.
+                            </p>
+                            <p class="text-gray-400 text-xs sm:text-sm leading-relaxed">
+                                Cela vous permet de tester votre projet en conditions réelles en toute sérénité. Des forfaits d'accompagnement et de suivi continu sont également disponibles sur demande.
+                            </p>
+                        </div>
                     </details>
 
+                    <!-- Q6 -->
                     <details class="group bg-brand-card rounded-2xl p-6 border border-brand-border transition-colors hover:border-brand-green/40">
                         <summary class="font-bold text-base sm:text-lg text-white flex items-center justify-between cursor-pointer list-none">
                             <span>Travaillez-vous avec des clients internationaux ?</span>
                             <span class="w-7 h-7 rounded-full bg-brand-surface text-brand-green flex items-center justify-center font-bold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
                         </summary>
-                        <p class="mt-4 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-brand-border/60 pt-4">
-                            Oui, Oshun Web Studio collabore avec des entreprises, des startups et des particuliers partout dans le monde. Nos échanges s'effectuent par visio-conférence et messagerie sécurisée, avec des contrats conformes et des moyens de paiement internationaux.
-                        </p>
+                        <div class="mt-4 border-t border-brand-border/60 pt-4 space-y-2">
+                            <p class="text-white font-bold text-sm sm:text-base leading-snug">
+                                Réponse rapide : Oui, nous collaborons avec des clients partout dans le monde avec contrats officiels et outils de travail à distance.
+                            </p>
+                            <p class="text-gray-400 text-xs sm:text-sm leading-relaxed">
+                                Nos échanges se déroulent par visio-conférence et canaux dédiés, avec des passerelles de paiement internationales sécurisées (Cartes bancaires, PayPal, Skrill).
+                            </p>
+                        </div>
                     </details>
 
                 </div>
@@ -1273,7 +1366,7 @@
         </section>
 
         <!-- ============================================================= -->
-        <!-- CTA FINAL & CONFIGURATEUR DE DEVIS                            -->
+        <!-- CTA FINAL & CONFIGURATEUR DE DEVIS (Mention Optionnel)         -->
         <!-- ============================================================= -->
         <section id="devis" class="py-24 lg:py-32 px-4 sm:px-6 lg:px-8 bg-black relative border-t border-brand-border/60">
             <div class="max-w-4xl mx-auto">
@@ -1315,7 +1408,7 @@
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                             <div>
                                 <label for="inlineName" class="block text-xs font-semibold text-gray-300 mb-2">Votre nom ou entreprise *</label>
-                                <input type="text" id="inlineName" required placeholder="Ex. Fatoumata Traoré / Société Alpha" class="w-full px-4 py-3 rounded-xl bg-brand-card border border-brand-border text-white text-sm focus:outline-none focus:border-brand-green">
+                                <input type="text" id="inlineName" required placeholder="Ex. Société Alpha ou Votre Nom" class="w-full px-4 py-3 rounded-xl bg-brand-card border border-brand-border text-white text-sm focus:outline-none focus:border-brand-green">
                             </div>
                             <div>
                                 <label for="inlineContact" class="block text-xs font-semibold text-gray-300 mb-2">Email ou Numéro WhatsApp *</label>
@@ -1323,31 +1416,47 @@
                             </div>
                         </div>
 
-                        <!-- 3. Brève description -->
+                        <!-- 3. Brève description (EXPLICITEMENT OPTIONNEL) -->
                         <div>
-                            <label for="inlineBrief" class="block text-xs font-semibold text-gray-300 mb-2">Décrivez brièvement votre besoin ou vos objectifs</label>
-                            <textarea id="inlineBrief" rows="3" placeholder="Ex. Nous voulons lancer un site e-commerce avec paiement local et international d'ici 6 semaines..." class="w-full px-4 py-3 rounded-xl bg-brand-card border border-brand-border text-white text-sm focus:outline-none focus:border-brand-green resize-none"></textarea>
+                            <div class="flex items-center justify-between mb-2">
+                                <label for="inlineBrief" class="block text-xs font-semibold text-gray-300">
+                                    Description succincte de votre besoin <span class="text-brand-green font-normal">(optionnel)</span>
+                                </label>
+                                <span class="text-[11px] text-gray-400">Facultatif</span>
+                            </div>
+                            <textarea id="inlineBrief" rows="3" placeholder="Quelques mots sur vos attentes ou vos délais souhaités (optionnel)..." class="w-full px-4 py-3 rounded-xl bg-brand-card border border-brand-border text-white text-sm focus:outline-none focus:border-brand-green resize-none"></textarea>
+                            <p class="text-[11px] text-gray-400 mt-1.5">
+                                Ce champ est facultatif. Le simple fait de renseigner votre contact suffit pour que nous prenions attache avec vous.
+                            </p>
                         </div>
 
-                        <!-- 4. Transmission simultanée (Deux canaux demandés : WhatsApp & Email) -->
+                        <!-- 4. Transmission simultanée -->
                         <div class="pt-2 border-t border-brand-border/60">
                             <p class="text-xs text-gray-400 mb-4 text-center">Choisissez votre canal de transmission privilégié :</p>
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                                 
                                 <!-- Bouton WhatsApp -->
-                                <button type="button" onclick="sendQuoteViaWhatsApp('inline')" class="py-4 px-6 bg-[#25D366] text-black font-extrabold text-sm rounded-xl hover:bg-white transition-all duration-300 flex items-center justify-center gap-2.5 shadow-lg">
+                                <button type="button" onclick="sendQuoteViaWhatsApp('inline')" class="py-4 px-5 bg-[#25D366] text-black font-extrabold text-sm rounded-xl hover:bg-white transition-all duration-300 flex items-center justify-center gap-2.5 shadow-lg">
                                     <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
                                         <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm.01 1.67c4.54 0 8.24 3.7 8.24 8.24 0 2.2-.86 4.28-2.42 5.83a8.194 8.194 0 01-5.82 2.41c-1.47 0-2.92-.4-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.188 8.188 0 01-1.26-4.38c0-4.54 3.7-8.24 8.22-8.24zm4.52 11.59c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.01-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.88.86-.88 2.09 0 1.24.9 2.43 1.03 2.6.13.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.43.53.6.19 1.15.16 1.59.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.17-.47-.3z"/>
                                     </svg>
-                                    <span>Envoyer via WhatsApp</span>
+                                    <span>WhatsApp</span>
                                 </button>
 
                                 <!-- Bouton Email -->
-                                <button type="button" onclick="sendQuoteViaEmail('inline')" class="py-4 px-6 bg-brand-surface border border-brand-border text-white font-extrabold text-sm rounded-xl hover:border-brand-green hover:bg-brand-card transition-all duration-300 flex items-center justify-center gap-2.5">
+                                <button type="button" onclick="sendQuoteViaEmail('inline')" class="py-4 px-5 bg-brand-surface border border-brand-border text-white font-extrabold text-sm rounded-xl hover:border-brand-green hover:bg-brand-card transition-all duration-300 flex items-center justify-center gap-2.5">
                                     <svg class="w-5 h-5 text-brand-green" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                                     </svg>
-                                    <span>Envoyer par Email</span>
+                                    <span>Email</span>
+                                </button>
+
+                                <!-- Bouton Fiche Récapitulative PDF -->
+                                <button type="button" onclick="previewQuoteSlip('inline')" class="py-4 px-5 bg-brand-card border border-brand-green/40 text-brand-green font-extrabold text-sm rounded-xl hover:bg-brand-green hover:text-black transition-all duration-300 flex items-center justify-center gap-2">
+                                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                                    </svg>
+                                    <span>Fiche PDF</span>
                                 </button>
 
                             </div>
@@ -1361,9 +1470,9 @@
     </main>
 
     <!-- ================================================================= -->
-    <!-- FOOTER SÉMANTIQUE                                                 -->
+    <!-- FOOTER SÉMANTIQUE (Avec Grand Logo)                               -->
     <!-- ================================================================= -->
-    <footer class="py-14 px-4 sm:px-6 lg:px-8 bg-black border-t border-brand-border/80 text-gray-400">
+    <footer class="py-16 px-4 sm:px-6 lg:px-8 bg-black border-t border-brand-border/80 text-gray-400">
         <div class="max-w-7xl mx-auto">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-brand-border/60">
                 
@@ -1383,7 +1492,11 @@
                         <li><a href="#services" class="hover:text-brand-green transition-colors">Services</a></li>
                         <li><a href="#pourquoi" class="hover:text-brand-green transition-colors">Pourquoi Oshun</a></li>
                         <li><a href="#processus" class="hover:text-brand-green transition-colors">Processus Client</a></li>
-                        <li><a href="#produits" class="hover:text-brand-green transition-colors">Produits & SaaS</a></li>
+                        <li><a href="#produits" class="hover:text-brand-green transition-colors">Produits</a></li>
+                        <li><a href="projets.html" class="hover:text-brand-green transition-colors font-medium text-white flex items-center gap-1.5">
+                            <span>Tous nos 12 projets</span>
+                            <span class="text-[10px] bg-brand-green text-black font-extrabold px-1.5 py-0.2 rounded">Nouveau</span>
+                        </a></li>
                         <li><a href="#paiement" class="hover:text-brand-green transition-colors">Moyens de Paiement</a></li>
                         <li><a href="#faq" class="hover:text-brand-green transition-colors">FAQ</a></li>
                     </ul>
@@ -1410,7 +1523,7 @@
                         </li>
                         <li class="pt-2">
                             <button type="button" onclick="openQuoteModal()" class="text-xs font-bold text-brand-green hover:underline">
-                                Demander un devis sur mesure
+                                Demander un devis personnalisé
                             </button>
                         </li>
                     </ul>
@@ -1426,20 +1539,19 @@
     </footer>
 
     <!-- ================================================================= -->
-    <!-- MODAL DE DEVIS INTERACTIF (Accessibilité Clavier & Focus Trap)    -->
+    <!-- MODAL DE DEVIS INTERACTIF (Avec Optionnel)                        -->
     <!-- ================================================================= -->
     <div id="quoteModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 backdrop-modal bg-black/80" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
         <div class="bg-brand-surface border border-brand-border rounded-3xl w-full max-w-xl p-6 sm:p-8 shadow-2xl relative">
             
-            <!-- Close Button -->
             <button type="button" onclick="closeQuoteModal()" class="absolute top-5 right-5 text-gray-400 hover:text-white p-2 rounded-lg hover:bg-brand-card focus:outline-none" aria-label="Fermer la boîte de dialogue">
                 <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
                 </svg>
             </button>
 
-            <h3 id="modalTitle" class="text-2xl font-display font-bold text-white mb-2">Demande de devis</h3>
-            <p class="text-gray-300 text-xs sm:text-sm mb-6">Précisez votre besoin pour recevoir une proposition adaptée sous 24h.</p>
+            <h3 id="modalTitle" class="text-2xl font-display font-bold text-white mb-1">Demande de devis</h3>
+            <p class="text-gray-300 text-xs sm:text-sm mb-6">Précisez simplement votre contact pour recevoir notre proposition sous 24h.</p>
 
             <form onsubmit="event.preventDefault();" class="space-y-5">
                 <div>
@@ -1465,22 +1577,104 @@
                 </div>
 
                 <div>
-                    <label for="modalDetails" class="block text-xs font-semibold text-gray-300 mb-2">Description succincte du projet</label>
-                    <textarea id="modalDetails" rows="3" placeholder="Objectifs clés, délais souhaités..." class="w-full px-4 py-3 rounded-xl bg-brand-card border border-brand-border text-white text-sm focus:outline-none focus:border-brand-green resize-none"></textarea>
+                    <div class="flex items-center justify-between mb-1">
+                        <label for="modalDetails" class="block text-xs font-semibold text-gray-300">
+                            Description du besoin <span class="text-brand-green font-normal">(optionnel)</span>
+                        </label>
+                        <span class="text-[11px] text-gray-400">Facultatif</span>
+                    </div>
+                    <textarea id="modalDetails" rows="3" placeholder="Quelques précisions sur vos attentes ou délais souhaités (optionnel)..." class="w-full px-4 py-3 rounded-xl bg-brand-card border border-brand-border text-white text-sm focus:outline-none focus:border-brand-green resize-none"></textarea>
+                    <p class="text-[11px] text-gray-400 mt-1">
+                        Ce champ est facultatif. Le seul fait de renseigner votre contact suffit pour débuter.
+                    </p>
                 </div>
 
                 <div class="pt-3 border-t border-brand-border/60">
-                    <p class="text-xs text-gray-400 mb-3 text-center">Transmettre simultanément par :</p>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                        <button type="button" onclick="sendQuoteViaWhatsApp('modal')" class="py-3 px-4 bg-[#25D366] text-black font-bold text-xs rounded-xl hover:bg-white transition-colors flex items-center justify-center gap-2">
-                            <span>WhatsApp (+223 73 38 67 43)</span>
+                    <p class="text-xs text-gray-400 mb-3 text-center">Transmettre votre demande :</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <button type="button" onclick="sendQuoteViaWhatsApp('modal')" class="py-3 px-3 bg-[#25D366] text-black font-bold text-xs rounded-xl hover:bg-white transition-colors flex items-center justify-center gap-1.5">
+                            <span>WhatsApp</span>
                         </button>
-                        <button type="button" onclick="sendQuoteViaEmail('modal')" class="py-3 px-4 bg-brand-card border border-brand-border text-white font-bold text-xs rounded-xl hover:border-brand-green transition-colors flex items-center justify-center gap-2">
-                            <span>Email (oshunweb@gmail.com)</span>
+                        <button type="button" onclick="sendQuoteViaEmail('modal')" class="py-3 px-3 bg-brand-card border border-brand-border text-white font-bold text-xs rounded-xl hover:border-brand-green transition-colors flex items-center justify-center gap-1.5">
+                            <span>Email</span>
+                        </button>
+                        <button type="button" onclick="previewQuoteSlip('modal')" class="py-3 px-3 bg-brand-surface border border-brand-green/40 text-brand-green font-bold text-xs rounded-xl hover:bg-brand-green hover:text-black transition-colors flex items-center justify-center gap-1.5">
+                            <span>Fiche PDF</span>
                         </button>
                     </div>
                 </div>
             </form>
+
+        </div>
+    </div>
+
+    <!-- ================================================================= -->
+    <!-- MODAL APERÇU FICHE DE DEVIS (IMPRIMABLE & PDF)                     -->
+    <!-- ================================================================= -->
+    <div id="quoteSlipModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 backdrop-modal bg-black/85" role="dialog" aria-modal="true" aria-labelledby="slipTitle">
+        <div class="bg-brand-surface border border-brand-border rounded-3xl w-full max-w-2xl p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+            
+            <button type="button" onclick="closeQuoteSlipModal()" class="absolute top-5 right-5 text-gray-400 hover:text-white p-2 rounded-lg hover:bg-brand-card focus:outline-none" aria-label="Fermer">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+
+            <!-- The printable slip card -->
+            <div id="printableQuoteSlip" class="p-6 sm:p-8 rounded-2xl bg-black border border-brand-border space-y-6 text-white">
+                
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-brand-border pb-6">
+                    <div>
+                        <img src="frame 4.svg" alt="Oshun Web Studio" class="h-10 w-auto mb-2" width="160" height="40">
+                        <p class="text-xs text-brand-green font-mono">Agence Digitale Internationale</p>
+                    </div>
+                    <div class="sm:text-right">
+                        <span id="slipRefNumber" class="text-xs font-mono px-2.5 py-1 rounded bg-brand-card border border-brand-border text-gray-300">RÉF : OWS-2026-0000</span>
+                        <p id="slipDate" class="text-xs text-gray-400 mt-2">Date : 11 Septembre 2026</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="p-4 rounded-xl bg-brand-surface border border-brand-border">
+                        <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Demandeur</p>
+                        <p id="slipClientName" class="text-base font-bold text-white">Nom du client</p>
+                        <p id="slipClientContact" class="text-xs text-brand-green mt-1">Contact</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-brand-surface border border-brand-border">
+                        <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Prestation Souhaitée</p>
+                        <p id="slipProjectType" class="text-base font-bold text-white">Type de projet</p>
+                        <p class="text-xs text-gray-400 mt-1">Sur devis personnalisé</p>
+                    </div>
+                </div>
+
+                <div class="p-4 rounded-xl bg-brand-surface border border-brand-border">
+                    <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Précisions ou Cahier des Charges</p>
+                    <p id="slipClientBrief" class="text-sm text-gray-300 leading-relaxed">
+                        Prise de contact pour cadrage du projet.
+                    </p>
+                </div>
+
+                <div class="p-4 rounded-xl bg-brand-card border border-brand-border text-xs text-gray-400 space-y-1">
+                    <p class="font-bold text-white">Modalités garanties Oshun Web Studio :</p>
+                    <p>• Acompte de 60 % au lancement du développement après validation de la solution.</p>
+                    <p>• Solde de 40 % uniquement à la livraison finale après tests et validation.</p>
+                    <p>• Période de 1 mois de maintenance gratuite offerte incluse après mise en ligne.</p>
+                </div>
+
+            </div>
+
+            <!-- Actions row -->
+            <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-end items-center">
+                <button type="button" onclick="window.print()" class="w-full sm:w-auto px-6 py-3 bg-brand-green text-black font-extrabold text-xs rounded-xl hover:bg-white transition-colors flex items-center justify-center gap-2">
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+                    </svg>
+                    <span>Télécharger / Imprimer en PDF</span>
+                </button>
+                <button type="button" onclick="closeQuoteSlipModal()" class="w-full sm:w-auto px-6 py-3 bg-brand-card border border-brand-border text-gray-300 font-bold text-xs rounded-xl hover:text-white transition-colors">
+                    Fermer
+                </button>
+            </div>
 
         </div>
     </div>
@@ -1496,7 +1690,7 @@
     <!-- LOGIQUE CLIENT & INTERACTIONS                                    -->
     <!-- ================================================================= -->
     <script>
-        // Set dynamic copyright year
+        // Dynamic copyright year
         document.getElementById('copyrightYear').textContent = new Date().getFullYear();
 
         // Reveal animations on scroll
@@ -1578,6 +1772,7 @@
 
         // Quote Modal Control
         const quoteModal = document.getElementById('quoteModal');
+        const quoteSlipModal = document.getElementById('quoteSlipModal');
 
         function openQuoteModal(preferredCategory) {
             quoteModal.classList.remove('hidden');
@@ -1598,17 +1793,27 @@
             document.body.style.overflow = '';
         }
 
+        function closeQuoteSlipModal() {
+            quoteSlipModal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
         quoteModal.addEventListener('click', (e) => {
             if (e.target === quoteModal) closeQuoteModal();
         });
 
+        quoteSlipModal.addEventListener('click', (e) => {
+            if (e.target === quoteSlipModal) closeQuoteSlipModal();
+        });
+
         document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && !quoteModal.classList.contains('hidden')) {
+            if (e.key === 'Escape') {
                 closeQuoteModal();
+                closeQuoteSlipModal();
             }
         });
 
-        // WhatsApp & Email Quote Dispatchers
+        // Helper: Extract Form Data
         function getQuoteData(origin) {
             if (origin === 'modal') {
                 return {
@@ -1627,28 +1832,73 @@
             }
         }
 
+        // WhatsApp Quote Dispatcher (Clean, Elegant & Polite)
         function sendQuoteViaWhatsApp(origin) {
             const data = getQuoteData(origin);
             const name = data.name || "Client";
-            const contact = data.contact ? `\n- Contact : ${data.contact}` : "";
-            const brief = data.brief ? `\n- Description : ${data.brief}` : "";
+            const contact = data.contact || "À préciser";
+            const brief = data.brief || "Prise de contact pour cadrage du projet";
+            const randomRef = Math.floor(1000 + Math.random() * 9000);
             
-            const message = `Bonjour Oshun Web Studio,\n\nJe souhaite obtenir un devis pour un projet :\n- Type de projet : ${data.type}\n- Demandeur : ${name}${contact}${brief}\n\nMerci de me recontacter.`;
-            
+            const message = 
+`Demande de Devis — Oshun Web Studio
+Réf. : OWS-2026-${randomRef}
+
+Bonjour,
+
+Je souhaite échanger au sujet d'un nouveau projet :
+
+• Prestation : ${data.type}
+• Demandeur : ${name}
+• Contact : ${contact}
+• Précisions : ${brief}
+
+Merci pour votre retour sous 24h.`;
+
             const encoded = encodeURIComponent(message);
             window.open(`https://wa.me/22373386743?text=${encoded}`, '_blank');
         }
 
+        // Email Quote Dispatcher (Clean & Professional)
         function sendQuoteViaEmail(origin) {
             const data = getQuoteData(origin);
             const name = data.name || "Nouveau Client";
-            const contact = data.contact ? `\nContact : ${data.contact}` : "";
-            const brief = data.brief ? `\nDescription : ${data.brief}` : "";
+            const contact = data.contact ? `Contact : ${data.contact}\n` : "";
+            const brief = data.brief || "Prise de contact pour cadrage du projet";
+            const randomRef = Math.floor(1000 + Math.random() * 9000);
 
-            const subject = encodeURIComponent(`Demande de devis - ${data.type} - ${name}`);
-            const body = encodeURIComponent(`Bonjour Oshun Web Studio,\n\nJe vous adresse ma demande de devis :\n\nType de projet : ${data.type}\nNom : ${name}${contact}${brief}\n\nDans l'attente de votre proposition,\nCordialement.`);
+            const subject = encodeURIComponent(`Demande de devis OWS-${randomRef} - ${data.type} - ${name}`);
+            const body = encodeURIComponent(
+`Bonjour Oshun Web Studio,
+
+Je vous adresse une demande de devis pour mon projet :
+
+Prestation : ${data.type}
+Demandeur : ${name}
+${contact}
+Précisions :
+${brief}
+
+Dans l'attente de votre retour sous 24h,
+Cordialement.`);
 
             window.location.href = `mailto:oshunweb@gmail.com?subject=${subject}&body=${body}`;
+        }
+
+        // Preview Official Quote Slip (Printable to PDF)
+        function previewQuoteSlip(origin) {
+            const data = getQuoteData(origin);
+            const randomRef = Math.floor(1000 + Math.random() * 9000);
+            
+            document.getElementById('slipRefNumber').textContent = `RÉF : OWS-2026-${randomRef}`;
+            document.getElementById('slipDate').textContent = `Date : ${new Date().toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}`;
+            document.getElementById('slipClientName').textContent = data.name || "Demandeur";
+            document.getElementById('slipClientContact').textContent = data.contact || "Non renseigné";
+            document.getElementById('slipProjectType').textContent = data.type;
+            document.getElementById('slipClientBrief').textContent = data.brief || "Prise de contact pour cadrage du projet.";
+
+            quoteSlipModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
         }
     </script>
 </body>
