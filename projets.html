@@ -1,682 +1,171 @@
 <!DOCTYPE html>
-<html lang="fr" class="scroll-smooth">
-
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tous nos Projets & Réalisations | Oshun Web Studio</title>
-    
-    <meta name="description"
-        content="Découvrez le portfolio complet d'Oshun Web Studio : plateformes SaaS, applications mobiles iOS & Android, solutions e-commerce et logiciels sur mesure.">
-    <meta name="robots" content="index, follow, max-image-preview:large">
-    <link rel="canonical" href="https://oshunwebstudio.com/projets.html">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets en Ligne &amp; Produits du Studio | Oshun Web Studio</title>
+  <meta name="description" content="Explorez les 6 applications, plateformes SaaS, PWA offline-first et sites web réellement déployés par Oshun Web Studio : Donkai, FereWari, Maison Alice, Kansaye Froids, NekaWari et PostBoy.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://oshunwebstudio.netlify.app/projets.html">
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://oshunwebstudio.com/projets.html">
-    <meta property="og:title" content="Portfolio & Projets Réalisés | Oshun Web Studio">
-    <meta property="og:description"
-        content="Explorez l'ensemble des 12 plateformes, SaaS et applications développés par Oshun Web Studio.">
-    <meta property="og:image" content="https://oshunwebstudio.com/Frame%204.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://oshunwebstudio.netlify.app/projets.html">
+  <meta property="og:title" content="Projets en Ligne &amp; Produits du Studio | Oshun Web Studio">
+  <meta property="og:description" content="6 réalisations et produits SaaS vérifiés en ligne, testables directement dans votre navigateur.">
+  <meta property="og:image" content="https://oshunwebstudio.netlify.app/assets/images/og-cover.jpg">
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="ows.jpg">
-    <link rel="apple-touch-icon" href="ows.jpg">
-    <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+  <meta name="theme-color" content="#050706">
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-
-    <!-- TailwindCSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            green: '#08EB08',
-                            'green-light': '#38ef38',
-                            black: '#000000',
-                            white: '#FFFFFF',
-                            surface: '#0d120f',
-                            card: '#101712',
-                            border: '#1b251e',
-                            'border-hover': '#2a3a2f',
-                            muted: '#94a3b8'
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-                        display: ['Space Grotesk', 'Plus Jakarta Sans', 'sans-serif'],
-                    },
-                    boxShadow: {
-                        'glow': '0 0 35px -5px rgba(8, 235, 8, 0.3)',
-                        'glow-sm': '0 0 20px -3px rgba(8, 235, 8, 0.25)',
-                    }
-                }
-            }
-        };
-    </script>
-
-    <style>
-        html {
-            color-scheme: dark;
-        }
-        body {
-            background-color: #000000;
-            color: #FFFFFF;
-            overflow-x: hidden;
-        }
-        .bg-grid-pattern {
-            background-image: 
-                radial-gradient(circle at 50% 0%, rgba(8, 235, 8, 0.08) 0%, transparent 50%),
-                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-            background-size: 100% 100%, 48px 48px, 48px 48px;
-        }
-        ::-webkit-scrollbar {
-            width: 7px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #050705;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #1e2e22;
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #08EB08;
-        }
-        .interactive-card {
-            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
-        }
-        .interactive-card:hover {
-            transform: translateY(-4px);
-            border-color: rgba(8, 235, 8, 0.45);
-            box-shadow: 0 16px 36px -10px rgba(8, 235, 8, 0.12);
-        }
-        .backdrop-modal {
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-        }
-    </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
+<body>
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
 
-<body class="bg-black text-white antialiased selection:bg-brand-green selection:text-black">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Accueil Oshun Web Studio">
+        <img src="frame%204.svg" alt="Oshun Web Studio" width="180" height="42">
+      </a>
 
-    <!-- ================================================================= -->
-    <!-- HEADER & NAVBAR (Identique avec Grand Logo)                       -->
-    <!-- ================================================================= -->
-    <header class="fixed top-0 left-0 w-full z-50 bg-black/85 backdrop-blur-md border-b border-brand-border/70 transition-all duration-300" id="mainHeader">
-        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between" aria-label="Navigation">
-            
-            <a href="index.html" class="flex items-center gap-3 focus:outline-none focus:ring-2 focus:ring-brand-green rounded-lg p-1" aria-label="Accueil Oshun Web Studio">
-                <img src="frame 4.svg" alt="Oshun Web Studio Logo" class="h-10 sm:h-12 md:h-14 w-auto object-contain" width="220" height="52">
-            </a>
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <a href="index.html" class="nav-link">Accueil</a>
+        <a href="offres.html" class="nav-link">Offres</a>
+        <a href="projets.html" class="nav-link" aria-current="page">Projets</a>
+        <a href="a-propos.html" class="nav-link">À propos</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
 
-            <div class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-300">
-                <a href="index.html#services" class="hover:text-brand-green transition-colors py-1">Services</a>
-                <a href="index.html#pourquoi" class="hover:text-brand-green transition-colors py-1">Pourquoi Oshun</a>
-                <a href="index.html#processus" class="hover:text-brand-green transition-colors py-1">Processus</a>
-                <a href="projets.html" class="text-brand-green font-bold py-1 flex items-center gap-1.5">
-                    <span>Tous les projets</span>
-                    <span class="text-[10px] bg-brand-green text-black font-extrabold px-1.5 py-0.2 rounded">12</span>
-                </a>
-                <a href="index.html#paiement" class="hover:text-brand-green transition-colors py-1">Paiement</a>
-                <a href="index.html#faq" class="hover:text-brand-green transition-colors py-1">FAQ</a>
-            </div>
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm">Demander un devis</a>
+      </div>
 
-            <div class="hidden lg:flex items-center gap-4">
-                <a href="index.html#devis" class="px-5 py-2.5 bg-brand-green text-black font-bold text-sm rounded-full hover:bg-white transition-all duration-300">
-                    Obtenir un devis
-                </a>
-            </div>
+      <button id="mobileMenuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Ouvrir le menu">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </header>
 
-            <button id="mobileMenuToggle" type="button" class="lg:hidden p-2.5 rounded-lg text-gray-300 hover:text-white hover:bg-brand-surface focus:outline-none focus:ring-2 focus:ring-brand-green" aria-label="Menu mobile">
-                <svg id="hamburgerIcon" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-                </svg>
-                <svg id="closeIcon" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-                </svg>
-            </button>
-        </nav>
+  <div id="mobileDrawer" class="mobile-drawer" hidden>
+    <div class="mobile-drawer-top">
+      <a href="index.html" class="brand-logo" aria-label="Accueil Oshun Web Studio">
+        <img src="frame%204.svg" alt="Oshun Web Studio" width="160" height="38">
+      </a>
+      <button id="mobileMenuClose" type="button" class="menu-toggle" aria-label="Fermer le menu">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-drawer-links" aria-label="Navigation mobile">
+      <a href="index.html" class="mobile-drawer-link">Accueil</a>
+      <a href="offres.html" class="mobile-drawer-link">Offres &amp; Tarifs</a>
+      <a href="projets.html" class="mobile-drawer-link" aria-current="page">Projets en ligne (6)</a>
+      <a href="a-propos.html" class="mobile-drawer-link">À propos</a>
+      <a href="contact.html" class="mobile-drawer-link">Contact</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <a href="contact.html" class="btn btn-primary btn-full">Demander un devis</a>
+      <a href="https://wa.me/22373386743" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-full">WhatsApp : +223 73 38 67 43</a>
+    </div>
+  </div>
 
-        <div id="mobileMenu" class="hidden lg:hidden bg-brand-surface/98 border-b border-brand-border px-4 pt-4 pb-6 space-y-3">
-            <a href="index.html#services" class="block px-3 py-2 rounded-lg text-base text-gray-200 hover:bg-brand-card hover:text-brand-green">Services</a>
-            <a href="index.html#processus" class="block px-3 py-2 rounded-lg text-base text-gray-200 hover:bg-brand-card hover:text-brand-green">Processus</a>
-            <a href="projets.html" class="block px-3 py-2 rounded-lg text-base text-brand-green font-bold bg-brand-card">Tous les 12 projets</a>
-            <a href="index.html#paiement" class="block px-3 py-2 rounded-lg text-base text-gray-200 hover:bg-brand-card hover:text-brand-green">Paiement</a>
-            <a href="index.html#faq" class="block px-3 py-2 rounded-lg text-base text-gray-200 hover:bg-brand-card hover:text-brand-green">FAQ</a>
-            <div class="pt-2">
-                <a href="index.html#devis" class="block w-full py-3 bg-brand-green text-black font-bold text-center rounded-xl hover:bg-white transition-colors">
-                    Obtenir un devis
-                </a>
-            </div>
+  <main id="main-content">
+    <section class="page-hero bg-grid">
+      <div class="wrap">
+        <div class="breadcrumb"><a href="index.html">Accueil</a> / <span>Projets</span></div>
+        <div class="section-head" style="margin-bottom:0;">
+          <span class="eyebrow">Portfolio vérifié</span>
+          <h1>6 projets réellement en ligne.</h1>
+          <p class="lead">Oshun Web Studio conçoit des solutions sur mesure pour ses clients (<em>Réalisations</em>) et développe ses propres logiciels SaaS et PWA (<em>Produits du Studio</em>). Chaque lien ci-dessous ouvre une application fonctionnelle.</p>
         </div>
-    </header>
+      </div>
+    </section>
 
-    <main class="pt-32 pb-24 lg:pt-40 lg:pb-32 px-4 sm:px-6 lg:px-8 bg-grid-pattern min-h-screen">
-        <div class="max-w-7xl mx-auto">
-            
-            <!-- Page Title -->
-            <div class="text-center max-w-3xl mx-auto mb-14">
-                <a href="index.html" class="inline-flex items-center gap-2 text-xs font-bold text-brand-green uppercase tracking-widest hover:underline mb-4">
-                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-                    </svg>
-                    <span>Retour à l'accueil</span>
-                </a>
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold text-white mt-1 mb-5">
-                    Portfolio & Projets Réalisés
-                </h1>
-                <p class="text-gray-300 text-base sm:text-lg leading-relaxed">
-                    Retrouvez l'ensemble des 12 plateformes, applications mobiles, SaaS et architectures web développés par notre studio.
-                </p>
-            </div>
-
-            <!-- Category Filter Pills & Search Input -->
-            <div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-12">
-                
-                <div class="flex flex-wrap items-center gap-2" id="filterBar">
-                    <button type="button" data-cat="all" class="filter-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-brand-green bg-brand-green text-black">
-                        Tous les projets (12)
-                    </button>
-                    <button type="button" data-cat="saas" class="filter-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-brand-border bg-brand-surface text-gray-300 hover:border-brand-green">
-                        SaaS & IA (4)
-                    </button>
-                    <button type="button" data-cat="mobile" class="filter-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-brand-border bg-brand-surface text-gray-300 hover:border-brand-green">
-                        PWA & Mobile (2)
-                    </button>
-                    <button type="button" data-cat="ecommerce" class="filter-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-brand-border bg-brand-surface text-gray-300 hover:border-brand-green">
-                        E-Commerce (2)
-                    </button>
-                    <button type="button" data-cat="metier" class="filter-pill px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-brand-border bg-brand-surface text-gray-300 hover:border-brand-green">
-                        Plateformes Métier (4)
-                    </button>
-                </div>
-
-                <!-- Instant Search Field -->
-                <div class="w-full md:w-64 relative">
-                    <input type="text" id="projectSearch" placeholder="Rechercher un projet..." class="w-full px-4 py-2.5 pl-10 rounded-xl bg-brand-surface border border-brand-border text-white text-xs sm:text-sm focus:outline-none focus:border-brand-green">
-                    <svg class="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-                    </svg>
-                </div>
-
-            </div>
-
-            <!-- Full Grid of 12 Real Projects -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="projectsContainer">
-                
-                <!-- 1. Zap2 -->
-                <article class="project-card interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between" data-cat="saas" data-name="zap2 ia video shorts reels">
-                    <div>
-                        <div class="flex items-center justify-between mb-5">
-                            <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
-                                Z2
-                            </div>
-                            <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
-                                SaaS IA Vidéo
-                            </span>
-                        </div>
-                        <h2 class="text-2xl font-display font-bold text-white mb-2">Zap2</h2>
-                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                            Plateforme SaaS autonome transformant les flux vidéo longs en Shorts & Reels viraux 9:16 avec détection des silences, sous-titres cinétiques et publication multi-plateforme.
-                        </p>
-                    </div>
-                    <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
-                        <span class="text-xs text-brand-green font-medium">En ligne</span>
-                        <a href="https://zap2.onrender.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
-                            <span>Ouvrir l'application</span>
-                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                            </svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 2. FereWari -->
-                <article class="project-card interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between" data-cat="mobile" data-name="ferewari pwa gestion stock offline">
-                    <div>
-                        <div class="flex items-center justify-between mb-5">
-                            <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
-                                FW
-                            </div>
-                            <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
-                                PWA & Gestion
-                            </span>
-                        </div>
-                        <h2 class="text-2xl font-display font-bold text-white mb-2">FereWari</h2>
-                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                            Progressive Web Application (PWA) 100% Client-Side et Offline-First conçue pour les commerçants, artisans et transformateurs pour piloter stocks, ventes et flux de trésorerie sans connexion.
-                        </p>
-                    </div>
-                    <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
-                        <span class="text-xs text-gray-400">Application PWA</span>
-                        <a href="index.html#devis" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5">
-                            <span>Demander ce type de projet</span>
-                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                            </svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 3. NekaWari -->
-                <article class="project-card interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between" data-cat="mobile" data-name="nekawari fintech budget tracker finance">
-                    <div>
-                        <div class="flex items-center justify-between mb-5">
-                            <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
-                                NW
-                            </div>
-                            <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
-                                Fintech & Budget
-                            </span>
-                        </div>
-                        <h2 class="text-2xl font-display font-bold text-white mb-2">NekaWari</h2>
-                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                            Application de suivi budgétaire personnel permettant de catégoriser les dépenses, contrôler les flux d'épargne et simplifier la gestion quotidienne de trésorerie.
-                        </p>
-                    </div>
-                    <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
-                        <span class="text-xs text-gray-400">Application Web & Mobile</span>
-                        <a href="index.html#devis" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5">
-                            <span>Demander ce type de projet</span>
-                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                            </svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 4. ImmoMali -->
-                <article class="project-card interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between" data-cat="saas" data-name="immomali immobilier agence saas">
-                    <div>
-                        <div class="flex items-center justify-between mb-5">
-                            <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
-                                IM
-                            </div>
-                            <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
-                                SaaS Immobilier
-                            </span>
-                        </div>
-                        <h2 class="text-2xl font-display font-bold text-white mb-2">ImmoMali</h2>
-                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                            Solution web de gestion d'agence immobilière facilitant le suivi des mandats, la publication des annonces, la relation propriétaires-locataires et le recouvrement des loyers.
-                        </p>
-                    </div>
-                    <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
-                        <span class="text-xs text-gray-400">Plateforme Métier</span>
-                        <a href="index.html#devis" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5">
-                            <span>Demander ce type de projet</span>
-                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                            </svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 5. Maison Alice (Malice) -->
-                <article class="project-card interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between" data-cat="ecommerce" data-name="maison alice malice ecommerce mode luxe">
-                    <div>
-                        <div class="flex items-center justify-between mb-5">
-                            <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
-                                MA
-                            </div>
-                            <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
-                                E-Commerce Luxe
-                            </span>
-                        </div>
-                        <h2 class="text-2xl font-display font-bold text-white mb-2">Maison Alice</h2>
-                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                            Plateforme de commerce électronique d'exception pour boutique de prêt-à-porter haut de gamme, avec catalogue immersif, gestion des stocks et paiement instantané.
-                        </p>
-                    </div>
-                    <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
-                        <span class="text-xs text-gray-400">Boutique en ligne</span>
-                        <a href="index.html#devis" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5">
-                            <span>Demander ce type de projet</span>
-                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                            </svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 6. Stream Pass Manager -->
-                <article class="project-card interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between" data-cat="saas" data-name="stream pass manager streaming abonnements securite">
-                    <div>
-                        <div class="flex items-center justify-between mb-5">
-                            <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
-                                SP
-                            </div>
-                            <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
-                                SaaS Accès Cloud
-                            </span>
-                        </div>
-                        <h2 class="text-2xl font-display font-bold text-white mb-2">Stream Pass Manager</h2>
-                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                            Plateforme logicielle de distribution et d'attribution sécurisée d'identifiants et de pass d'accès de streaming avec synchronisation cloud temps réel.
-                        </p>
-                    </div>
-                    <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
-                        <span class="text-xs text-gray-400">Gestion Cloud</span>
-                        <a href="index.html#devis" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5">
-                            <span>Demander ce type de projet</span>
-                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                            </svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 7. AutoPost -->
-                <article class="project-card interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between" data-cat="saas" data-name="autopost automation marketing reseaux sociaux publication">
-                    <div>
-                        <div class="flex items-center justify-between mb-5">
-                            <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
-                                AP
-                            </div>
-                            <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
-                                Marketing Automation
-                            </span>
-                        </div>
-                        <h2 class="text-2xl font-display font-bold text-white mb-2">AutoPost</h2>
-                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                            Système d'automatisation et de programmation de publications pour synchroniser la présence des créateurs et des entreprises sur leurs canaux digitaux.
-                        </p>
-                    </div>
-                    <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
-                        <span class="text-xs text-gray-400">Automatisation</span>
-                        <a href="index.html#devis" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5">
-                            <span>Demander ce type de projet</span>
-                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                            </svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 8. Kansaye Froids (Projet Zou) -->
-                <article class="project-card interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between" data-cat="metier" data-name="kansaye froids projet zou climatisation entreprise site">
-                    <div>
-                        <div class="flex items-center justify-between mb-5">
-                            <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
-                                KF
-                            </div>
-                            <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
-                                Site Institutionnel
-                            </span>
-                        </div>
-                        <h2 class="text-2xl font-display font-bold text-white mb-2">Kansaye Froids</h2>
-                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                            Site vitrine d'entreprise et catalogue de services industriels pour un spécialiste du conditionnement d'air, de la réfrigération et des équipements thermiques.
-                        </p>
-                    </div>
-                    <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
-                        <span class="text-xs text-brand-green font-medium">En ligne</span>
-                        <a href="https://kansayefroids.netlify.app/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5 transition-colors">
-                            <span>Ouvrir le site</span>
-                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                            </svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 9. Ackermann -->
-                <article class="project-card interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between" data-cat="metier" data-name="ackermann avocat cabinet juridique gestion">
-                    <div>
-                        <div class="flex items-center justify-between mb-5">
-                            <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
-                                AK
-                            </div>
-                            <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
-                                Logiciel Juridique
-                            </span>
-                        </div>
-                        <h2 class="text-2xl font-display font-bold text-white mb-2">Ackermann</h2>
-                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                            Application sur mesure pour cabinet d'avocats facilitant l'archivage, la gestion des dossiers clients, l'agenda procédural et le suivi de facturation.
-                        </p>
-                    </div>
-                    <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
-                        <span class="text-xs text-gray-400">Logiciel Métier</span>
-                        <a href="index.html#devis" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5">
-                            <span>Demander ce type de projet</span>
-                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                            </svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 10. NotaApp / Mali Exam Access -->
-                <article class="project-card interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between" data-cat="metier" data-name="nota notaapp examens resultats edtech">
-                    <div>
-                        <div class="flex items-center justify-between mb-5">
-                            <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
-                                NT
-                            </div>
-                            <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
-                                EdTech & Scolaire
-                            </span>
-                        </div>
-                        <h2 class="text-2xl font-display font-bold text-white mb-2">NotaApp</h2>
-                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                            Plateforme sécurisée permettant aux collégiens, lycéens et étudiants de consulter instantanément leurs résultats d'examens officiels et relevés de notes.
-                        </p>
-                    </div>
-                    <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
-                        <span class="text-xs text-gray-400">Portail Web</span>
-                        <a href="index.html#devis" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5">
-                            <span>Demander ce type de projet</span>
-                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                            </svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 11. Jami Beauté -->
-                <article class="project-card interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between" data-cat="ecommerce" data-name="jami beaute malienne accessoires cosmetiques boutique">
-                    <div>
-                        <div class="flex items-center justify-between mb-5">
-                            <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
-                                JB
-                            </div>
-                            <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
-                                E-Commerce Beauté
-                            </span>
-                        </div>
-                        <h2 class="text-2xl font-display font-bold text-white mb-2">Jami Beauté</h2>
-                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                            Boutique digitale moderne d'accessoires, bijoux et cosmétiques féminins offrant un parcours d'achat épuré et des règlements par mobile money.
-                        </p>
-                    </div>
-                    <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
-                        <span class="text-xs text-gray-400">Boutique en ligne</span>
-                        <a href="index.html#devis" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5">
-                            <span>Demander ce type de projet</span>
-                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                            </svg>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 12. My ChatterBot -->
-                <article class="project-card interactive-card bg-brand-card border border-brand-border rounded-2xl p-7 flex flex-col justify-between" data-cat="metier" data-name="chatterbot chatbot ia conversationnel assistant">
-                    <div>
-                        <div class="flex items-center justify-between mb-5">
-                            <div class="w-12 h-12 rounded-xl bg-brand-surface border border-brand-border flex items-center justify-center text-brand-green font-display font-bold text-xl">
-                                CB
-                            </div>
-                            <span class="px-3 py-1 bg-brand-surface text-brand-green text-xs font-semibold rounded-full border border-brand-border">
-                                IA Conversationnelle
-                            </span>
-                        </div>
-                        <h2 class="text-2xl font-display font-bold text-white mb-2">My ChatterBot</h2>
-                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
-                            Agent conversationnel entraîné pour répondre automatiquement aux demandes d'information et orienter les utilisateurs avec précision.
-                        </p>
-                    </div>
-                    <div class="pt-5 border-t border-brand-border/60 flex items-center justify-between">
-                        <span class="text-xs text-gray-400">Assistant IA</span>
-                        <a href="index.html#devis" class="text-xs font-bold text-brand-green hover:text-white flex items-center gap-1.5">
-                            <span>Demander ce type de projet</span>
-                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                            </svg>
-                        </a>
-                    </div>
-                </article>
-
-            </div>
-
-            <!-- Empty State for Search -->
-            <div id="emptySearchState" class="hidden text-center py-16">
-                <p class="text-gray-400 text-base">Aucun projet ne correspond à votre recherche.</p>
-                <button type="button" onclick="resetFilters()" class="mt-4 px-5 py-2 bg-brand-surface border border-brand-border rounded-xl text-xs font-bold text-brand-green hover:border-brand-green">
-                    Réinitialiser les filtres
-                </button>
-            </div>
-
-            <!-- Bottom Action Banner -->
-            <div class="mt-20 p-8 sm:p-12 rounded-3xl bg-brand-surface border border-brand-border text-center space-y-5">
-                <h2 class="text-3xl sm:text-4xl font-display font-bold text-white">Vous avez un projet en tête ?</h2>
-                <p class="text-gray-300 max-w-xl mx-auto text-sm sm:text-base leading-relaxed">
-                    Que ce soit pour une application mobile, une boutique e-commerce ou un SaaS sur mesure, nous concevons votre solution de A à Z.
-                </p>
-                <div class="pt-2">
-                    <a href="index.html#devis" class="inline-block px-8 py-4 bg-brand-green text-black font-extrabold text-base rounded-full hover:bg-white transition-colors shadow-glow-sm">
-                        Demander un devis gratuit
-                    </a>
-                </div>
-            </div>
-
+    <section class="section">
+      <div class="wrap">
+        <div class="filter-bar" role="group" aria-label="Filtrer les projets">
+          <button type="button" class="filter-btn is-active" data-project-filter="all" aria-pressed="true">Tous les projets (6)</button>
+          <button type="button" class="filter-btn" data-project-filter="studio" aria-pressed="false">Produits du Studio (4)</button>
+          <button type="button" class="filter-btn" data-project-filter="client" aria-pressed="false">Réalisations (2)</button>
         </div>
-    </main>
 
-    <!-- ================================================================= -->
-    <!-- FOOTER SÉMANTIQUE                                                 -->
-    <!-- ================================================================= -->
-    <footer class="py-16 px-4 sm:px-6 lg:px-8 bg-black border-t border-brand-border/80 text-gray-400">
-        <div class="max-w-7xl mx-auto">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-brand-border/60">
-                <div class="md:col-span-2 space-y-5">
-                    <img src="frame 4.svg" alt="Oshun Web Studio" class="h-14 sm:h-16 md:h-20 w-auto object-contain" width="280" height="70">
-                    <p class="text-sm sm:text-base text-gray-300 max-w-md leading-relaxed">
-                        Agence digitale internationale. Nous concevons des sites web, des applications mobiles et des plateformes logicielles sur mesure.
-                    </p>
-                    <p class="text-xs text-brand-green font-medium">
-                        Disponibilité mondiale • Devis sous 24h
-                    </p>
-                </div>
-                <div>
-                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Navigation</h4>
-                    <ul class="space-y-2.5 text-sm">
-                        <li><a href="index.html#services" class="hover:text-brand-green transition-colors">Services</a></li>
-                        <li><a href="index.html#processus" class="hover:text-brand-green transition-colors">Processus Client</a></li>
-                        <li><a href="projets.html" class="text-brand-green font-bold">Tous nos 12 projets</a></li>
-                        <li><a href="index.html#paiement" class="hover:text-brand-green transition-colors">Moyens de Paiement</a></li>
-                        <li><a href="index.html#faq" class="hover:text-brand-green transition-colors">FAQ</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4">Contact Direct</h4>
-                    <ul class="space-y-2.5 text-sm">
-                        <li><a href="mailto:oshunweb@gmail.com" class="hover:text-brand-green transition-colors">oshunweb@gmail.com</a></li>
-                        <li><a href="https://wa.me/22373386743" target="_blank" rel="noopener noreferrer" class="hover:text-brand-green transition-colors">+223 73 38 67 43</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400">
-                <p>&copy; 2026 Oshun Web Studio. Tous droits réservés.</p>
-                <p>Agence Digitale Internationale • Conception Web, Mobile & SaaS</p>
-            </div>
+        <div id="allProjectsGrid" class="grid-2"></div>
+      </div>
+    </section>
+
+    <section class="section-tight section-surface">
+      <div class="wrap section-head-row" style="margin-bottom:0;">
+        <div class="section-head">
+          <span class="eyebrow">Votre projet</span>
+          <h2>Besoin d'un outil similaire pour votre activité ?</h2>
+          <p class="lead">Indiquez-nous l'application qui vous inspire et votre objectif métier pour recevoir un devis chiffré sous 24h.</p>
         </div>
-    </footer>
+        <div class="hero-actions" style="margin-bottom:0;">
+          <a href="contact.html" class="btn btn-primary">Demander un devis</a>
+          <a href="offres.html" class="btn btn-secondary">Voir nos tarifs</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <!-- Filter & Search JS -->
-    <script>
-        const mobileMenuToggle = document.getElementById('mobileMenuToggle');
-        const mobileMenu = document.getElementById('mobileMenu');
-        const hamburgerIcon = document.getElementById('hamburgerIcon');
-        const closeIcon = document.getElementById('closeIcon');
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo mb-4" aria-label="Accueil Oshun Web Studio">
+            <img src="frame%204.svg" alt="Oshun Web Studio" width="170" height="40">
+          </a>
+          <p class="muted" style="font-size:0.9rem;max-width:300px;">
+            Agence digitale et studio logiciel dirigé par Kalifa Kansaye à Bamako (Mali). Solutions web, applications métier et paiements en ligne.
+          </p>
+        </div>
 
-        mobileMenuToggle.addEventListener('click', () => {
-            const isClosed = mobileMenu.classList.contains('hidden');
-            if (isClosed) {
-                mobileMenu.classList.remove('hidden');
-                hamburgerIcon.classList.add('hidden');
-                closeIcon.classList.remove('hidden');
-            } else {
-                mobileMenu.classList.add('hidden');
-                hamburgerIcon.classList.remove('hidden');
-                closeIcon.classList.add('hidden');
-            }
-        });
+        <div>
+          <h3 class="footer-title">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="offres.html">Offres &amp; Tarifs</a></li>
+            <li><a href="projets.html">Projets en ligne (6)</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="contact.html">Contact &amp; Devis</a></li>
+          </ul>
+        </div>
 
-        // Category Filtering
-        const filterPills = document.querySelectorAll('.filter-pill');
-        const cards = document.querySelectorAll('.project-card');
-        const searchInput = document.getElementById('projectSearch');
-        const emptyState = document.getElementById('emptySearchState');
+        <div>
+          <h3 class="footer-title">Informations légales</h3>
+          <ul class="footer-links">
+            <li><a href="mentions-legales.html">Mentions légales</a></li>
+            <li><a href="cgv.html">Conditions Générales de Vente (CGV)</a></li>
+            <li><a href="confidentialite.html">Politique de confidentialité</a></li>
+          </ul>
+        </div>
 
-        let currentCat = 'all';
-        let currentQuery = '';
+        <div>
+          <h3 class="footer-title">Contact direct</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:oshunweb@gmail.com">oshunweb@gmail.com</a></li>
+            <li><a href="https://wa.me/22373386743" target="_blank" rel="noopener noreferrer">WhatsApp : +223 73 38 67 43</a></li>
+            <li><a href="https://github.com/kalifa4y" target="_blank" rel="noopener noreferrer">GitHub : @kalifa4y</a></li>
+          </ul>
+        </div>
+      </div>
 
-        function applyFilters() {
-            let visibleCount = 0;
-            cards.forEach(card => {
-                const catMatch = (currentCat === 'all') || (card.getAttribute('data-cat') === currentCat);
-                const queryMatch = currentQuery === '' || card.getAttribute('data-name').toLowerCase().includes(currentQuery);
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Oshun Web Studio — Kalifa Kansaye. Tous droits réservés.</span>
+        <span>Bamako, Mali • Afrique de l'Ouest &amp; International</span>
+      </div>
+    </div>
+  </footer>
 
-                if (catMatch && queryMatch) {
-                    card.classList.remove('hidden');
-                    visibleCount++;
-                } else {
-                    card.classList.add('hidden');
-                }
-            });
-
-            if (visibleCount === 0) {
-                emptyState.classList.remove('hidden');
-            } else {
-                emptyState.classList.add('hidden');
-            }
-        }
-
-        filterPills.forEach(pill => {
-            pill.addEventListener('click', () => {
-                filterPills.forEach(p => {
-                    p.classList.remove('bg-brand-green', 'text-black', 'border-brand-green');
-                    p.classList.add('bg-brand-surface', 'text-gray-300', 'border-brand-border');
-                });
-                pill.classList.add('bg-brand-green', 'text-black', 'border-brand-green');
-                pill.classList.remove('bg-brand-surface', 'text-gray-300', 'border-brand-border');
-
-                currentCat = pill.getAttribute('data-cat');
-                applyFilters();
-            });
-        });
-
-        searchInput.addEventListener('input', (e) => {
-            currentQuery = e.target.value.trim().toLowerCase();
-            applyFilters();
-        });
-
-        function resetFilters() {
-            currentCat = 'all';
-            currentQuery = '';
-            searchInput.value = '';
-            filterPills[0].click();
-        }
-    </script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/projects.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>

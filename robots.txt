@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://oshunwebstudio.com/sitemap.xml
+Sitemap: https://oshunwebstudio.netlify.app/sitemap.xml
